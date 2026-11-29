@@ -960,4 +960,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="smith-wealth-of-nations.html">Adam Smith, <em>The Wealth of Nations</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Why farming is “by far the most advantageous” use of capital: “in agriculture, too, Nature labours along with man”, while in manufactures “Nature does nothing; man does all” (book II, ch. 5, ed. 1852). Cited in vol. II, ch. VI, note 172.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="bentham-defence-of-usury.html">Bentham, <em>Defence of Usury</em></a><span class="work-status">2 passages</span></div>
+<div class="work-desc">Letter XIII to Adam Smith: Smith’s legal rate “but a very little above the lowest market rate”, and Bentham’s answer that a prudent lender “will not meddle with projects at all” (3rd ed., 1816). Cited in vol. II, ch. VI, note 60.</div>
+</li>
 </ul>
