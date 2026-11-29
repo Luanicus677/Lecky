@@ -965,7 +965,7 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-desc">Letter XIII to Adam Smith: Smith’s legal rate “but a very little above the lowest market rate”, and Bentham’s answer that a prudent lender “will not meddle with projects at all” (3rd ed., 1816). Cited in vol. II, ch. VI, note 60.</div>
 </li>
 <li>
-<div class="work-title"><a class="popup-ref" href="say-traite-deconomie-politique.html">Say, <em>Traité d’économie politique</em></a><span class="work-status">2 passages</span></div>
-<div class="work-desc">Raynal held that agriculture and the industrial arts alone produce, and commerce “nothing by itself”: “a little less wrong” than the physiocrats, “but wrong still” (6th ed., 1841, liv. I, ch. II); interest as price of money plus a “prime d’assurance” (liv. II, ch. VIII). Cited in vol. II, ch. VI, notes 23, 171.</div>
+<div class="work-title"><a class="popup-ref" href="say-traite-deconomie-politique.html">Say, <em>Traité d’économie politique</em></a><span class="work-status">3 passages</span></div>
+<div class="work-desc">Raynal held that agriculture and the industrial arts alone produce, and commerce “nothing by itself”: “a little less wrong” than the physiocrats, “but wrong still” (6th ed., 1841, liv. I, ch. II); interest as price of money plus a “prime d’assurance” (liv. II, ch. VIII); “it is production that opens markets to products” (liv. I, ch. XV). Cited in vol. II, ch. VI, notes 23, 171, 180.</div>
 </li>
 </ul>
