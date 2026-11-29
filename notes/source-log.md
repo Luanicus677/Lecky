@@ -665,6 +665,24 @@ Notes for continuing:
   Not found in two quick archive.org title searches (retry): Raoul-Rochette, Discours sur les types de l'art chrétien (n19).
   Lesson: several scans this run had djvu usemap numbers that do not equal image numbers (Utopia, Heyne, Denis): always check the page header.
 
+- 29 Nov 2026 (scheduled run, 02:44 UTC). + matthew-of-westminster-flores-historiarum (Yonge tr. vol. I, Bohn 1853,
+  `flowershistorye00mattgoog`, image = usemap: p. 434 = n447, p. 435 = n448, p. 496 = n509, p. 497 = n510; vol1-ch3 n102, n146; Erigena
+  under A.D. 883 not Lecky's 880; Gerbert's "two-horse cart", no oxen; Luard's Rolls vol. I not on archive.org, vols 2-3 are
+  `floreshistoriar00readgoog`, `floreshistoriar00luargoog`). + magnin-origines-du-theatre (tome I 1838 `lesoriginesduth01magnuoft`,
+  p. 83 = n128, p. 84 = n129, image = usemap - 1; n143). + loiseleur-crimes-et-peines (Paris 1863 `lescrimesetlesp00loisgoog`,
+  image = page + 19: p. 91 = n110, p. 92 = n111, p. 335 = n354, p. 337 = n356; vol1-ch3 n157, n159; vol2-ch6 n4).
+  + lemoine-vitalisme-de-stahl (1864 `levitalismeetla00lemogoog`, p. 6 = n21; n121). + taillandier-scot-erigene (Strasbourg 1843
+  `scoterigneetla00sain`, image = page + 11: p. 179 = n190, p. 180 = n191; n147, n148). + legrand-daussy-vie-privee-des-francois
+  (ed. Roquefort 1815 tome I `histoiredelavie00roqugoog`, p. 62 = n77, p. 63 = n78, xml word boxes offset by one page: cropped by
+  hand; 1782 ed. `b2152550x_0001` pp. 44-45; vol2-ch6 n174). + burney vol. I (1776 `10527080bsb`, p. 174 = n209; vol2-ch6 n134; the
+  translator is printed "Mr. Hambden"). + montalembert-moines-doccident (tome I 1860 `lesmoinesdocci01mont`, p. cxcix = n214,
+  p. cc = n215; vol2-ch6 n183; Lecky 184/"two millions" vs Montalembert 124/"deux cents millions"; Lecky vol. II p. 397 = n412).
+  Unresolved: Grote vol. ii p. 123 (vol2-ch6 n12): the orphan-law passage is 1851 3rd ed. vol. II p. 194 (`historygreece31grotgoog`,
+  OCR; its page images are out of order, p. 144 = n170, p. 196 = n220) and 1862 ed. vol. I p. 482 (`bwb_P9-BHU-582`); Lecky's
+  edition (1846 1st ed.?) not found. Locke, Two Treatises (vol1-ch3 n125, "theory of Euhemerus"): nothing found by keyword in the
+  1821 ed. `twotreatisesofg00lockuoft` (only First Treatise sect. 141, nations deriving themselves from heroes and "Jupiter and
+  Saturn"). Romilly Memoirs 1840 vols 1-2 = `memoirsoflifeofs01romi`, `...02romi` (n184: statistics scattered, not done).
+
 ## Engagement layer (24 Nov 2026; owner asked for a site that leads to long reading)
 
 - build.py builds, from the footnote links (`NOTE_REFS`: (chapter stem, note) -> source slugs) and `REFMETA` (title, plain-English

@@ -35,3 +35,27 @@ Worked on vol. I ch. III (lowest linked share). Coverage there 85/184 → 101/18
 - Linkcheck: 0 broken links. Muse not used ($0).
 - ALL: 581/850 linked; 193 unlinked notes cite a work.
 - Questions for the owner: none.
+
+## 2026-11-29 02:44–03:10 UTC (scheduled run)
+Vol. I ch. III 101/184 → 109/184; then vol. II ch. VI 105/189 → 109/189. 12 notes linked.
+- New source pages (all read on page images, facsimile crops, translation drafts): matthew-of-westminster-flores-historiarum
+  (vol1-ch3 n102, n146; Yonge's English translation), magnin-origines-du-theatre (n143), loiseleur-crimes-et-peines (n157, n159;
+  vol2-ch6 n4), lemoine-vitalisme-de-stahl (n121), taillandier-scot-erigene (n147, n148), legrand-daussy-vie-privee-des-francois
+  (vol2-ch6 n174), montalembert-moines-doccident (vol2-ch6 n183). Extended: burney-general-history-of-music vol. I p. 174 (vol2-ch6 n134).
+- Findings for the owner (on lecky-and-his-sources / curiosities):
+  - Montalembert has Joseph II suppressing **124** monasteries worth **200 million** florins; Lecky prints 184 and "two millions"
+    (checked on Lecky's page image). Possibly a printer's misreading; recorded under "Dates, figures and names", not on as-printed.md.
+  - Silvester II legend: Lecky's oxen stopping at the Lateran door and the chapel "in the Basilica of St. Croce" are not in Matthew of
+    Westminster, whom he calls "the original account"; Matthew has a two-horse cart and "a church called Jerusalem".
+  - Erigena's "Scotus/Sotus … only a table's width" jest is under A.D. 883 in Matthew, not Lecky's 880 (translation only).
+  - Loiseleur: Augustus himself crucified a slave for *eating* a quail (Lecky: "stolen"); France abolished torture in steps (1780,
+    provisionally 1788, 1789).
+  - Curiosities added: Erigena's table's width; hell as a bad conscience (Erigena); the emperor and the quail.
+- Not resolved: Grote vol. ii p. 123 (vol2-ch6 n12): passage found in two other editions, Lecky's not found; Locke, *Treatise on
+  Government* (vol1-ch3 n125): no Euhemerist passage found by keyword, so the attribution may be wrong; Romilly *Life* (n184):
+  statistics scattered over three volumes, not attempted. Details in source-log.
+- Not deleted: two stray images (`/l355.jpg`, `/l357.jpg`) written to the container's root directory by a shell mistake; a safety
+  check blocked removing them. They are outside the repository and vanish with the container.
+- Linkcheck: 0 broken links. Muse not used ($0).
+- ALL: 593/850 linked; 181 unlinked notes cite a work.
+- Questions for the owner: none.
