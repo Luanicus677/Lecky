@@ -517,7 +517,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^50]: Anderson, Hist. of Commerce, vol. i. p. 304.
 
-[^51]: De Jure Belli et Pads, lib. ii. cap. 12.
+[^51]: <a class="popup-ref" href="../ref/grotius-de-jure-belli-ac-pacis.html#ii-12-20">De Jure Belli et Pads, lib. ii. cap. 12.</a>
 
 [^52]: Better known as Salmasius, the author of the Defensio Regis to which Milton replied.
 
