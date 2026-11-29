@@ -79,4 +79,8 @@ Vol. I ch. III 101/184 → 109/184; then vol. II ch. VI 105/189 → 109/189. 12 
   Pictures from Wikipedia's "Classification of demons" and "Witch trials in the early modern period" articles: Schongauer's
   Temptation of St Anthony (vol1-ch1 #werewolves), the Louisa Mabree cage-of-cats aquatint (vol1-ch1 #france; case unidentified),
   Klontzas's Hell (vol1-ch3 #decline-of-hell), the 1627 Bamberg Malefizhaus engraving (michelet-la-sorciere #treves-bamberg).
+- Codex Theodosianus XV.7.8 page: abstract rewritten to explain why an actress could not leave the stage (infamia; "enchained for
+  life", Lecky; release for baptism under an earlier law, this law adds the relapse clause); new first section "The Theodosian Code
+  and the emperors who made it" with Louvre busts of Theodosius II (CC BY 2.5) and Valentinian III (CC BY-SA 4.0) and two pages of
+  BnF MS lat. 9643 (6th c., PD). Facts from Wikipedia (Codex Theodosianus: commission 429, published 438, in force 1 Jan 439).
 
