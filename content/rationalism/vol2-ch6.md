@@ -683,7 +683,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^133]: See Charles, La Comédie en France au Seizième Siècle (1862). Riccoboni, however, asserts that Molière took the character, and even some of the incidents and speeches, of his Tartuffe from an old Italian play called Doctor Bachetone (<a class="popup-ref" href="../ref/riccoboni-histoire-du-theatre-italien.html#bachetone">tom. i. p. 137</a>).
 
-[^134]: Among the Arcadians, for example, music was compulsory, and the one district in which this custom fell into desuetude was said to have sunk far below the surrounding civilisation. There is a singularly curious chapter on the effects ascribed to music among the Greeks, in Burney's History of Music, vol. i. pp. 173-194. The legends of Orpheus charming hell, Arion appeasing the waves, and Amphion moving the stones by music, as well as 'the music of the spheres' of Pythagoras, will occur to everyone.
+[^134]: Among the Arcadians, for example, music was compulsory, and the one district in which this custom fell into desuetude was said to have sunk far below the surrounding civilisation. There is a singularly curious chapter on the effects ascribed to music among the Greeks, in <a class="popup-ref" href="../ref/burney-general-history-of-music.html#arcadians-174">Burney's History of Music, vol. i. pp. 173-194</a>. The legends of Orpheus charming hell, Arion appeasing the waves, and Amphion moving the stones by music, as well as 'the music of the spheres' of Pythagoras, will occur to everyone.
 
 [^135]: Called originally 'discantus.' The exact date of its invention is a matter of great controversy. It is said to have been suggested by the varied tones of the organ
 
