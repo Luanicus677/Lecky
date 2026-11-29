@@ -944,4 +944,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="taillandier-scot-erigene.html">Saint-René Taillandier, <em>Scot Érigène</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Erigena’s hell is no place but the conscience: all mankind returns to Paradise, and the damned are kept far from God by their own thoughts (Strasbourg 1843, pp. 179–180 = Lecky’s pages). Cited in vol. I, ch. III, notes 147, 148.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="legrand-daussy-vie-privee-des-francois.html">Legrand d’Aussy, <em>Histoire de la vie privée des François</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Windmills, said to come from Asia Minor with the crusaders, already in a charter of William of Mortain dated 1105 (Mabillon); a Bohemian chronicle claims them before 718 (ed. Roquefort 1815, tome I, pp. 62–63 = Lecky’s pages). Cited in vol. II, ch. VI, note 174.</div>
+</li>
 </ul>
