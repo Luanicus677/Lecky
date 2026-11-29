@@ -1,6 +1,6 @@
 ---
 title: Tertullian, De Spectaculis
-description: "Tertullian’s picture of the Christians watching the damned in the fire (De spectaculis, ch. 30), which Lecky quotes in Latin in Chapter III, note 152, in Latin and English from Migne’s edition, with Lecky’s quotation collated word by word."
+description: "Tertullian’s picture of the Christians watching the damned in the fire (De spectaculis, ch. 30), which Lecky quotes in Latin in Chapter III, note 152, in Latin and English from Migne’s edition, with Lecky’s quotation collated word by word; and ch. 23, the actor on high buskins who would make Christ a liar (vol. II, Chapter VI, note 106)."
 heading: Tertullian, <em>De spectaculis</em>
 subtitle: "Lecky’s Latin quotation is accurate but not exact"
 back_link:
@@ -9,10 +9,11 @@ back_link:
 meta_rows:
   - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Tertullian\">Tertullian</a> (c. 155–c. 220), <em>De spectaculis</em> (“On the shows”), a tract urging Christians to avoid the theatre, circus and arena. Lecky cites it as “<em>De Spectac.</em> cap. xxx.”"]
   - ["Edition used", "J.-P. Migne, <em>Patrologia Latina</em>, vol. 1 (Paris, 1844 printing, as dated in the archive.org record, which I did not check against the title page): <a href=\"https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1844_1\">archive.org</a>. Chapter 30 begins at the foot of col. 660 (image <a href=\"https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1844_1/page/n347/mode/2up\">n347</a>) and runs to col. 662 (<a href=\"https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1844_1/page/n348/mode/2up\">n348</a>). Lecky does not say which edition he used. The translation is this edition’s own draft."]
-  - ["Cited in", "<a href=\"../rationalism/vol1-ch3.html#fn152\">Rationalism, ch. III, note 152</a> (ch. 30), and <a href=\"../rationalism/vol1-ch1.html#fn23\">ch. I, note 23</a> (ch. 26). The same note’s companion, <a href=\"../rationalism/vol1-ch3.html#fn150\">note 150</a>, is on the <a href=\"aquinas-summa-supplement.html\">Aquinas page</a>."]
-  - ["Status", "The passage Lecky quotes, transcribed from the page images, translated, and collated against his text. The chapter’s opening sentences (cols. 660–661) are included for context. Ch. 26 (col. 657, scan n346) read on the image."]
+  - ["Cited in", "<a href=\"../rationalism/vol1-ch3.html#fn152\">Rationalism, ch. III, note 152</a> (ch. 30), <a href=\"../rationalism/vol1-ch1.html#fn23\">ch. I, note 23</a> (ch. 26), and vol. II, ch. VI, <a href=\"../rationalism/vol2-ch6.html#fn106\">note 106</a> (ch. 23). The same note’s companion, <a href=\"../rationalism/vol1-ch3.html#fn150\">note 150</a>, is on the <a href=\"aquinas-summa-supplement.html\">Aquinas page</a>."]
+  - ["Status", "The passage Lecky quotes, transcribed from the page images, translated, and collated against his text. The chapter’s opening sentences (cols. 660–661) are included for context. Ch. 26 (col. 657, scan n346) and ch. 23 (cols. 655–656, scan n345) read on the images."]
 abstract: |
   <p>Tertullian pictures Christians watching kings groaning in darkness, governors melting in fiercer flames, and philosophers blushing as they burn with their disciples. Lecky quotes the passage in Latin to show the early Church found pleasure in the sight of the damned, and the words support him. His quotation is substantially accurate but not word for word, with one clause in a different order, an extra word, changed words and different punctuation, and he leaves out the last sentence about joys “more pleasing than the circus”.</p>
+  <p>In vol. II Lecky says Tertullian, after the vices of the theatre, “adds that at least the Almighty can never pardon an actor, who, in defiance of the evangelical assertion, endeavours, by high-heeled boots, to add a cubit to his stature”. The joke is Tertullian’s, but the subject is the devil: it is the devil who “raised the tragedians on buskins, because no one can add one cubit to his stature: he wants to make Christ a liar”. Tertullian’s question is whether God will be pleased with the actor, not whether he can pardon him.</p>
 ---
 <section id="ch30" class="passage">
 <h2>Chapter 30: “What a Breadth of Spectacle”</h2>
@@ -49,6 +50,21 @@ abstract: |
 </div>
 </div>
 <p>Lecky (ch. I, text and note 23) retells both stories: the devil “replied apologetically, that it had found the woman in its house”, and the second woman “dreamed all the following night of a winding sheet, and heard the actor’s name ringing, with frightful reproaches, in her ears”. Tertullian’s devil is not apologetic but defiant (“constanter et justissime quidem feci”), and Lecky leaves out the end of the second story: she was dead within five days.</p>
+</section>
+
+<section id="ch23" class="passage">
+<h2>Chapter 23: buskins against the Gospel</h2>
+<p class="passage-source">Latin: Migne, PL 1, <em>De spectaculis</em> c. XXIII, cols. 655–656, <a href="https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1844_1/page/n345/mode/2up">scan n345</a>. The italic references are Migne’s; his note figures omitted. <span class="cited-passage">Highlighted</span>: what Lecky’s text before note 106 reports.</p>
+<figure class="facsimile"><a href="../assets/img/ref/tertullian-de-spectaculis-23-pl1.jpg"><img src="../assets/img/ref/tertullian-de-spectaculis-23-pl1.jpg" alt="Migne column: “Placebit et ille, qui vultus suos novacula mutat? … Sic et tragœdos cothurnis extulit, quia nemo potest adjicere cubitum unum ad staturam suam: mendacem facere vult Christum.”" loading="lazy"></a><figcaption>Tertullian, <em>De spectaculis</em> 23, in Migne, PL 1. <span class="credit">Scan: Internet Archive · public domain</span></figcaption></figure>
+<div class="parallel">
+<div class="original" lang="la">
+<p>Placebit et ille, qui vultus suos novacula mutat? infidelis erga faciem suam, quam non contentus Saturno et Isidi et Libero proximam facere, insuper contumeliis alaparum sic objicit, quasi de præcepto Domini ludat? Docet scilicet et diabolus verberandam maxillam patienter offerre (<i>Matth.</i> VI). <span class="cited-passage">Sic et tragœdos cothurnis extulit, quia nemo potest adjicere cubitum unum ad staturam suam (<i>Luc</i> XII): mendacem facere vult Christum.</span> Jam vero ipsum opus personarum, quæro an Deo placeat, qui omnem similitudinem vetat fieri, quanto magis imaginis suæ. Non amat falsum auctor veritatis (<i>Exod.</i> XX): adulterium est apud illum omne quod fingitur. Proinde vocem, sexus, ætates mentientem, amores, iras, gemitus, lacrymas adseverantem […]</p>
+</div>
+<div class="rendering">
+<p>Will he please God, too, the man who changes his face with a razor? who is faithless to his own face, and, not content with making it like Saturn and Isis and Bacchus, also offers it to insulting slaps, as if he were making fun of the Lord’s command? The devil, of course, also teaches us to offer the cheek patiently to be struck (Matt. 6). <span class="cited-passage">So too he has raised the tragic actors on buskins, because no one can add one cubit to his stature (Luke 12): he wants to make Christ a liar.</span> And as for the whole business of masks, I ask whether it can please God, who forbids any likeness to be made, and how much more of his own image. The author of truth does not love what is false: everything feigned is adultery with him. So [he will not approve] one who falsifies voice, sex and age, who feigns loves, angers, groans and tears […]</p>
+<p class="editorial-note">Translation: this edition’s draft.</p>
+</div>
+</div>
 </section>
 
 <section id="collation" class="passage">

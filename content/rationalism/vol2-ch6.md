@@ -625,9 +625,9 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^104]: See the evidence of this collected by Sabatier, Hist. de la Législation sur les Femmes Publiques, pp. 45-47; Magnin, Origines du Théâtre, tom. i. pp. 284-287; and <a class="popup-ref" href="../ref/lebrun-discours-sur-la-comedie.html">Lebrun</a>, Discours sur le Théâtre, pp. 79-82. This last author tries as much as possible to attenuate the facts he admits, in order that the invectives of the Fathers might fall with their full force on the modern theatre. The Floral games were in this respect the worst.
 
-[^105]: Tertullian, Ad Nationes, lib. i. c. 10.
+[^105]: <a class="popup-ref" href="../ref/tertullian-ad-nationes.html#i-10">Tertullian, Ad Nationes, lib. i. c. 10.</a>
 
-[^106]: De Spectaculis, cap. xxiii.
+[^106]: <a class="popup-ref" href="../ref/tertullian-de-spectaculis.html#ch23">De Spectaculis, cap. xxiii.</a>
 
 [^107]: <a class="popup-ref" href="../ref/codex-theodosianus-xv-7-8-actresses.html">Cod. Theod., lib. xv. tit. 7, l. 8.</a> If the emancipated actress turned out badly, she was to be dragged back to the stage and kept there till she was 'a ridiculous old woman' (ridicula anus).
 

@@ -89,8 +89,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-desc">How Augustine came to approve the coercion of heretics: “my opinion at first was that no one should be coerced into the unity of Christ” (Ep. 93), and the kings who served God by punishing idolatry (Ep. 185, to Boniface). Migne PL 33. Cited in vol. II, ch. IV, notes 27–28.</div>
 </li>
 <li>
-<div class="work-title"><a class="popup-ref" href="tertullian-de-spectaculis.html">Tertullian, <em>De spectaculis</em></a><span class="work-status">2 passages</span></div>
-<div class="work-desc">Tertullian’s picture of the Christians watching the damned in the fire (ch. 30), in Latin and English from Migne, with Lecky’s Latin quotation collated word by word; and the woman who came home from the theatre possessed, the demon having “found her in its own domain” (ch. 26). Cited in <em>Rationalism</em>, ch. III, note 152, and ch. I, note 23.</div>
+<div class="work-title"><a class="popup-ref" href="tertullian-de-spectaculis.html">Tertullian, <em>De spectaculis</em></a><span class="work-status">3 passages</span></div>
+<div class="work-desc">Tertullian’s picture of the Christians watching the damned in the fire (ch. 30), in Latin and English from Migne, with Lecky’s Latin quotation collated word by word; and the woman who came home from the theatre possessed, the demon having “found her in its own domain” (ch. 26); the tragedians raised on buskins to make Christ a liar (ch. 23). Cited in <em>Rationalism</em>, ch. III, note 152, ch. I, note 23, and vol. II, ch. VI, note 106.</div>
 </li>
 <li>
 <div class="work-title"><a class="popup-ref" href="gregory-dialogues.html">Gregory the Great, <em>Dialogues</em></a><span class="work-status">1 passage</span></div>
@@ -951,5 +951,9 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <li>
 <div class="work-title"><a class="popup-ref" href="montalembert-moines-doccident.html">Montalembert, <em>Les moines d’Occident</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Joseph II suppressed 124 monasteries worth over 200 million florins (Lecky: 184 and “two millions”); 3,000 gone between 1830 and 1835; 187 in Poland in 1841 (tome I, 1860, pp. cxcix–cc = Lecky’s “199, 200”). Cited in vol. II, ch. VI, note 183.</div>
+</li>
+<li>
+<div class="work-title"><a class="popup-ref" href="tertullian-ad-nationes.html">Tertullian, <em>Ad nationes</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">In the arena the condemned play the gods: “we have often seen Attis castrated, and a man burnt alive who had been dressed as Hercules” (I.10, Migne PL 1). Cited in vol. II, ch. VI, note 105.</div>
 </li>
 </ul>
