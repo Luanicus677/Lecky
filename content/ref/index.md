@@ -924,4 +924,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="denis-idees-morales.html">Denis, <em>Histoire des idées morales dans l’antiquité</em></a><span class="work-status">2 passages</span></div>
 <div class="work-desc">A very old book on the underworld attributed to Pythagoras, with impure souls chained by the Furies (p. 18); Plato’s expiation drawn from popular rites, punishment “a remedy for inner corruption” (pp. 105–106; tome I, 1856, Lecky’s pages). Cited in vol. I, ch. III, notes 124, 141, 142.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="matthew-of-westminster-flores-historiarum.html">Matthew of Westminster, <em>Flores Historiarum</em></a><span class="work-status">2 passages</span></div>
+<div class="work-desc">Erigena at Charles the Bald’s table: “how far is a Scotus from a Sotus?” “Only a table’s width” (A.D. 883); Pope Silvester II’s talking head, his mass “at Jerusalem” and his sweating tomb (A.D. 998), with no oxen in it. Yonge’s translation, 1853. Cited in vol. I, ch. III, notes 102, 146.</div>
+</li>
 </ul>
