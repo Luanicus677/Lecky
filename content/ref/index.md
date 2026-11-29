@@ -933,8 +933,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-desc">The mysteries showed initiates “the dramatised dogma of future punishments and rewards”, Elysium and Tartarus; Magnin limits these shows to the Lesser Mysteries (tome I, 1838, pp. 83–84 = Lecky’s pages). Cited in vol. I, ch. III, note 143.</div>
 </li>
 <li>
-<div class="work-title"><a class="popup-ref" href="loiseleur-crimes-et-peines.html">Loiseleur, <em>Les crimes et les peines</em></a><span class="work-status">2 passages</span></div>
-<div class="work-desc">Beccaria’s treatise, “a warm pamphlet” greeted everywhere with enthusiasm (p. 335); torture abolished in France in steps, 1780, 1788 (provisionally) and 1789 (p. 337; Paris 1863 = Lecky’s pages). Cited in vol. I, ch. III, notes 157, 159.</div>
+<div class="work-title"><a class="popup-ref" href="loiseleur-crimes-et-peines.html">Loiseleur, <em>Les crimes et les peines</em></a><span class="work-status">3 passages</span></div>
+<div class="work-desc">Roman slaves killed for a broken crystal vase or an eaten quail (pp. 91–92); Beccaria’s treatise, “a warm pamphlet” greeted everywhere with enthusiasm (p. 335); torture abolished in France in steps, 1780, 1788 (provisionally) and 1789 (p. 337; Paris 1863 = Lecky’s pages). Cited in vol. I, ch. III, notes 157, 159; vol. II, ch. VI, note 4.</div>
 </li>
 <li>
 <div class="work-title"><a class="popup-ref" href="lemoine-vitalisme-de-stahl.html">Lemoine, <em>Le vitalisme et l’animisme de Stahl</em></a><span class="work-status">1 passage</span></div>
