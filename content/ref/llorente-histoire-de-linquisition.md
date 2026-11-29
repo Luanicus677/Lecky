@@ -14,6 +14,15 @@ meta_rows:
 abstract: |
   <p>Juan Antonio Llorente, once secretary to the Spanish Inquisition, published its own records after its suppression and totalled its victims: 31,912 burnt alive, 17,659 burnt in effigy, 291,450 sentenced to lesser penalties. Lecky gives the first and last figures and leaves out the effigies. His figures for the first years at Seville come from a passage where Llorente openly estimates (“je supposerai”) rather than counts.</p>
 ---
+<section id="llorente-and-goya" class="passage">
+<h2>The inquisitor who opened the archives</h2>
+<div class="figure-pair">
+<figure style="flex: 0.595 1 0"><a href="../assets/img/ref/goya-portrait-of-llorente.jpg"><img src="../assets/img/ref/goya-portrait-of-llorente.jpg" alt="Full-length portrait of a grey-haired cleric in a long black gown, a red sash with a star-shaped order across his chest, holding a folded paper" loading="lazy"></a><figcaption><a href="https://en.wikipedia.org/wiki/Francisco_Goya">Goya</a>, <i>Don Juan Antonio Llorente</i>, 1809–1813 (Museu de Arte de São Paulo). <span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Goya_-_Don_Juan_Antonio_Llorente.jpg">Wikimedia Commons</a> · public domain</span></figcaption></figure>
+<figure class="thumb-source" style="flex: 1.64 1 0"><a href="../assets/img/ref/goya-escena-de-inquisicion.jpg"><img src="../assets/img/ref/goya-escena-de-inquisicion.jpg" alt="Dark painting of a vaulted hall crowded with clerics and onlookers; in the centre, condemned men sit bowed in tall pointed hats" loading="lazy"></a><figcaption>Goya, <i>Escena de Inquisición</i>, 1808–1812 (Real Academia de Bellas Artes de San Fernando, Madrid): an auto-da-fé, the condemned in tall pointed hats. <span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_-_Escena_de_Inquisici%C3%B3n_-_Google_Art_Project.jpg">Google Art Project, via Wikimedia Commons</a> · public domain</span></figcaption></figure>
+</div>
+<p>Llorente had served the Inquisition: commissary of the Holy Office at Logroño from 1785, and general secretary at Madrid from 1789. In the crisis of 1808 he sided with the Bonaparte regime and spent some years examining the Inquisition’s archives. When Ferdinand VII returned to Spain in 1814 he withdrew to France, where he published his history in Paris in 1817–18. Goya painted his portrait in the Bonaparte years, and in the same years painted the scene beside it.</p>
+</section>
+
 <section id="seville-estimates" class="passage">
 <h2>Mariana and Bernáldez (tom. i, pp. 273)</h2>
 <figure class="title-page"><a href="../assets/img/ref/llorente-portrait.jpg"><img src="../assets/img/ref/llorente-portrait.jpg" alt="Engraved oval portrait of a priest with a medal on a ribbon, books and inkwell below, captioned “Dn. Juan Antonio Llorente”" loading="lazy"></a><figcaption>Juan Antonio Llorente: the portrait in tome I of the French edition of his history. <span class="credit"><a href="https://archive.org/details/bub_gb_6rkHAAAAQAAJ/page/n7/mode/2up">Scan: Internet Archive</a> · public domain</span></figcaption></figure>
@@ -30,6 +39,7 @@ abstract: |
 </div>
 </div>
 <p>Llorente’s purpose is to estimate a yearly average (his paragraph V: 88 burnt, 44 in effigy, 625 penanced, 757 victims a year at Seville), so he treats Mariana’s figure as too high and reduces it. Lecky quotes the raw figures, which Llorente presents as a source’s claim, and not Llorente’s own estimate; the note’s phrase “Mariana says” is accurate. Mariana’s own text was not checked for this page.</p>
+<figure class="wide"><a href="../assets/img/ref/berruguete-auto-da-fe.jpg"><img src="../assets/img/ref/berruguete-auto-da-fe.jpg" alt="Arched painting: under a yellow canopy a friar presides from a high platform; below, two naked men tied to stakes, others in yellow penitential robes and tall hats led away by soldiers on horseback" loading="lazy"></a><figcaption><a href="https://en.wikipedia.org/wiki/Pedro_Berruguete">Pedro Berruguete</a>, <i>Saint Dominic Presiding over an Auto-da-fé</i>, c. 1493–1499, from the sacristy of Santo Tomás, Ávila (Museo del Prado), painted within a few years of the Seville burnings counted here. <span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Pedro_Berruguete_Saint_Dominic_Presiding_over_an_Auto-da-fe_1495.jpg">Wikimedia Commons</a> · public domain</span></figcaption></figure>
 </section>
 
 <section id="inscription-1524" class="passage">

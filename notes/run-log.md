@@ -111,3 +111,7 @@ Vol. II ch. VI (now the lowest share) 109/189 → 121/189. 12 notes linked.
   thumb-source on a figure makes it the page's card picture (build.py + make_thumbs.py); the auto-icon is Bentham's card.
 - Picture research written up as a project skill: .claude/skills/picture-research/SKILL.md (with the Bentham mood board as
   example); new tools/picture_board.py (Wikipedia/Commons/Openverse/Cleveland candidates -> numbered board) and tools/commons_info.py.
+- Picture-research skill used on Llorente: new first section 'The inquisitor who opened the archives' with Goya's portrait of
+  Llorente (1809-13, MASP, PD) and Goya's Escena de Inquisicion (1808-12, RABASF, PD; the page's card picture), and Berruguete's
+  St Dominic presiding over an auto-da-fe (c. 1493-99, Prado, PD) in the Seville section. Rejected: 1770 view of the Castle of
+  San Jorge (unknown artist, date only from a blog). thumb-source now also sets og:image; thumbnail regex allows extra attributes.

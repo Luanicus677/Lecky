@@ -200,7 +200,7 @@ def collect_refmeta():
             first = first[:277].rsplit(" ", 1)[0] + "\u2026"
         thumb = None
         for cls in ("thumb-source", "title-page", "facsimile"):  # thumb-source: a figure chosen as the card picture
-            m = re.search(r'<figure class="[^"]*\b' + cls + r'\b[^"]*">.*?<img src="\.\./assets/img/ref/([^"]+)"', body, re.S)
+            m = re.search(r'<figure class="[^"]*\b' + cls + r'\b[^"]*"[^>]*>.*?<img src="\.\./assets/img/ref/([^"]+)"', body, re.S)
             if m:
                 name = Path(m.group(1)).with_suffix(".jpg").name
                 if (ROOT / "assets" / "img" / "ref" / "thumbs" / name).exists():
@@ -429,7 +429,8 @@ def build_page(src_path: Path, out_path: Path):
 
     # Link previews: the page's title page or first picture, else a default.
     share_img = None
-    for pat in (r'<figure class="[^"]*title-page[^"]*">.*?<img src="(?:\.\./)*(assets/img/[^"]+)"',
+    for pat in (r'<figure class="[^"]*thumb-source[^"]*"[^>]*>.*?<img src="(?:\.\./)*(assets/img/[^"]+)"',
+                r'<figure class="[^"]*title-page[^"]*"[^>]*>.*?<img src="(?:\.\./)*(assets/img/[^"]+)"',
                 r'<figure[^>]*>.*?<img src="(?:\.\./)*(assets/img/[^"]+)"'):
         m = re.search(pat, body_html, re.S)
         if m:
