@@ -1,0 +1,28 @@
+---
+title: Demosthenes, Olynthiacs
+description: "Demosthenes, Third Olynthiac, in C. R. Kennedy’s translation (Bohn, 1852), p. 55: repeal ‘the laws concerning our theatrical fund’, which ‘divide the military fund among stayers-at-home for theatrical amusement’; and Kennedy’s note on the law of Eubulus, which ‘made it capital to propose’ using the Theoric fund for war. Cited by Lecky in vol. II, Chapter VI, note 100."
+heading: Demosthenes, <em>Olynthiacs</em>
+subtitle: "Athens would not touch its theatre money, even for a war"
+back_link:
+  url: index.html
+  text: Sources
+meta_rows:
+  - ["Author", "Demosthenes (384–322 BC), Athenian orator. The three <a href=\"https://en.wikipedia.org/wiki/Olynthiacs\"><em>Olynthiacs</em></a> urged Athens to help Olynthus against Philip of Macedon; behind them lies the <a href=\"https://en.wikipedia.org/wiki/Theorikon\">theoric fund</a>, the public money that paid citizens’ entry to the theatre."]
+  - ["Edition used", "<em>The Olynthiac and other Public Orations of Demosthenes</em>, translated by Charles Rann Kennedy (London: Bohn’s Classical Library, 1852): Internet Archive <a href=\"https://archive.org/details/olynthiacotherpu00demorich\">olynthiacotherpu00demorich</a>; Kennedy’s argument to the First Olynthiac, p. 37 = <a href=\"https://archive.org/details/olynthiacotherpu00demorich/page/n46/mode/2up\">n46</a>; Third Olynthiac, p. 55 = <a href=\"https://archive.org/details/olynthiacotherpu00demorich/page/n64/mode/2up\">n64</a>. An English translation; the Greek was not consulted."]
+  - ["Cited in", "Rationalism, vol. II, ch. VI, <a href=\"../rationalism/vol2-ch6.html#fn100\">note 100</a>."]
+  - ["Status", "Both passages read on the page images and transcribed. They are our identification: Lecky cites only “the Olynthiacs”."]
+abstract: |
+  <p>Lecky says that in the age of Demosthenes the Athenian theatre was “the object of such a passionate devotion, that no politician was permitted even to propose the abolition of its subsidy”, and refers to the <em>Olynthiacs</em>. The orations themselves do not state the rule. In the Third Olynthiac Demosthenes asks the Athenians to repeal “the laws concerning our theatrical fund … which divide the military fund among stayers-at-home for theatrical amusement”, and complains that whoever proposes good measures is “destroyed by you for his pains”. The rule itself, that it was a capital offence to propose spending the Theoric fund on war, is in the translator Kennedy’s argument to the First Olynthiac, which names it the law of Eubulus.</p>
+---
+<section id="third-olynthiac" class="passage">
+<h2>“The laws concerning our theatrical fund” (Third Olynthiac; Kennedy’s argument)</h2>
+<p class="passage-source">English: Kennedy’s translation (1852), Third Olynthiac, p. 55 (<a href="https://archive.org/details/olynthiacotherpu00demorich/page/n64/mode/2up">scan n64</a>), and the argument to the First Olynthiac, p. 37 (<a href="https://archive.org/details/olynthiacotherpu00demorich/page/n46/mode/2up">n46</a>). The pencil ticks are a former reader’s. <span class="cited-passage">Highlighted</span>: what lies behind Lecky’s sentence.</p>
+<figure class="facsimile"><a href="../assets/img/ref/demosthenes-olynthiac-iii-kennedy.jpg"><img src="../assets/img/ref/demosthenes-olynthiac-iii-kennedy.jpg" alt="Printed page: “statutes, for you have enough, but repeal those which are at present injurious; I mean, just plainly, the laws concerning our theatrical fund … whereof the former divide the military fund among stayers-at-home for theatrical amusement …” and, below, Kennedy’s note: “The orator here delicately touches on the law of Eubulus, which had made it capital to propose that the Theoric fund should be applied to military service.”" loading="lazy"></a><figcaption>Demosthenes, Third Olynthiac, trans. Kennedy (1852), p. 55; below, from Kennedy’s argument to the First Olynthiac, p. 37. <span class="credit">Scan: Internet Archive · public domain</span></figcaption></figure>
+<blockquote>
+<p>[Appoint law-makers, and make no] statutes, for you have enough, but repeal those which are at present injurious; <span class="cited-passage">I mean, just plainly, the laws concerning our theatrical fund, and some concerning the troops, whereof the former divide the military fund among stayers-at-home for theatrical amusement</span>, the latter indemnify deserters, and so dishearten men well inclined to the service. When you have repealed these, and made the road to good counsel safe, then find a man to propose what you all know to be desirable. <span class="cited-passage">But before doing so, look not for one who will advise good measures and be destroyed by you for his pains.</span> Such a person you will not find, especially as the only result would be, for the adviser and mover to suffer wrongfully, and, without forwarding matters, to render good counsel still more dangerous in future.</p>
+</blockquote>
+<blockquote>
+<p>[Kennedy:] <span class="cited-passage">The orator here delicately touches on the law of Eubulus, which had made it capital to propose that the Theoric fund should be applied to military service.</span> This fund was in fact the surplus revenue of the civil administration, which by the ancient law was appropriated to the defence of the commonwealth; but it had by various means been diverted from that purpose, and expended in largesses to the people, to enable them to attend the theatre, and other public shows and amusements.</p>
+</blockquote>
+<p>The bracketed opening is a paraphrase of the sentence that begins on p. 54, not checked on the image. Kennedy adds (p. 38) that Demosthenes “hints that this absurd law ought to be abolished, but does not openly propose it.”</p>
+</section>

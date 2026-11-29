@@ -972,4 +972,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="babbage-economy-of-machinery.html">Babbage, <em>On the Economy of Machinery and Manufactures</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Non-agriculturists per hundred farmers (Italy 31, France 50, England 200), and towns that grew by 132 per cent in thirty years against about 52 for Great Britain (Lecky: 123 and 51). Cited in vol. II, ch. VI, note 176.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="demosthenes-olynthiacs.html">Demosthenes, <em>Olynthiacs</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Repeal “the laws concerning our theatrical fund”, which give the war money to “stayers-at-home for theatrical amusement”; the translator’s note on the law of Eubulus that made proposing it a capital crime (Kennedy, 1852). Cited in vol. II, ch. VI, note 100.</div>
+</li>
 </ul>
