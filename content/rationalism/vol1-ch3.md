@@ -844,9 +844,9 @@ It has been said that the tendency of religious thought in the present day 'is a
 
 [^146]: Scoti was at first the name of the Irish; it was afterwards shared and finally monopolised by the inhabitants of Scotland. Erigena means, born in Erin—the distinctive name of Ireland. There is an <a class="popup-ref" href="../ref/matthew-of-westminster-flores-historiarum.html#erigena-883">amusing notice of Scotus Erigena in Matthew of Westminster (An. 880)</a>.
 
-[^147]: He is regarded in the first light by M. Guizot in his *History of Civilisation*; and in the second by M. St. René Taillandier, in his able and learned treatise on Scotus.
+[^147]: He is regarded in the first light by M. Guizot in his *History of Civilisation*; and in the second by <a class="popup-ref" href="../ref/taillandier-scot-erigene.html">M. St. René Taillandier, in his able and learned treatise on Scotus</a>.
 
-[^148]: On the doctrines of Scotus, and especially on that about hell, see Taillandier, *Scot. Erigène*, pp. 176–180; Ampère, *Hist. Littéraire de la France*, tom. iii. p. 95; Alexandri, *Hist. Eccles.*, tom. vi. pp. 361–363. According to this last writer, Scotus admitted literal torments for the devil, but not for man.
+[^148]: On the doctrines of Scotus, and especially on that about hell, see <a class="popup-ref" href="../ref/taillandier-scot-erigene.html#enfer-179">Taillandier, *Scot. Erigène*, pp. 176–180</a>; Ampère, *Hist. Littéraire de la France*, tom. iii. p. 95; Alexandri, *Hist. Eccles.*, tom. vi. pp. 361–363. According to this last writer, Scotus admitted literal torments for the devil, but not for man.
 
 [^149]: The details of many of these visions are given in their full force in <a class="popup-ref" href="../ref/swinden-nature-and-place-of-hell.html">Swinden</a>; and in Plancy, *Dictionnaire Infernal*, art. *Enfer*. Dean Milman, in his *Hist. of Latin Christianity*, has noticed this passion for detailed pictures of hell (which seems to date from St. Gregory the Great) with his usual force and justice.
 
