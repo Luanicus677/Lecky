@@ -59,3 +59,19 @@ Vol. I ch. III 101/184 → 109/184; then vol. II ch. VI 105/189 → 109/189. 12 
 - Linkcheck: 0 broken links. Muse not used ($0).
 - ALL: 593/850 linked; 181 unlinked notes cite a work.
 - Questions for the owner: none.
+
+## 2026-11-29 (interactive: owner's review notes)
+- About page rewritten (who Lecky was, current status with live counts, how it is made, credits) with Lecky's Elliott & Fry portrait
+  (from archive.org `cu31924071191468` n279) and Goscombe John's 1906 statue at Trinity (Commons, CC BY-SA 4.0).
+- Wiktionary popups added to popups.js (same MediaWiki parse API); CSS class `figure-pair` for two pictures side by side.
+- Curiosities: Wikipedia/Wiktionary links (Buckle, Bodin, Pico, what the deuce, Old Nick, Messalians, Charles the Bald, Hudibras,
+  Butler, Hopkins, Nicholas of Lyra); "Forty years with a demon", "An ambassador to the Devil" and the ventriloquist item rewritten.
+- Garinet: ventriloquist note reworded (Lecky's summary is fair; Garinet mocks the abbé Fiard, not the doctrine's report); Boguet
+  section + Geiler von Kaysersberg werewolf woodcut (1517) and the 1589 Peter Stumpp broadsheet (Commons, PD).
+- Wier: Belial and Council in Trullo links; edition-quibble sentence dropped from the abstract; Weyer's 1577 woodcut portrait (CC0).
+- Binsfeld: Scribonius linked to German Wikipedia (no English article). Maury: Charles the Bald link. Burt: Edmund Burt link (the old
+  Edward_Burt link was a disambiguation page), Dornoch placed in Sutherland/Highlands, Janet Horne paragraph (from Wikipedia, labelled
+  unchecked), Witch's Stone (geograph, CC BY-SA 2.0) and Dornoch Cathedral (Commons, CC BY-SA 4.0).
+- Not done: a picture of the ivory cover of Charles the Bald's Gospel-book that Maury describes (no Commons file could be matched to it
+  with confidence).
+

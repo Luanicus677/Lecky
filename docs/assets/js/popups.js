@@ -345,7 +345,9 @@
   // when it arrives, cleaned of edit links, navboxes, maintenance notices and
   // the reference apparatus. Links inside it get popups of their own.
   var wikiFullCache = Object.create(null);
-  var WIKI_RE = /^https?:\/\/([a-z-]+)\.(?:m\.)?wikipedia\.org\/wiki\/([^#?]+)(?:#(.*))?/;
+  var WIKI_RE = /^https?:\/\/([a-z-]+)\.(?:m\.)?(wikipedia|wiktionary)\.org\/wiki\/([^#?]+)(?:#(.*))?/;
+  // Wikipedia and Wiktionary links both get popups; w.lang is the host stem ("en.wikipedia").
+  function wikiSite(u) { return /wiktionary\.org/.test(u) ? "Wiktionary" : "Wikipedia"; }
   var WIKI_NS_RE = /^(File|Image|Special|Help|Wikipedia|WP|Template|Category|Portal|Talk|User|Module|MOS|Draft)(_talk)?:/i;
   var WIKI_DROP_SECTIONS = /^(references|notes|footnotes|citations|sources|bibliography|works cited|cited works|further reading|external links|notes and references|references and notes|references and further reading|general and cited sources|cited sources|general references|explanatory notes|literature|primary sources|secondary sources|notes et références|références|bibliographie|liens externes|sources et bibliographie|note|bibliografia|collegamenti esterni|einzelnachweise|literatur|weblinks|anmerkungen)$/i;
   var WIKI_STRIP = [
@@ -360,15 +362,15 @@
   function wikiParts(link) {
     var m = WIKI_RE.exec(link.href);
     if (!m) return null;
-    var title = decodeURIComponent(m[2]);
+    var title = decodeURIComponent(m[3]);
     if (WIKI_NS_RE.test(title)) return null;
-    return { lang: m[1], title: title, hash: m[3] ? decodeURIComponent(m[3]) : "" };
+    return { lang: m[1] + "." + m[2], title: title, hash: m[4] ? decodeURIComponent(m[4]) : "" };
   }
 
   function fetchWiki(lang, title) {
     var key = lang + ":" + title;
     if (!wikiCache[key]) {
-      wikiCache[key] = fetch("https://" + lang + ".wikipedia.org/api/rest_v1/page/summary/" +
+      wikiCache[key] = fetch("https://" + lang + ".org/api/rest_v1/page/summary/" +
                              encodeURIComponent(title))
         .then(function (res) {
           if (!res.ok) throw new Error("fetch failed: " + res.status);
@@ -394,7 +396,7 @@
       start.remove();
       while (el && !isWikiH2(el)) { var next = el.nextElementSibling; el.remove(); el = next; }
     });
-    var base = "https://" + lang + ".wikipedia.org";
+    var base = "https://" + lang + ".org";
     root.querySelectorAll("a[href]").forEach(function (a) {
       var h = a.getAttribute("href");
       if (a.classList.contains("new") || /[?&]redlink=1/.test(h)) {  // red links: plain text
@@ -446,7 +448,7 @@
   function fetchWikiFull(lang, title) {
     var key = lang + ":" + title;
     if (!wikiFullCache[key]) {
-      var url = "https://" + lang + ".wikipedia.org/w/api.php?action=parse&format=json&formatversion=2" +
+      var url = "https://" + lang + ".org/w/api.php?action=parse&format=json&formatversion=2" +
         "&prop=text%7Cdisplaytitle&redirects=1&disableeditsection=1&disabletoc=1&origin=*&page=" +
         encodeURIComponent(title);
       // One retry after a pause if Wikipedia says "too many requests" (429).
@@ -462,7 +464,7 @@
       wikiFullCache[key] = get(1)
         .then(function (d) {
           if (!d.parse || !d.parse.text) throw new Error("no article");
-          var articleUrl = "https://" + lang + ".wikipedia.org/wiki/" + encodeURIComponent(d.parse.title.replace(/ /g, "_"));
+          var articleUrl = "https://" + lang + ".org/wiki/" + encodeURIComponent(d.parse.title.replace(/ /g, "_"));
           var art = cleanWikiArticle(lang, d.parse, articleUrl);
           art.url = articleUrl;
           return art;
@@ -483,7 +485,7 @@
 
   function wikiArticleHtml(art) {
     return '<div class="wiki-article">' + art.html +
-      '<p class="popup-more"><a href="' + art.url + '">Read on Wikipedia →</a></p></div>';
+      '<p class="popup-more"><a href="' + art.url + '">Read on ' + wikiSite(art.url) + ' →</a></p></div>';
   }
 
   // In-article links (contents, "see below") scroll the popup, not the page.
@@ -507,7 +509,7 @@
     titleEl.textContent = "";
     var a = document.createElement("a");
     a.href = href;
-    a.textContent = text + " (Wikipedia)";
+    a.textContent = text + " (" + wikiSite(href) + ")";
     titleEl.appendChild(a);
   }
 
@@ -518,8 +520,8 @@
 
     onHover(link, 180, function () {
       var p = show(link, function () {
-        var q = makePopup("Wikipedia");
-        q.content.innerHTML = '<p class="popup-loading">Fetching Wikipedia article…</p>';
+        var q = makePopup(wikiSite(link.href));
+        q.content.innerHTML = '<p class="popup-loading">Fetching ' + wikiSite(link.href) + ' article…</p>';
         q.box.classList.add("wiki-popup");
         return q;
       });
@@ -544,9 +546,9 @@
         if (p.box._removed) return;
         var loading = p.content.querySelector(".popup-loading");
         if (loading && p.content.children.length > 1) {
-          loading.outerHTML = '<p class="popup-more"><a href="' + link.href + '">Read on Wikipedia →</a></p>';
+          loading.outerHTML = '<p class="popup-more"><a href="' + link.href + '">Read on ' + wikiSite(link.href) + ' →</a></p>';
         } else {
-          p.content.innerHTML = '<p class="popup-loading">Couldn’t reach Wikipedia. <a href="' + link.href + '">Open the article →</a></p>';
+          p.content.innerHTML = '<p class="popup-loading">Couldn’t reach ' + wikiSite(link.href) + '. <a href="' + link.href + '">Open the article →</a></p>';
         }
       });
     });
@@ -632,7 +634,7 @@
     body.className = "popin-content";
     body.innerHTML = html;
     body.querySelectorAll(".translation").forEach(addTranslationToggle);
-    body.querySelectorAll('a[href*="wikipedia.org/wiki/"]').forEach(function (a) {
+    body.querySelectorAll('a[href*="wikipedia.org/wiki/"], a[href*="wiktionary.org/wiki/"]').forEach(function (a) {
       if (!a.closest(".popup-more")) bindWikiPopin(a);
     });
     box.appendChild(bar);
@@ -665,7 +667,7 @@
   // (lead first, then the whole article, scrollable); a second tap on the
   // link, or the title bar, goes to Wikipedia.
   function bindWikiPopinLinks(root) {
-    root.querySelectorAll('a[href*="wikipedia.org/wiki/"]').forEach(function (a) {
+    root.querySelectorAll('a[href*="wikipedia.org/wiki/"], a[href*="wiktionary.org/wiki/"]').forEach(function (a) {
       if (!a.closest(".popup-more")) bindWikiPopin(a);
     });
   }
@@ -675,14 +677,14 @@
     link.addEventListener("click", function (e) {
       if (popin && popin.ref === link) return; // second tap: follow the link
       e.preventDefault();
-      var pi = openPopinBox(link, w.title.replace(/_/g, " ") + " (Wikipedia)", link.href,
-        '<p class="popup-loading">Fetching Wikipedia article…</p>');
+      var pi = openPopinBox(link, w.title.replace(/_/g, " ") + " (" + wikiSite(link.href) + ")", link.href,
+        '<p class="popup-loading">Fetching ' + wikiSite(link.href) + ' article…</p>');
       pi.box.classList.add("wiki-popin");
       var full = false;
       fetchWiki(w.lang, w.title).then(function (data) {
         if (popin !== pi || full) return;
         pi.body.innerHTML = wikiSummaryHtml(data) + '<p class="popup-loading">Loading the whole article…</p>';
-        pi.title.textContent = (data.title || w.title.replace(/_/g, " ")) + " (Wikipedia)";
+        pi.title.textContent = (data.title || w.title.replace(/_/g, " ")) + " (" + wikiSite(link.href) + ")";
         bindWikiPopinLinks(pi.body);
         keepPopinOnScreen();
       }, function () {});
@@ -690,7 +692,7 @@
         if (popin !== pi) return;
         full = true;
         pi.body.innerHTML = wikiArticleHtml(art);
-        pi.title.textContent = (art.title || w.title.replace(/_/g, " ")) + " (Wikipedia)";
+        pi.title.textContent = (art.title || w.title.replace(/_/g, " ")) + " (" + wikiSite(link.href) + ")";
         pi.title.href = art.url;
         bindWikiPopinLinks(pi.body);
         pi.body.scrollTop = 0;
@@ -700,9 +702,9 @@
         if (popin !== pi) return;
         var loading = pi.body.querySelector(".popup-loading");
         if (loading && pi.body.children.length > 1) {
-          loading.outerHTML = '<p class="popup-more"><a href="' + link.href + '">Read on Wikipedia →</a></p>';
+          loading.outerHTML = '<p class="popup-more"><a href="' + link.href + '">Read on ' + wikiSite(link.href) + ' →</a></p>';
         } else {
-          pi.body.innerHTML = '<p class="popup-loading">Couldn’t reach Wikipedia. <a href="' + link.href + '">Open the article →</a></p>';
+          pi.body.innerHTML = '<p class="popup-loading">Couldn’t reach ' + wikiSite(link.href) + '. <a href="' + link.href + '">Open the article →</a></p>';
         }
       });
     });
@@ -724,12 +726,12 @@
     root.querySelectorAll(".translation").forEach(addTranslationToggle);
     if (isTouch) {
       if (!foreign) root.querySelectorAll("a.footnote-ref").forEach(bindFootnotePopin);
-      root.querySelectorAll('a[href*="wikipedia.org/wiki/"]').forEach(bindWikiPopin);
+      root.querySelectorAll('a[href*="wikipedia.org/wiki/"], a[href*="wiktionary.org/wiki/"]').forEach(bindWikiPopin);
       return;
     }
     if (!foreign) root.querySelectorAll("a.footnote-ref").forEach(bindFootnoteRef);
     root.querySelectorAll("a.popup-ref").forEach(bindPopupRef);
-    root.querySelectorAll('a[href*="wikipedia.org/wiki/"]').forEach(bindWikiLink);
+    root.querySelectorAll('a[href*="wikipedia.org/wiki/"], a[href*="wiktionary.org/wiki/"]').forEach(bindWikiLink);
     root.querySelectorAll(".translate-toggle").forEach(bindTranslationPreview);
   }
 

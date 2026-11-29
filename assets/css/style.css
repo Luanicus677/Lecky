@@ -930,6 +930,7 @@ section.footnotes a.footnote-back:hover {
    colour in both themes. Wikipedia "W" from Font Awesome Free (CC BY 4.0);
    archive icon from gwern.net (CC0); source-page icon this edition's own. */
 a[href*="wikipedia.org/wiki/"]::after,
+a[href*="wiktionary.org/wiki/"]::after,
 a[href*="archive.org/details/"]::after,
 a[href^="../ref/"]::after {
   content: "";
@@ -943,13 +944,14 @@ a[href^="../ref/"]::after {
   mask: var(--link-icon) no-repeat center / contain;
   opacity: 0.55;
 }
-a[href*="wikipedia.org/wiki/"] { --link-icon: url("../img/icon/wikipedia.svg"); }
+a[href*="wikipedia.org/wiki/"], a[href*="wiktionary.org/wiki/"] { --link-icon: url("../img/icon/wikipedia.svg"); }
 a[href*="archive.org/details/"] { --link-icon: url("../img/icon/internet-archive.svg"); }
 a[href*="archive.org/details/"]::after { width: 0.5em; height: 0.56em; }
 /* this edition's own source pages (transcription + scan): a written page */
 a[href^="../ref/"] { --link-icon: url("../img/icon/source-page.svg"); }
 a[href^="../ref/"]::after { width: 0.48em; height: 0.6em; }
 a[href*="wikipedia.org/wiki/"]:hover::after,
+a[href*="wiktionary.org/wiki/"]:hover::after,
 a[href*="archive.org/details/"]:hover::after,
 a[href^="../ref/"]:hover::after { opacity: 0.3; }
 .site-header a::after, .site-footer a::after { display: none !important; }
@@ -1416,3 +1418,9 @@ ul.rh-cards.gallery li a.rh-title { font-weight: 600; }
 ul.rh-cards.new-sources { list-style: none; padding-left: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5em, 1fr)); gap: 1rem 0.9rem; }
 ul.rh-cards.new-sources li a.rh-title { font-weight: 600; }
 .readtime { color: var(--fg-faint); font-size: 0.82em; font-style: italic; margin-left: 0.3em; white-space: nowrap; }
+
+/* Two pictures side by side (About page, Dornoch). Stacks on phones. */
+.content .figure-pair { display: flex; gap: 1.2em; align-items: flex-start; margin: 1.6em 0; clear: both; }
+.content .figure-pair figure { flex: 1 1 0; margin: 0; min-width: 0; }
+.content .figure-pair img { display: block; width: 100%; height: auto; }
+@media (max-width: 600px) { .content .figure-pair { flex-direction: column; } }

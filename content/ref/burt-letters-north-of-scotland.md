@@ -2,17 +2,18 @@
 title: Burt, Letters from the North of Scotland
 description: "Captain Edward Burt’s account of the last Scottish witch-burning, at Dornoch in June 1727 (Letter XII, p. 281 of the 1754 London edition), which Lecky cites in Chapter I, note 166, while suspecting that Burt misdated the 1722 execution; the passage is transcribed and compared."
 heading: Burt, <em>Letters from a Gentleman in the North of Scotland</em>
-subtitle: "Burt’s 1727 pitch-barrel burning at Dornoch"
+subtitle: "The last witch burnt in Scotland: Dornoch, in the Highlands"
 back_link:
   url: index.html
   text: Sources
 meta_rows:
-  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Edward_Burt\">Edward Burt</a> (d. 1755), an English army officer and surveyor who served in the Highlands in the 1720s–30s. His letters were published after his death, in 1754."]
+  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Edmund_Burt\">Edward Burt</a> (d. 1755; Wikipedia lists him as Edmund Burt), an army officer and surveyor who served in the Highlands in the 1720s–30s. His letters were published after his death, in 1754."]
   - ["Edition used", "<em>Letters from a Gentleman in the North of Scotland to his Friend in London</em>, London, 1754, vol. I: <a href=\"https://archive.org/details/bim_eighteenth-century_letters-from-a-gentleman_burt-edward-author-of-_1754_1\">archive.org</a>. The passage is on p. 281 (Letter XII), image <a href=\"https://archive.org/details/bim_eighteenth-century_letters-from-a-gentleman_burt-edward-author-of-_1754_1/page/n302/mode/2up\">n302</a>. <strong>Lecky’s pages (vol. I pp. 227–234, 271–277) do not match this printing</strong>, where the witch story is at p. 281; he may have used a later edition (there is one of 1815–18). I did not check which."]
   - ["Cited in", "<a href=\"../rationalism/vol1-ch1.html#fn166\">Rationalism, ch. I, note 166</a>."]
   - ["Status", "The one passage, transcribed from the page image."]
 abstract: |
-  <p>Burt says two women in Sutherland were condemned early in 1727, and the old woman was burnt in a pitch-barrel at Dornoch that June. Lecky repeats the 1727 date but suspects Burt misdated a 1722 execution. The page gives 1727 twice and is internally consistent, so the suspicion cannot be settled here.</p>
+  <p>The last witch burnt in Scotland died at <a href="https://en.wikipedia.org/wiki/Dornoch">Dornoch</a>, a small town in <a href="https://en.wikipedia.org/wiki/Sutherland">Sutherland</a>, in the far north of the <a href="https://en.wikipedia.org/wiki/Scottish_Highlands">Scottish Highlands</a>. Burt, an army officer then serving in the Highlands, says a mother and daughter were condemned early in 1727; the daughter escaped from prison, and the old woman was burnt in a pitch-barrel that June. Lecky repeats the 1727 date but suspects Burt misdated an execution of 1722. The page gives 1727 twice and is internally consistent, so the suspicion cannot be settled here.</p>
+  <p>Later accounts call the old woman <a href="https://en.wikipedia.org/wiki/Janet_Horne">Janet Horne</a>, though that was also a stock name for a witch in the north of Scotland, so her real name may be lost; and, as Lecky suspected, some sources put the burning in June 1722. A stone at Dornoch is said to mark the place.</p>
 ---
 <section id="dornoch" class="passage">
 <h2>Letter XII, p. 281: The Burning at Dornoch</h2>
@@ -26,6 +27,15 @@ abstract: |
 <p><span class="cited-passage">In the Beginning of the Year 1727, two poor Highland Women (Mother and Daughter) in the Shire of <em>Sutherland</em>, were accused of <em>Witchcraft</em>, tried and condemned to be burnt.</span> This Proceeding was in a Court held by the Deputy Sheriff. The young one made her Escape out of Prison, but <span class="cited-passage">the old Woman suffered that cruel Death, in a Pitch-Barrel, in <em>June</em> following, at <em>Dornoch</em>, the Head Borough of that County.</span></p>
 <p>In the Introduction to the Chapter under the Title of Witchcraft in <em>Nelson’s Justice</em>, which I have by me, there are these Words: “It seems plain that there are <em>Witches</em>, because Laws have been made to punish such Offenders, though few have been convicted of <em>Witchcraft</em>.” …</p>
 </div>
+</div>
+</section>
+
+<section id="dornoch-today" class="passage">
+<h2>Dornoch today</h2>
+<p>Wikipedia’s article on <a href="https://en.wikipedia.org/wiki/Janet_Horne">Janet Horne</a> gathers what later writers added to Burt’s two sentences: that the old woman showed signs of senility; that her daughter had deformed hands and feet, and the neighbours said the mother had ridden her as a pony to the Devil, who shod her; and that the sheriff, Captain David Ross, tried and sentenced both women quickly. The article adds that the witchcraft acts were repealed in Scotland nine years after her death. None of these details is in Burt, and this edition has not checked them against the older sources Wikipedia cites.</p>
+<div class="figure-pair">
+<figure><a href="../assets/img/ref/dornoch-witchs-stone.jpg"><img src="../assets/img/ref/dornoch-witchs-stone.jpg" alt="A small lichen-covered standing stone on a bed of gravel in a mown lawn, with two tall pines and a golf links behind" loading="lazy"></a><figcaption>The Witch’s Stone at Littletown, Dornoch, said to mark the place of the burning. <span class="credit">Photo: <a href="https://www.geograph.org.uk/photo/3976236">JThomas, geograph.org.uk</a> · CC BY-SA 2.0</span></figcaption></figure>
+<figure><a href="../assets/img/ref/dornoch-cathedral.jpg"><img src="../assets/img/ref/dornoch-cathedral.jpg" alt="A small stone cathedral with a central tower and slate spire, seen across a churchyard of old gravestones and green grass" loading="lazy"></a><figcaption>Dornoch Cathedral, in the town where the burning took place. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Dornoch_Cathedral_and_cemetery_seen_from_the_east.jpg">Ymblanter, Wikimedia Commons</a> · CC BY-SA 4.0</span></figcaption></figure>
 </div>
 </section>
 
