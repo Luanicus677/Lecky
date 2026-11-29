@@ -781,7 +781,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^182]: The Carmelites had existed before upon Mount Carmel, and had even traced their origin to the prophet Elijah; but they were transferred to Europe, reorganised, and greatly multiplied in the thirteenth century.
 
-[^183]: Montalembert, Moines cT Occident, In trod. pp. 199, 200.
+[^183]: <a class="popup-ref" href="../ref/montalembert-moines-doccident.html#joseph-ii-cxcix">Montalembert, Moines cT Occident, In trod. pp. 199, 200.</a>
 
 [^184]: Among the ancients the Phenician colonies, and a few others of less importance, were no doubt commercial, but the immense majority were due either to the love of migration natural to a barbarous people, or to an excess of population, or to a desire when vanquished to escape servitude, or to a fear of invasion, or to the spirit of conquest. The substitution of the industrial for the military colonial system is one of the important changes in history, and on the whole, perhaps, it cannot be better dated than from the Portuguese colonial empire, which Vasco di Gama founded, and Albuquerque consolidated.
 
