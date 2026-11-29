@@ -115,3 +115,15 @@ Vol. II ch. VI (now the lowest share) 109/189 → 121/189. 12 notes linked.
   Llorente (1809-13, MASP, PD) and Goya's Escena de Inquisicion (1808-12, RABASF, PD; the page's card picture), and Berruguete's
   St Dominic presiding over an auto-da-fe (c. 1493-99, Prado, PD) in the Seville section. Rejected: 1770 view of the Castle of
   San Jorge (unknown artist, date only from a blog). thumb-source now also sets og:image; thumbnail regex allows extra attributes.
+- Picture-research skill used on the two most-linked one-picture pages.
+  Malleus (all three are figure.wide at section ends: the sections' prose paragraphs are too short for floats):
+  Kininger's incubi in hair-273 (Commons Incubus.jpg, PD-Art; Commons dates it 1795, Wikipedia's Incubus caption 1879:
+  the caption gives both); Baldung's Witches' Sabbath 1510 in femina-65 (Met 19.28.2, CC0; card picture); Wickiana
+  execution at Baden, 4 Nov 1585, in cologne-461, tied to the "secular arm" sentence (Wickiana5.jpg, PD-Art).
+  Hutchinson: Devon witches plaque, Rougemont Castle, floated in last-three-1682 (Witchplaque.JPG, PD-self Totnesmartin;
+  it names Alice Molland d. 1685, whose hanging Wikipedia says is unrecorded); German engraving of Mora 1670 wide in
+  mohra-1670 (Häxprocess_Mora_1670.jpg, PD-old-100); new section hopkins-book after lowes-90 with a pair: the Discovery
+  of Witches 1647 frontispiece and title (PD) and the swimming-test woodcut from Summers's 1928 reprint, p. 48
+  (DiscoveryOfWitches-p48.png, PD; original source not identified; card picture, chosen by the owner).
+  Not used: Brandeston church (Geograph 1424549, CC BY-SA 2.0; Lowes's parish not verified here).
+  tools/make_thumbs.py: figures may set data-thumb-y / data-thumb-x to move the card crop (documented in the skill).

@@ -93,6 +93,9 @@ page images. If one of these holds the perfect picture, tell the owner, who can 
 - **`figure.title-page.large.centered`** for a single tall picture at the top of a page (the About page’s statue).
 - **Card picture:** the page’s thumbnail is its first title page, else its first facsimile. Add class `thumb-source` to the most
   striking figure to use it instead (Bentham’s auto-icon), then run `tools/make_thumbs.py`. It also becomes the link preview.
+  The card is a 360×240 crop from the top (tall pictures) or left (wide ones); if the subject is elsewhere, add
+  `data-thumb-y="0.63"` (or `data-thumb-x`) to the figure: the centre of the crop as a fraction of the height (width).
+  Delete the old thumbnail before re-running when only the crop changed. Look at the card once.
 - **Files:** 600–700 px wide for pairs and floats, 900–1000 px for wide figures, JPEG quality 80, in `assets/img/ref/`
   (source pages), `assets/img/rationalism/<chapter>/` (chapters) or `assets/img/about/`.
 

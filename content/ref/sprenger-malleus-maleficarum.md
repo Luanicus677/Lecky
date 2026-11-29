@@ -67,6 +67,7 @@ abstract: |
 </div>
 
 <p>The question-number difference may be a slip, or a difference between editions: the 1486 and later editions are numbered differently, and only the Lyon 1620 has been checked here.</p>
+<figure class="wide"><a href="../assets/img/ref/malleus-kininger-incubi.jpg"><img src="../assets/img/ref/malleus-kininger-incubi.jpg" alt="A woman in white asleep on a bed, her hair loose; two winged demons lean over her, one holding up a torch and a dagger" loading="lazy"></a><figcaption>Incubi at a sleeping woman’s bed, by Vincenz Georg Kininger. Its Commons record dates it 1795; Wikipedia’s article on the <a href="https://en.wikipedia.org/wiki/Incubus">incubus</a> captions it 1879. Added by this edition. <span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Incubus.jpg">Wikimedia Commons</a> · public domain</span></figcaption></figure>
 </section>
 
 <section id="exorcism-305" class="passage">
@@ -120,6 +121,7 @@ abstract: |
 <p>It is plain in the first woman, that by nature she has less faith, since when the serpent asked her why they did not eat of every tree of paradise, she answered “Of every”, etc., “lest perhaps we die”: in which she showed that she doubted and had no faith in the words of God. All of which the etymology of the name also demonstrates. <span class="cited-passage">For <em>Femina</em> is said to come from <em>Fe</em> and <em>minus</em>, because she always has and keeps less faith:</span> and this by nature, as regards fidelity; although by grace and nature faith never failed in the most blessed Virgin, whereas in all the men it had failed at the time of Christ’s Passion.</p>
 </div>
 </div>
+<figure class="wide thumb-source"><a href="../assets/img/ref/malleus-baldung-witches-sabbath.jpg"><img src="../assets/img/ref/malleus-baldung-witches-sabbath.jpg" alt="Woodcut of naked women at night under a dead tree: one rides backwards through the air on a goat, three crouch round a pot from which a stream of vapour rises" loading="lazy"></a><figcaption><a href="https://en.wikipedia.org/wiki/Hans_Baldung">Hans Baldung Grien</a>, <em>The Witches’ Sabbath</em>, 1510: a chiaroscuro woodcut in two blocks, printed in grey and black (Metropolitan Museum of Art, New York, 19.28.2). It was made 24 years after the <em>Malleus</em> first appeared, and every witch in it is a woman. Added by this edition. <span class="credit"><a href="https://commons.wikimedia.org/wiki/File:The_Witches%27_Sabbath_MET_DP826749.jpg">Metropolitan Museum of Art, via Wikimedia Commons</a> · CC0</span></figcaption></figure>
 </section>
 
 <section id="maleficiendo-26" class="passage">
@@ -272,6 +274,7 @@ abstract: |
 </div>
 
 <p>Lecky has turned the inquisitors’ complaint about incautious preachers into a condemnation by the Cologne doctors of a “rebellion”. The facts of the preachers’ statement are right; the framing and the doctors’ part are his own.</p>
+<figure class="wide"><a href="../assets/img/ref/malleus-wickiana-baden-1585.jpg"><img src="../assets/img/ref/malleus-wickiana-baden-1585.jpg" alt="Coloured drawing of three bodies on a blazing pyre of logs, with officials on foot and on horseback and an executioner stoking the fire with a pole" loading="lazy"></a><figcaption>The secular arm at work a century later: the execution of three witches at Baden in Switzerland on 4 November 1585, from the <a href="https://en.wikipedia.org/wiki/Wickiana">Wickiana</a>, the news collection of the Zürich clergyman Johann Jakob Wick (Zentralbibliothek Zürich). The inquisitors complain above that preachers’ sermons had sometimes taken from the secular arm the power to punish witches. Added by this edition. <span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Wickiana5.jpg">Wikimedia Commons</a> · public domain</span></figcaption></figure>
 </section>
 
 <section id="further-reading">
