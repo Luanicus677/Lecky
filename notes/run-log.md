@@ -104,3 +104,5 @@ Vol. II ch. VI (now the lowest share) 109/189 → 121/189. 12 notes linked.
 - ALL: 605/850 linked; 169 unlinked notes cite a work.
 - Questions for the owner: Lecky's figure discrepancies (Montalembert 124 to 184, Babbage 132 to 123) look like printer's digit
   slips. Should they also go on as-printed.md, or stay only on "Lecky and his sources"?
+- Codex XV.7.8: + Missorium of Theodosius I (Theodosius I with Valentinian II and Arcadius; photo of the Mérida replica, CC BY 3.0,
+  captioned as a replica; the 1911 Britannica plate of the original is PD but Commons rate-limited the download).
