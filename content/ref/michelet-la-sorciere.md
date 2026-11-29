@@ -29,6 +29,7 @@ abstract: |
 </div>
 </div>
 <p>Lecky’s ch. I note 2 cites “Michelet, <i>La Sorcière</i>, p. 10” (with Wright) for “Seven thousand victims are said to have been burned at Treves, six hundred by a single bishop of Bamberg, and eight hundred in a single year in the bishopric of Wurtzburg.” Seven thousand and eight hundred are here; Bamberg’s six hundred is not (this page says fifteen hundred), and “in a single year” is Lecky’s rendering of “almost in one batch”. The Geneva date on this page is printed 1513; on p. 206 it is 1515.</p>
+<figure class="wide"><a href="../assets/img/ref/bamberg-malefizhaus-1627.jpg"><img src="../assets/img/ref/bamberg-malefizhaus-1627.jpg" alt="Engraving: a large two-storey house with a tall roof, with German text panels above and two floor plans of its cells below" loading="lazy"></a><figcaption>The Bamberg <i>Malefizhaus</i> or <i>Drudenhaus</i>, where people accused of witchcraft were imprisoned and interrogated under torture: copper engraving of 1627, with its floor plans (Staatsbibliothek Bamberg). <span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Bamberger_Malefizhaus_1627_Staatsbiblithek_Bamberg.jpg">Wikimedia Commons</a> · public domain</span></figcaption></figure>
 </section>
 
 <section id="geneva-206" class="passage">

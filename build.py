@@ -499,6 +499,13 @@ def main():
 
     BACKLINKS.update(collect_backlinks())
     collect_refmeta()
+    # Cache-busting: every CSS/JS link carries ?v=<hash of the assets and the source list>, so a
+    # reader's browser fetches new code as soon as it changes (GitHub Pages lets browsers cache 10 min).
+    import hashlib
+    h = hashlib.md5(str(len(REFMETA)).encode())
+    for f in sorted((ASSETS / "css").glob("*.css")) + sorted((ASSETS / "js").glob("*.js")):
+        h.update(f.read_bytes())
+    env.globals["av"] = h.hexdigest()[:8]
     print("Rendering pages:")
     for src in sorted(CONTENT.rglob("*.md")):
         rel = src.relative_to(CONTENT)

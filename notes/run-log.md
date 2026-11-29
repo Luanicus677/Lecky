@@ -74,4 +74,9 @@ Vol. I ch. III 101/184 → 109/184; then vol. II ch. VI 105/189 → 109/189. 12 
   unchecked), Witch's Stone (geograph, CC BY-SA 2.0) and Dornoch Cathedral (Commons, CC BY-SA 4.0).
 - Not done: a picture of the ivory cover of Charles the Bald's Gospel-book that Maury describes (no Commons file could be matched to it
   with confidence).
+- Later the same day: About shows only the statue (portrait removed, owner's choice). build.py now stamps every CSS/JS link with
+  ?v=<hash> so browsers fetch new code at once (the owner saw no Wiktionary popup because of a cached popups.js).
+  Pictures from Wikipedia's "Classification of demons" and "Witch trials in the early modern period" articles: Schongauer's
+  Temptation of St Anthony (vol1-ch1 #werewolves), the Louisa Mabree cage-of-cats aquatint (vol1-ch1 #france; case unidentified),
+  Klontzas's Hell (vol1-ch3 #decline-of-hell), the 1627 Bamberg Malefizhaus engraving (michelet-la-sorciere #treves-bamberg).
 

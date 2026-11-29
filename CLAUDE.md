@@ -76,7 +76,8 @@ article exists: curl status, 1 s apart). Gutenberg/Wikisource texts may be used,
 read Gallica, HathiTrust or Google Books page images: books only there go on the owner's list (see source-log DEAD ENDS).
 
 ## Tools
-- `python3 build.py` regenerates `docs/` (never hand-edit docs/; commit it). Also writes sitemap.xml/robots.txt.
+- `python3 build.py` regenerates `docs/` (never hand-edit docs/; commit it). Also writes sitemap.xml/robots.txt. It stamps CSS/JS links
+  with `?v=<hash>` (cache-busting); a page-specific `<script>` in content is not stamped.
   After a container restart: `pip install -r requirements.txt`.
 - `tools/coverage.py [--todo]`, `tools/linkcheck.py` (run after big edits), `tools/make_thumbs.py`, `tools/ia_page.sh`,
   `tools/gbox.py`, `tools/lecky_line.py`, `tools/hunt.py` (Muse full-text hunt for paraphrased quotations; try grep first).

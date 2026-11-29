@@ -3,16 +3,10 @@ title: About this edition
 description: "What readlecky.com is, how it is made, and how far it has got: the whole of Lecky’s History of Rationalism in Europe (1865), with <!-- SOURCE-COUNT --> source pages for the books his footnotes cite."
 heading: About this edition
 ---
-<div class="figure-pair">
-<figure>
-<a href="assets/img/about/lecky-portrait-elliott-fry.jpg"><img src="assets/img/about/lecky-portrait-elliott-fry.jpg" alt="Photographic portrait of Lecky in middle age: balding, with side-whiskers, wearing a wing collar and bow tie" loading="lazy"></a>
-<figcaption>Lecky, photographed by Elliott &amp; Fry. <span class="credit">From <em>The M. P. for Russia</em> (1909), <a href="https://archive.org/details/cu31924071191468/page/n279/mode/2up">scan at the Internet Archive</a> · public domain</span></figcaption>
-</figure>
-<figure>
+<figure class="title-page large centered">
 <a href="assets/img/about/lecky-statue-trinity.jpg"><img src="assets/img/about/lecky-statue-trinity.jpg" alt="Bronze statue of Lecky, seated in a high-backed chair with a book on his knee, on a granite plinth inscribed LECKY, with trees and brick buildings behind" loading="lazy"></a>
 <figcaption>William Goscombe John’s 1906 bronze of Lecky at <a href="https://en.wikipedia.org/wiki/Trinity_College_Dublin">Trinity College Dublin</a>. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Goscombe_John_-_WEH_Lecky_statue_(1906).jpg">Illustratedjc, Wikimedia Commons</a> · CC BY-SA 4.0</span></figcaption>
 </figure>
-</div>
 
 ## Who Lecky was
 

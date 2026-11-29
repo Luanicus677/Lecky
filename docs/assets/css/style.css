@@ -1334,6 +1334,7 @@ figure.title-page { float: right; width: 260px; max-width: 45%; margin: 0.3em 0 
 figure.title-page img { width: 100%; height: auto; border: 1px solid var(--border); box-shadow: 0 1px 4px rgba(0,0,0,0.15); }
 figure.title-page figcaption { font-size: 0.8em; line-height: 1.35; margin-top: 0.4em; text-align: left; }
 figure.title-page.large { width: 340px; }
+figure.title-page.centered { float: none; margin: 0.5em auto 1.8em; }
 @media (max-width: 650px) { figure.title-page, figure.title-page.large { float: none; width: auto; max-width: 300px; margin: 1em auto; } }
 
 /* Source pages: English first, the original language folded away (build.py fold_originals). */
