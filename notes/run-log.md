@@ -109,3 +109,5 @@ Vol. II ch. VI (now the lowest share) 109/189 → 121/189. 12 notes linked.
 - Bentham, Defence of Usury: new first section with Bentham's auto-icon (CC BY-SA 2.0) and Stoddart's Adam Smith on the Royal Mile
   (CC BY-SA 4.0, FoP-UK); new section 'Bentham the projector' with Reveley's 1791 panopticon plan (CC BY-SA 4.0). New option: class
   thumb-source on a figure makes it the page's card picture (build.py + make_thumbs.py); the auto-icon is Bentham's card.
+- Picture research written up as a project skill: .claude/skills/picture-research/SKILL.md (with the Bentham mood board as
+  example); new tools/picture_board.py (Wikipedia/Commons/Openverse/Cleveland candidates -> numbered board) and tools/commons_info.py.
