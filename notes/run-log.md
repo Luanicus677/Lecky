@@ -127,3 +127,12 @@ Vol. II ch. VI (now the lowest share) 109/189 → 121/189. 12 notes linked.
   (DiscoveryOfWitches-p48.png, PD; original source not identified; card picture, chosen by the owner).
   Not used: Brandeston church (Geograph 1424549, CC BY-SA 2.0; Lowes's parish not verified here).
   tools/make_thumbs.py: figures may set data-thumb-y / data-thumb-x to move the card crop (documented in the skill).
+- Gibbon page (had no pictures). Both notes now checked on Gibbon's own printings, with facsimiles: ch. XXVIII note 56 in
+  vol. III, London 1781 (bim_eighteenth-century_the-history-of-the-decli_gibbon-edward_1781_7, p. 89 = n100; same wording
+  as Gutenberg); the Aliturus note in a 1776 printing of vol. I (bim_..._gibbon-edward_1776, notes at end of volume,
+  pp. lxxviii-lxxix = n687-688), where it is note [39] (Gutenberg: 40) and cites Josephus "c. 3." (Gutenberg: "c. 2").
+  The p. lxxix strip has its contrast raised (show-through); the caption says so. Pictures: "The Luminous Historian",
+  caricature of Gibbon, W. Holland 1788, attrib. Rev. James Douglas, BM 1868,0808.5781 (PD-scan; card picture);
+  Theophilus on the Serapeum, Alexandrian World Chronicle, 5th c. (PD-Art; Gibbon's ch. XXVIII narrates the demolition,
+  checked on the 1781 OCR); pair: Poppaea bust, Palazzo Massimo (GFDL, TcfkaPanairjdde) and theatre-masks mosaic,
+  Capitoline MC0392 (PD-Art; photo Carole Raddato CC BY-SA 2.0).
