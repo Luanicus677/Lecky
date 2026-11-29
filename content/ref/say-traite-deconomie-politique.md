@@ -59,5 +59,5 @@ abstract: |
 <p class="editorial-note">Translation: this edition’s draft.</p>
 </div>
 </div>
-<p>Later in the chapter (OCR) Say draws the consequence Lecky has in mind: “the importation of foreign products is favourable to the sale of native products”, since foreign goods can only be bought with the products of our own industry, land and capital, and “the prosperity of [one] country is favourable to all the others”.</p>
+<p>Later in the chapter (OCR) Say draws the consequence Lecky has in mind: “the importation of foreign products is favourable to the sale of native products”, since foreign goods can only be bought with the products of our own industry, land and capital, and that “the prosperity of his country is favourable to all the others”.</p>
 </section>
