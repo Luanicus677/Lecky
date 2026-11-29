@@ -15,7 +15,7 @@ W, H = 360, 240
 
 
 def first_image(text):
-    for cls in ("title-page", "facsimile"):
+    for cls in ("thumb-source", "title-page", "facsimile"):
         m = re.search(r'<figure class="[^"]*\b' + cls + r'\b[^"]*">.*?<img src="\.\./assets/img/ref/([^"]+)"', text, re.S)
         if m:
             return m.group(1)

@@ -61,6 +61,8 @@ Page shape (model: `content/ref/temple-observations-united-provinces.md`, `cypri
   rate-limits this machine (HTTP 429): wait, or fetch from the original source named on the file page (geograph, archive.org).
   Two pictures side by side: `<div class="figure-pair"><figure>…</figure><figure>…</figure></div>` (avoids the blank gap a tall
   float leaves beside a short paragraph). Links to en.wiktionary.org get popups like Wikipedia links.
+  The card picture (thumbnail) of a source page is the first `figure.title-page`, else the first `figure.facsimile`; add class
+  `thumb-source` to any figure to choose it instead (e.g. Bentham’s auto-icon), then run tools/make_thumbs.py.
 - Raw HTML skips the smart-quote pass: type ’ ‘ “ ” yourself (a straight ' right after a closing tag renders wrongly).
 - Footnote link: `<a class="popup-ref" href="../ref/<slug>.html#<section-id>">...</a>` around the citation words. Work-level
   links (no #) are allowed when the passage is not identified. Backlinks on source pages are automatic.

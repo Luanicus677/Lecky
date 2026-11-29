@@ -106,3 +106,6 @@ Vol. II ch. VI (now the lowest share) 109/189 → 121/189. 12 notes linked.
   slips. Should they also go on as-printed.md, or stay only on "Lecky and his sources"?
 - Codex XV.7.8: + Missorium of Theodosius I (Theodosius I with Valentinian II and Arcadius; photo of the Mérida replica, CC BY 3.0,
   captioned as a replica; the 1911 Britannica plate of the original is PD but Commons rate-limited the download).
+- Bentham, Defence of Usury: new first section with Bentham's auto-icon (CC BY-SA 2.0) and Stoddart's Adam Smith on the Royal Mile
+  (CC BY-SA 4.0, FoP-UK); new section 'Bentham the projector' with Reveley's 1791 panopticon plan (CC BY-SA 4.0). New option: class
+  thumb-source on a figure makes it the page's card picture (build.py + make_thumbs.py); the auto-icon is Bentham's card.

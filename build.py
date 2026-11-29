@@ -199,7 +199,7 @@ def collect_refmeta():
         if len(first) > 280:
             first = first[:277].rsplit(" ", 1)[0] + "\u2026"
         thumb = None
-        for cls in ("title-page", "facsimile"):
+        for cls in ("thumb-source", "title-page", "facsimile"):  # thumb-source: a figure chosen as the card picture
             m = re.search(r'<figure class="[^"]*\b' + cls + r'\b[^"]*">.*?<img src="\.\./assets/img/ref/([^"]+)"', body, re.S)
             if m:
                 name = Path(m.group(1)).with_suffix(".jpg").name
