@@ -683,6 +683,18 @@ Notes for continuing:
   1821 ed. `twotreatisesofg00lockuoft` (only First Treatise sect. 141, nations deriving themselves from heroes and "Jupiter and
   Saturn"). Romilly Memoirs 1840 vols 1-2 = `memoirsoflifeofs01romi`, `...02romi` (n184: statistics scattered, not done).
 
+- 29 Nov 2026 (scheduled run, 14:44 UTC; vol. II ch. VI). + tertullian-ad-nationes (PL 1 `..._1844_1`, cols. 575-576 = n305; here
+  image = usemap; n105); tertullian-de-spectaculis ch. 23 (cols. 655-656 = n345; n106). grotius II.12.20 (Whewell 1853 vol. II
+  `dejurebellietpac02grotuoft`, p. 73 = n82, image = usemap - 5; n51). turgot §§ XXVI-XXVII (Schelle vol. 3, files named
+  `Turgot-OC3_djvu.txt`, p. 157 = n157; n37). + smith-wealth-of-nations (Nelson 1852 one vol. `aninquiryintona00garngoog`, II.5 p. 149 =
+  n187; n172). + bentham-defence-of-usury (3rd ed. 1816 `defenceofusurysh00bentiala`, p. 134 = n145, p. 141 = n152; xml word boxes
+  misaligned, cropped by hand; n60). + say-traite-deconomie-politique (6th ed. 1841 `traitdconomi00sayjuoft`, image = usemap - 1:
+  I.2 p. 63 = n74, I.15 p. 138 = n149, II.8 p. 385 = n396; n23, n171, n180). chevalier-lettres: work-level link n178.
+  + babbage-economy-of-machinery (`oneconomymachin00babbgoog`, p. 5 = n41, p. 6 = n42; n176; Babbage 52 / 132 per cent, Lecky 51 / 123).
+  + demosthenes-olynthiacs (Kennedy tr., Bohn 1852 `olynthiacotherpu00demorich`, p. 37 = n46, p. 55 = n64; n100).
+  Michelet, Origines du droit (n68): 1837 vol. 1 `originesdudroit01michgoog`, 1890 ed. `originesdudroit00fagugoog` (OCR line
+  17773 "Juifs entre deux chiens, et la tête en bas"); not finished, page 368 not yet located in the 1837 volume.
+
 ## Engagement layer (24 Nov 2026; owner asked for a site that leads to long reading)
 
 - build.py builds, from the footnote links (`NOTE_REFS`: (chapter stem, note) -> source slugs) and `REFMETA` (title, plain-English

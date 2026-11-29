@@ -7,7 +7,7 @@ back_link:
   url: index.html
   text: Sources
 meta_rows:
-  - ["Author", "Demosthenes (384–322 BC), Athenian orator. The three <a href=\"https://en.wikipedia.org/wiki/Olynthiacs\"><em>Olynthiacs</em></a> urged Athens to help Olynthus against Philip of Macedon; behind them lies the <a href=\"https://en.wikipedia.org/wiki/Theorikon\">theoric fund</a>, the public money that paid citizens’ entry to the theatre."]
+  - ["Author", "Demosthenes, the Athenian orator. The three <a href=\"https://en.wikipedia.org/wiki/Olynthiacs\"><em>Olynthiacs</em></a> urged Athens to help Olynthus against Philip of Macedon; behind them lies the <a href=\"https://en.wikipedia.org/wiki/Theorikon\">theoric fund</a>, the public money that paid citizens’ entry to the theatre."]
   - ["Edition used", "<em>The Olynthiac and other Public Orations of Demosthenes</em>, translated by Charles Rann Kennedy (London: Bohn’s Classical Library, 1852): Internet Archive <a href=\"https://archive.org/details/olynthiacotherpu00demorich\">olynthiacotherpu00demorich</a>; Kennedy’s argument to the First Olynthiac, p. 37 = <a href=\"https://archive.org/details/olynthiacotherpu00demorich/page/n46/mode/2up\">n46</a>; Third Olynthiac, p. 55 = <a href=\"https://archive.org/details/olynthiacotherpu00demorich/page/n64/mode/2up\">n64</a>. An English translation; the Greek was not consulted."]
   - ["Cited in", "Rationalism, vol. II, ch. VI, <a href=\"../rationalism/vol2-ch6.html#fn100\">note 100</a>."]
   - ["Status", "Both passages read on the page images and transcribed. They are our identification: Lecky cites only “the Olynthiacs”."]

@@ -84,3 +84,23 @@ Vol. I ch. III 101/184 → 109/184; then vol. II ch. VI 105/189 → 109/189. 12 
   and the emperors who made it" with Louvre busts of Theodosius II (CC BY 2.5) and Valentinian III (CC BY-SA 4.0) and two pages of
   BnF MS lat. 9643 (6th c., PD). Facts from Wikipedia (Codex Theodosianus: commission 429, published 438, in force 1 Jan 439).
 
+## 2026-11-29 14:44–15:06 UTC (scheduled run; worker restarted at about 15:06, wrap-up at 16:43)
+Vol. II ch. VI (now the lowest share) 109/189 → 121/189. 12 notes linked.
+- New source pages (read on page images, crops, translation drafts): tertullian-ad-nationes (n105), smith-wealth-of-nations (n172),
+  bentham-defence-of-usury (n60), say-traite-deconomie-politique (n23, n171, n180), babbage-economy-of-machinery (n176),
+  demosthenes-olynthiacs (n100). Extended: tertullian-de-spectaculis ch. 23 (n106), grotius II.12.20 (n51), turgot §§ XXVI-XXVII (n37).
+  Work-level link: chevalier-lettres-sur-lorganisation-du-travail (n178).
+- Findings (added to lecky-and-his-sources):
+  - Babbage gives the towns' growth 1801-1831 as **132** per cent and Great Britain's as about 52; Lecky prints 123 and 51 (checked
+    on Lecky's page image). Another apparent digit transposition, like Montalembert's 124/184.
+  - Tertullian's man burnt alive as Hercules was in the gladiators' arena, seen "often"; Lecky puts him at the end of a tragedy,
+    "occasionally".
+  - Grotius on usury is cautious: the arguments that it breaks natural law "are not such as compel assent"; Lecky says he maintained
+    "strongly" that it did not (noted on the Grotius page only).
+  - The capital penalty for proposing to divert the Athenian theatre fund is in the translator Kennedy's note, not in Demosthenes' text.
+- Not finished: Michelet, Origines du droit p. 368 (n68), see source-log.
+- The worker process restarted mid-run; the run overran its window, and wrap-up was done at 16:43 UTC.
+- Linkcheck: 0 broken links. Muse not used ($0).
+- ALL: 605/850 linked; 169 unlinked notes cite a work.
+- Questions for the owner: Lecky's figure discrepancies (Montalembert 124 to 184, Babbage 132 to 123) look like printer's digit
+  slips. Should they also go on as-printed.md, or stay only on "Lecky and his sources"?
