@@ -229,8 +229,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-desc">Augustine on lending at interest (Migne PL 36), quoted in ch. VI, note 27, with small differences.</div>
 </li>
 <li>
-<div class="work-title"><a class="popup-ref" href="turgot-memoire-sur-les-prets-dargent.html">Turgot, <em>Mémoire sur les prêts d’argent</em></a><span class="work-status">1 passage</span></div>
-<div class="work-desc">Turgot on the lawyers’ adoption of the theologians’ “alienation of capital” (Œuvres, ed. Schelle, vol. 3, p. 168), quoted in ch. VI, note 30.</div>
+<div class="work-title"><a class="popup-ref" href="turgot-memoire-sur-les-prets-dargent.html">Turgot, <em>Mémoire sur les prêts d’argent</em></a><span class="work-status">2 passages</span></div>
+<div class="work-desc">Turgot on the lawyers’ adoption of the theologians’ “alienation of capital” (Œuvres, ed. Schelle, vol. 3, p. 168); Pothier’s and Aquinas’s argument against interest, “a tissue of errors and equivocations” (§§ XXVI–XXVII, pp. 157–158). Cited in ch. VI, notes 30, 37.</div>
 </li>
 <li>
 <div class="work-title"><a class="popup-ref" href="ventura-le-pouvoir-politique-chretien.html">Ventura, <em>Le pouvoir politique chrétien</em></a><span class="work-status">1 passage</span></div>
