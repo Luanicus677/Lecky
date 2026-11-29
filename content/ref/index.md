@@ -928,4 +928,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="matthew-of-westminster-flores-historiarum.html">Matthew of Westminster, <em>Flores Historiarum</em></a><span class="work-status">2 passages</span></div>
 <div class="work-desc">Erigena at Charles the Bald’s table: “how far is a Scotus from a Sotus?” “Only a table’s width” (A.D. 883); Pope Silvester II’s talking head, his mass “at Jerusalem” and his sweating tomb (A.D. 998), with no oxen in it. Yonge’s translation, 1853. Cited in vol. I, ch. III, notes 102, 146.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="magnin-origines-du-theatre.html">Magnin, <em>Les origines du théâtre moderne</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The mysteries showed initiates “the dramatised dogma of future punishments and rewards”, Elysium and Tartarus; Magnin limits these shows to the Lesser Mysteries (tome I, 1838, pp. 83–84 = Lecky’s pages). Cited in vol. I, ch. III, note 143.</div>
+</li>
 </ul>

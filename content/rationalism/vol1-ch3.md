@@ -836,7 +836,7 @@ It has been said that the tendency of religious thought in the present day 'is a
 
 [^142]: <a class="popup-ref" href="../ref/denis-idees-morales.html#expiation-105">*Ibid.* pp. 104–106.</a>
 
-[^143]: On the place representations of Tartarus had in the mysteries, see Magnin, *Origines du Théâtre*, tom. i. pp. 81–84.
+[^143]: On the place representations of Tartarus had in the mysteries, see <a class="popup-ref" href="../ref/magnin-origines-du-theatre.html#tartare-83">Magnin, *Origines du Théâtre*, tom. i. pp. 81–84.</a>
 
 [^144]: The Manichæans are said to have believed that the souls of the dead were purified in the sun; that they were then borne in the moon to the angels; and that the phases of the moon were caused by the increase or diminution of the freight. (Beausobre, *Hist. Critique du Manichéisme*, tom. i. pp. 243–244.)
 
