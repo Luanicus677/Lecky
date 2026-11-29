@@ -767,7 +767,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^175]: Amongst others, Colbert.
 
-[^176]: There are some striking, though now rather ancient, statistics on this point in Babbage On Machines, ch. i. In 1830, the noncultivators were in Italy as 31 to 100; in France, as 50 to 100; in England, as 200 to 100. During the first thirty years of the century, the population of England increased about fifty-one per cent.; that of the great towns, 123 per cent.
+[^176]: There are some striking, though now rather ancient, statistics on this point in <a class="popup-ref" href="../ref/babbage-economy-of-machinery.html#table-p5">Babbage On Machines, ch. i.</a> In 1830, the noncultivators were in Italy as 31 to 100; in France, as 50 to 100; in England, as 200 to 100. During the first thirty years of the century, the population of England increased about fifty-one per cent.; that of the great towns, 123 per cent.
 
 [^177]: Even Voltaire said, <span class="foreign" lang="fr">‘Telle est la condition humaine, que souhaiter la grandeur de son pays c'est souhaiter du mal à ses voisins.... Il est clair qu'un pays ne peut gagner sans qu'un autre perd,'</span><span class="translation editorial" lang="en">[Such is the human condition that to wish for the greatness of one’s country is to wish harm to one’s neighbours. . . . It is clear that one country cannot gain without another losing.]</span> (Diet. Phil, art. Patrie.) <a class="popup-ref" href="../ref/voltaire-dictionnaire-philosophique-patrie.html#patrie">source page</a>
 
