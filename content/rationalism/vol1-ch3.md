@@ -792,7 +792,7 @@ It has been said that the tendency of religious thought in the present day 'is a
 
 [^120]: Laplace, who has done more than anyone else to systematise arguments from probability, and who will certainly not be accused of any desire to subordinate science to theology, states the argument for design derived from the motions of the planetary bodies in the following almost bewildering terms: <span class="foreign" lang="fr">'Des phénomènes aussi extraordinaires ne sont point dûs à des causes irrégulières. En soumettant au calcul leur probabilité, on trouve qu'il y a plus de deux cents mille milliards à parier contre un qu'ils ne sont point l'effet du hasard.'</span><span class="translation editorial" lang="en">[Phenomena so extraordinary are not due to irregular causes. Submitting their probability to calculation, one finds that the odds are more than two hundred thousand billion to one that they are not the effect of chance.]</span>—<a class="popup-ref" href="../ref/laplace-exposition-du-systeme-du-monde.html#deux-cent-mille-milliards">*Système du Monde*, liv. v. c. 6.</a>
 
-[^121]: Lemoine, *Le Vitalisme de Stahl*, p. 6.
+[^121]: <a class="popup-ref" href="../ref/lemoine-vitalisme-de-stahl.html#harvey-p6">Lemoine, *Le Vitalisme de Stahl*, p. 6.</a>
 
 [^122]: <a class="popup-ref" href="../ref/la-peyrere-men-before-adam.html">*Systema Theologicum ex Præ-Adamitarum Hypothesi*, pars i.</a> The second part never appeared.
 

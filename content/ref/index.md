@@ -936,4 +936,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="loiseleur-crimes-et-peines.html">Loiseleur, <em>Les crimes et les peines</em></a><span class="work-status">2 passages</span></div>
 <div class="work-desc">Beccaria’s treatise, “a warm pamphlet” greeted everywhere with enthusiasm (p. 335); torture abolished in France in steps, 1780, 1788 (provisionally) and 1789 (p. 337; Paris 1863 = Lecky’s pages). Cited in vol. I, ch. III, notes 157, 159.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="lemoine-vitalisme-de-stahl.html">Lemoine, <em>Le vitalisme et l’animisme de Stahl</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">After Harvey, physicians found every disease in the circulation and made the body “a hydraulic machine” (Paris 1864, p. 6 = Lecky’s page). Cited in vol. I, ch. III, note 121.</div>
+</li>
 </ul>
