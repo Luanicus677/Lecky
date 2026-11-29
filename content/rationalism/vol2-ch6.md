@@ -759,7 +759,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^171]: Say, Traité d'Économie Politique, liv. i. ch. 2.
 
-[^172]: Wealth of Nations, book ii. ch. 5.
+[^172]: <a class="popup-ref" href="../ref/smith-wealth-of-nations.html#nature-labours">Wealth of Nations, book ii. ch. 5.</a>
 
 [^173]: As long as the good land to be cultivated is practically unlimited relatively to the population, no rent is paid. When, however, the best land no longer sufficiently supplies the wants of an increased population, it will still continue to be cultivated; but it will be necessary also to cultivate land of an inferior quality. The cost of the production of a given quantity of the best corn will necessarily be greater when derived from the latter than when derived from the former; but when brought to the market, all corn of the same quality will bear the same price, and that price will be regulated by the cost of production which is greatest (for no one would cultivate the bad land if the sale of its produce did not compensate for his outlay), so that in the sale of corn of the same quality at the same price, the profits of the possessors of the good, will be greater than the profits of the possessors of the bad land. This difference is the origin of rent, which is, therefore, not a primal element of agriculture, and which has not, as Adam Smith supposed, any influence on price.
 
