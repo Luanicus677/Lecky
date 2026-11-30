@@ -1000,4 +1000,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="fromondus-ant-aristarchus.html">Fromondus, <em>Ant-Aristarchus</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">The decree of the Index of 5 March 1616 against Copernicus, Zúñiga and Foscarini, as printed by a Louvain defender of the earth’s immobility (Antwerp 1631), p. 18; Lecky’s “dictos hic Copernicum” is Fromondus’s “dictos Nic. Copernicum”. Cited in vol. I, ch. III, note 101.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="marangoni-sancta-sanctorum.html">Marangoni, <em>Istoria della Cappella di Sancta Sanctorum</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The portrait Christ sent to Abgar of Edessa, “divinely portrayed on a linen cloth” and kept at San Silvestro in Capite; the letters apocryphal but “not condemned as false” (Rome 1747), pp. 235–236. Cited in vol. I, ch. III, note 35.</div>
+</li>
 </ul>
