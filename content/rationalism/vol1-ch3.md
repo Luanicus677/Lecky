@@ -559,7 +559,7 @@ It has been said that the tendency of religious thought in the present day 'is a
 
 [^11]: Marangoni, *Delle Cose Gentilesche*, p. 45. <a class="popup-ref" href="../ref/marangoni-cose-gentilesche.html#orfeo-45">source page</a>
 
-[^12]: All this is fully discussed in Marangoni.
+[^12]: All this is fully discussed in <a class="popup-ref" href="../ref/marangoni-cose-gentilesche.html#genj-xix">Marangoni</a>.
 
 [^13]: *Ibid.* p. 45; <a class="popup-ref" href="../ref/marangoni-cose-gentilesche.html#orfeo-45">source page</a> Raoul Rochette, *Tab. des Cat.*
 
