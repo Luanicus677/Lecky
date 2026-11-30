@@ -988,4 +988,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="collin-de-plancy-dictionnaire-infernal.html">Collin de Plancy, <em>Dictionnaire infernal</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Swinden’s hell in the sun, “because the sun is the perpetual fire”, and sunspots caused by “the too great number of people sent there”, an addition by unnamed “some”, not early theologians (art. “Enfer”, 1825). Cited in vol. I, ch. III, note 177.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="strutt-sports-and-pastimes.html">Strutt, <em>The Sports and Pastimes of the People of England</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Throwing at cocks on Shrove Tuesday, the lamed birds propped up with sticks; More’s “cok-stele”, a skill of the child in his “state of childhood”, not a boast of his own (ed. Hone, 1845, p. 283). Cited in vol. I, ch. III, note 131.</div>
+</li>
 </ul>
