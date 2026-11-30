@@ -695,6 +695,20 @@ Notes for continuing:
   Michelet, Origines du droit (n68): 1837 vol. 1 `originesdudroit01michgoog`, 1890 ed. `originesdudroit00fagugoog` (OCR line
   17773 "Juifs entre deux chiens, et la tête en bas"); not finished, page 368 not yet located in the 1837 volume.
 
+- 30 Nov 2026 (scheduled run, 02:43 UTC; vol. I ch. III). + mone-lateinische-hymnen (vol. II `lateinischehymne02moneuoft`, no. 460
+  p. 172 = n195, no. 465 p. 176 = n199, note p. 177 = n200; image = usemap - 1; n30). + king-psalter-of-the-blessed-virgin (Dublin 1840
+  `ThePsalterOfTheBVM`, p. 10 = n16, p. 38 = n44; n33). + collin-de-plancy-dictionnaire-infernal (2nd ed. 1825 vol. II `b33284842_0002`,
+  art. Enfer p. 430 = n439; 1844 ed. `dictionnaireinfe00coll_0`; n177). + strutt-sports-and-pastimes (ed. Hone 1845
+  `sportspastimesof00stru`, p. 283 = n350, xml usemap 0353; n131). marangoni-cose-gentilesche ch. XIX (`gri_33125010851489`,
+  p. 64 = n87, p. 65 = n88: image = page + 23 here, not + 21 as at p. 45; n12). + raxo-de-cometis (1578 `decometisetprod00drougoog`,
+  Google scan; book III opening = n77, book IV ch. XVII fol. 81 = n178, 81v = n179; book I-II catalogue of comets incl. Attila 448
+  near txt line 3377, about n76-77, not read; n114). + fromondus-ant-aristarchus (1631 `libertifromondia00froi`, p. 18 = n33,
+  image = page + 15; also `bub_gb_USY5hNg1USMC`, `antaristarchuss00unkngoog`; n101). + marangoni-sancta-sanctorum (1747
+  `gri_33125008477321`, p. 153 = n184, p. 154 = n185, p. 235 = n268, p. 236 = n269, p. 237 = n270; n35, n36).
+  Fromondus's other works on archive.org: Meteorologica 1627 (`libertifromondim00froi`, `bub_gb_K8pqjAJHZvMC`), Labyrinthus 1631.
+  DEAD END: Fromondus, Vesta, sive Anti-Aristarchi Vindex (Antwerp 1634; vol1-ch3 n100): no archive.org hit for title or author.
+
+
 ## Engagement layer (24 Nov 2026; owner asked for a site that leads to long reading)
 
 - build.py builds, from the footnote links (`NOTE_REFS`: (chapter stem, note) -> source slugs) and `REFMETA` (title, plain-English

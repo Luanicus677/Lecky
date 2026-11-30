@@ -136,3 +136,28 @@ Vol. II ch. VI (now the lowest share) 109/189 → 121/189. 12 notes linked.
   Theophilus on the Serapeum, Alexandrian World Chronicle, 5th c. (PD-Art; Gibbon's ch. XXVIII narrates the demolition,
   checked on the 1781 OCR); pair: Poppaea bust, Palazzo Massimo (GFDL, TcfkaPanairjdde) and theatre-masks mosaic,
   Capitoline MC0392 (PD-Art; photo Carole Raddato CC BY-SA 2.0).
+
+## 2026-11-30 02:43–03:10 UTC (scheduled run)
+Vol. I ch. III (lowest share) 109/184 → 118/184. 9 notes linked: n12, n30, n33, n35, n36, n101, n114, n131, n177.
+- New source pages (read on page images, crops, translation drafts): mone-lateinische-hymnen (n30), king-psalter-of-the-blessed-virgin
+  (n33), collin-de-plancy-dictionnaire-infernal (n177), strutt-sports-and-pastimes (n131), raxo-de-cometis (n114),
+  fromondus-ant-aristarchus (n101, Lecky's edition and page), marangoni-sancta-sanctorum (n35, Lecky's edition and pages; n36).
+  Extended: marangoni-cose-gentilesche, new section on ch. XIX, the genii (n12).
+- Findings (lecky-and-his-sources unless noted):
+  - Becket's hymn: in Mone the "per aurem concepisti" hymn (no. 460) has no Becket ascription; the ascription "composita a beato
+    Thoma archiep. Cantuariensi" belongs to no. 465, a different hymn with the same first line.
+  - Plancy puts hell in the sun on Swinden's authority and the sunspots on unnamed "some"; Lecky's "early theologians" is not there.
+  - Strutt: the skill with the cock-stele is the child's in More's description of childhood; "accustomed to boast" is Lecky's.
+  - Marangoni ch. XIX argues the reverse of Lecky's "coalesced with guardian angels": the Church took its angels "not from the
+    genii of the Gentiles, but from the Holy Scriptures".
+  - The 1616 decree: Lecky's "censuit dictos hic Copernicum" is Fromondus's "dictos Nic. Copernicum" (checked on Lecky's page;
+    entered on as-printed.md, with a collation table on the source page).
+  - Marangoni defends the Abgar letters: placed among the apocrypha by Gelasius but "not condemned as false".
+- Curiosities: + "Propped up to be hit again" (Strutt), + "A comet in the seventh house" (Raxo).
+- Dead end: Fromondus, Vesta (1634), n100: not on archive.org.
+- Linkcheck: 0 broken links. Muse not used ($0).
+- ALL: 614/850 linked; 160 unlinked notes cite a work.
+- Questions for the owner: still open from the last run: should Lecky's apparent digit slips (Montalembert 124/184, Babbage
+  132/123) also go on as-printed.md? This run put the misquotation "hic" for "Nic." there, on the view that a misread word in a
+  quotation is a slip of the same kind.
+
