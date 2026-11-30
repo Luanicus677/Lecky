@@ -980,4 +980,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="mone-lateinische-hymnen.html">Mone, <em>Lateinische Hymnen des Mittelalters</em></a><span class="work-status">2 passages</span></div>
 <div class="work-desc">“Gaude virgo, mater Christi, quæ per aurem concepisti” (no. 460), and a different hymn with the same first line that two manuscripts ascribe to Thomas of Canterbury (no. 465); Freiburg 1854. Cited in vol. I, ch. III, note 30.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="king-psalter-of-the-blessed-virgin.html"><em>The Psalter of the Blessed Virgin Mary</em> (ascribed to Bonaventure)</a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The Psalms rewritten for the Virgin: “Dixit Dominus Dominæ nostræ”, “Domina mea in te speravi” (Robert King’s Latin–English edition, Dublin 1840). Cited in vol. I, ch. III, note 33.</div>
+</li>
 </ul>
