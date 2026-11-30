@@ -12,7 +12,7 @@ meta_rows:
   - ["Cited in", "Rationalism, vol. I, ch. III, <a href=\"../rationalism/vol1-ch3.html#fn33\">note 33</a>."]
   - ["Status", "Read on the page images and transcribed. The verses are our choice of examples of the substitution Lecky describes. His statement that the book was still “a popular book of devotion at Rome” has not been checked."]
 abstract: |
-  <p>Lecky calls the Psalter of St Bonaventura “an edition of the Psalms adapted to the worship of the Virgin, chiefly by the substitution of the word <i>domina</i> for the word <i>dominus</i>”. King’s edition shows exactly that. Psalm 109 (110 in the Hebrew numbering), “The Lord said unto my Lord”, reads here “Dixit Dominus Dominæ nostræ: sede mater mea a dextris meis”, “The Lord said unto our Lady: sit mother on my right hand”; and Psalm 7 opens “Domina mea in te speravi”, “O my Lady in thee have I put my trust”.</p>
+  <p>Lecky calls the Psalter of St Bonaventura “an edition of the Psalms adapted to the worship of the Virgin, chiefly by the substitution of the word <i>domina</i> for the word <i>dominus</i>”. King’s edition shows exactly that. Psalm 109 reads here “Dixit Dominus Dominæ nostræ: sede mater mea a dextris meis”, “The Lord said unto our Lady: sit mother on my right hand”; and Psalm 7 opens “Domina mea in te speravi”, “O my Lady in thee have I put my trust”.</p>
   <p>King, a Protestant controversialist, calls the work in his title a “parody on the Psalms of David” and devotes his book to whether Bonaventure really wrote it.</p>
 ---
 <section id="domina" class="passage">
