@@ -996,4 +996,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="raxo-de-cometis.html">Raxo, <em>De cometis</em></a><span class="work-status">2 passages</span></div>
 <div class="work-desc">An Aragonese physician’s four books on the portents of comets (1578): comets “always signify something portentous, horrible and mournful”, and a comet in the seventh house foretells discord everywhere. Cited in vol. I, ch. III, note 114.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="fromondus-ant-aristarchus.html">Fromondus, <em>Ant-Aristarchus</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The decree of the Index of 5 March 1616 against Copernicus, Zúñiga and Foscarini, as printed by a Louvain defender of the earth’s immobility (Antwerp 1631), p. 18; Lecky’s “dictos hic Copernicum” is Fromondus’s “dictos Nic. Copernicum”. Cited in vol. I, ch. III, note 101.</div>
+</li>
 </ul>
