@@ -976,4 +976,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="demosthenes-olynthiacs.html">Demosthenes, <em>Olynthiacs</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Repeal “the laws concerning our theatrical fund”, which give the war money to “stayers-at-home for theatrical amusement”; the translator’s note on the law of Eubulus that made proposing it a capital crime (Kennedy, 1852). Cited in vol. II, ch. VI, note 100.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="mone-lateinische-hymnen.html">Mone, <em>Lateinische Hymnen des Mittelalters</em></a><span class="work-status">2 passages</span></div>
+<div class="work-desc">“Gaude virgo, mater Christi, quæ per aurem concepisti” (no. 460), and a different hymn with the same first line that two manuscripts ascribe to Thomas of Canterbury (no. 465); Freiburg 1854. Cited in vol. I, ch. III, note 30.</div>
+</li>
 </ul>

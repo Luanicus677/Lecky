@@ -595,7 +595,7 @@ It has been said that the tendency of religious thought in the present day 'is a
 
 [^29]: On the relation of this to Gnosticism, see Matter, *Hist. du Gnosticisme*, tom. i. pp. 88, 89–98.
 
-[^30]: The strong desire natural to the middle ages to give a palpable form to the mystery of the Incarnation was shown curiously in the notion of a conception by the ear. In a hymn, ascribed to St. Thomas à Becket, occur the lines—
+[^30]: The strong desire natural to the middle ages to give a palpable form to the mystery of the Incarnation was shown curiously in the notion of a conception by the ear. In a <a class="popup-ref" href="../ref/mone-lateinische-hymnen.html#no-460">hymn, ascribed to St. Thomas à Becket</a>, occur the lines—
 
     'Gaude Virgo, mater Christi,<br>
     Quæ per aurem concepisti,<br>
