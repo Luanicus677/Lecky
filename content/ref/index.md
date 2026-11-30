@@ -1004,4 +1004,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="marangoni-sancta-sanctorum.html">Marangoni, <em>Istoria della Cappella di Sancta Sanctorum</em></a><span class="work-status">2 passages</span></div>
 <div class="work-desc">The portrait Christ sent to Abgar of Edessa, “divinely portrayed on a linen cloth” and kept at San Silvestro in Capite; the letters apocryphal but “not condemned as false” (Rome 1747), pp. 235–236; and Julian’s statue at Caesarea, broken when his own was struck by lightning, pp. 153–154. Cited in vol. I, ch. III, notes 35 and 36.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="taylor-ductor-dubitantium.html">Taylor, <em>Ductor Dubitantium</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">“It is lawful to tell a lie to children or to mad-men”: Jeremy Taylor’s cases of justifiable falsehood, book III, ch. 2, rule V (London 1660), pp. 82–84. Cited in vol. I, ch. IV, note 36.</div>
+</li>
 </ul>
