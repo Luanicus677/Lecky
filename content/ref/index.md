@@ -1012,4 +1012,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="laplace-theorie-analytique-des-probabilites.html">Laplace, <em>Théorie analytique des probabilités</em></a><span class="work-status">2 passages</span></div>
 <div class="work-desc">Pascal’s wager, as Craig put it in geometry, refuted: promising infinite rewards makes testimony infinitely improbable; and Craig’s calculation that the proofs of Christianity would fade out 1454 years after he wrote. Cited in vol. I, ch. IV, note 40.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="craig-theologiae-christianae-principia.html">Craig, <em>Theologiæ Christianæ Principia Mathematica</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The probability of the gospel history will vanish 3150 years after Christ’s birth, so Christ must come again within 1454 years (London 1699), p. 24. Cited in vol. I, ch. IV, note 39.</div>
+</li>
 </ul>

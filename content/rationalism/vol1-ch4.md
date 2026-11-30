@@ -260,7 +260,7 @@ It was thus that the great teachers of the seventeenth century, who were themsel
 
 [^38]: Since the last note was written, this subject has been discussed at some length by Dr. Newman, in his <a class="popup-ref" href="../ref/newman-apologia.html#lying-77"><em>Apologia pro Vita sua</em></a>. I do not, however, find anything to alter in what I have stated. Dr. Newman says (Appendix, p. 77): 'The Greek Fathers thought that, when there was a *justa causa*, an untruth need not be a lie. St. Augustine took another view, though with great misgiving, and, whether he is rightly interpreted or not, is the doctor of the great and common view that all untruths are lies, and that there can be *no* just cause of untruth. . . . Now, as to the just cause, the Greek Fathers make them such as these—self-defence, charity, *zeal for God's honour*, and the like.' It is plain enough that this last would include all of what are commonly termed pious frauds.
 
-[^39]: In a very curious book called *Theologiæ Christianæ Principia Mathematica*. (Londini, 1699.)
+[^39]: In a very curious book called <a class="popup-ref" href="../ref/craig-theologiae-christianae-principia.html#corollary-1454">*Theologiæ Christianæ Principia Mathematica*</a>. (Londini, 1699.)
 
 [^40]: The reader may find a review of it made on those grounds in <a class="popup-ref" href="../ref/laplace-theorie-analytique-des-probabilites.html#pascal-craig">Laplace, *Théorie des Probabilités*</a>. It is manifest that, if correct, obedience would be due to any impostor who said he dreamed that he was a Divine messenger, provided he put his promises and threatenings sufficiently high.
 

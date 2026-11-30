@@ -45,5 +45,5 @@ abstract: |
 <p class="editorial-note">Translation: this edition’s draft.</p>
 </div>
 </div>
-<p>Craig’s own book, the <em>Theologiæ Christianæ Principia Mathematica</em> (London, 1699), is Lecky’s note 39; it has not been read for this edition.</p>
+<p>Craig’s own book, the <em>Theologiæ Christianæ Principia Mathematica</em> (London, 1699), is Lecky’s note 39: its p. 24, with the 1454 years, is transcribed on <a href="craig-theologiae-christianae-principia.html#corollary-1454">its own source page</a>. There Craig speaks of the coming of Christ rather than the end of the world.</p>
 </section>
