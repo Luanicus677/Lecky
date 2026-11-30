@@ -177,9 +177,9 @@ It was thus that the great teachers of the seventeenth century, who were themsel
 
 [^2]: Wall's *History of Infant Baptism*, vol. ii. p. 211. <a class="popup-ref" href="../ref/wall-history-of-infant-baptism.html#hincmar-211">source page</a> St. Thomas Aquinas afterwards suggested the possibility of the infant being saved who died within the womb: 'God may have ways of saving it for aught we know.'
 
-[^3]: Wall, vol. i. pp. 282, 283. It is gratifying to know that St. Augustine, in answering this argument, distinctly declared that the crying of a baby is not sinful, and therefore does not deserve eternal damnation.
+[^3]: <a class="popup-ref" href="../ref/wall-history-of-infant-baptism.html#peevishness-282">Wall, vol. i. pp. 282, 283</a>. It is gratifying to know that St. Augustine, in answering this argument, distinctly declared that the crying of a baby is not sinful, and therefore does not deserve eternal damnation.
 
-[^4]: *Ibid.* vol. ii. pp. 192–206,—a full view of St. Augustine's sentiments on the subject.
+[^4]: <a class="popup-ref" href="../ref/wall-history-of-infant-baptism.html#everlasting-fire-205">*Ibid.* vol. ii. pp. 192–206</a>,—a full view of St. Augustine's sentiments on the subject.
 
 [^5]: Hieronym. *Epist.* lib. ii. ep. 18.
 
