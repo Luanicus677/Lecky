@@ -783,7 +783,7 @@ It has been said that the tendency of religious thought in the present day 'is a
 
 [^113]: <a class="popup-ref" href="../ref/maury-legendes-pieuses.html#angels-stars">Maury, *Légendes Pieuses*, pp. 17–18.</a> Angels were sometimes represented in old Christian painting and sculpture bearing along the stars (and especially the Star of Bethlehem) in their hands. See, e. g., a very curious old bas relief round the choir of Notre Dame at Paris.
 
-[^114]: The fullest statement of the evidence of the prophetic character of comets I have met with, is in Raxo, *De Cometis* (1578). The author was a Spanish physician.
+[^114]: The fullest statement of the evidence of the prophetic character of comets I have met with, is in <a class="popup-ref" href="../ref/raxo-de-cometis.html#liber-iii">Raxo, *De Cometis* (1578)</a>. The author was a Spanish physician.
 
 [^115]: <a class="popup-ref" href="../ref/roccamora-de-cometis.html#principes">Roccamora, *De Cometis* (Romæ, 1670), pp. 238–239.</a>
 

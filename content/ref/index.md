@@ -992,4 +992,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="strutt-sports-and-pastimes.html">Strutt, <em>The Sports and Pastimes of the People of England</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Throwing at cocks on Shrove Tuesday, the lamed birds propped up with sticks; More’s “cok-stele”, a skill of the child in his “state of childhood”, not a boast of his own (ed. Hone, 1845, p. 283). Cited in vol. I, ch. III, note 131.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="raxo-de-cometis.html">Raxo, <em>De cometis</em></a><span class="work-status">2 passages</span></div>
+<div class="work-desc">An Aragonese physician’s four books on the portents of comets (1578): comets “always signify something portentous, horrible and mournful”, and a comet in the seventh house foretells discord everywhere. Cited in vol. I, ch. III, note 114.</div>
+</li>
 </ul>
