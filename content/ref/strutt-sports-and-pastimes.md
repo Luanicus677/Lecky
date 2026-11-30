@@ -7,7 +7,7 @@ back_link:
   url: index.html
   text: Sources
 meta_rows:
-  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Joseph_Strutt\">Joseph Strutt</a>, English engraver and antiquary; the book first appeared in 1801. This edition was revised by William Hone."]
+  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Joseph_Strutt\">Joseph Strutt</a>, English engraver and antiquary. This edition was revised by William Hone."]
   - ["Edition used", "<em>The Sports and Pastimes of the People of England</em>, “a new edition, with a copious index, by William Hone” (London: Thomas Tegg, 1845): Internet Archive <a href=\"https://archive.org/details/sportspastimesof00stru\">sportspastimesof00stru</a>; book III, ch. VII, p. 283 = <a href=\"https://archive.org/details/sportspastimesof00stru/page/n350/mode/2up\">n350</a>. Lecky cites the book only."]
   - ["Cited in", "Rationalism, vol. I, ch. III, <a href=\"../rationalism/vol1-ch3.html#fn131\">note 131</a>."]
   - ["Status", "Read on the page image and transcribed. The section is our identification: it is where Strutt mentions More’s “cok-stele”. Lecky’s remarks on Canning and Windham are not from Strutt and are not checked."]
