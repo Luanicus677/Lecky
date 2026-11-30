@@ -1,16 +1,16 @@
 ---
 title: Marangoni, Istoria della Cappella di Sancta Sanctorum
-description: "Giovanni Marangoni, Istoria dell’antichissimo oratorio o cappella di San Lorenzo … oggi detto Sancta Sanctorum (Rome, 1747), ch. XXXVII, pp. 235–236: the image of the Saviour sent to Abgar, king of Edessa, ‘divinely portrayed on a linen cloth’, kept at San Silvestro in Capite and thought brought to Rome under Innocent III; the letters of Christ and Abgar placed by Pope Gelasius among the apocrypha but, Marangoni insists, never condemned as false. Cited by Lecky in vol. I, Chapter III, note 35."
+description: "Giovanni Marangoni, Istoria dell’antichissimo oratorio o cappella di San Lorenzo … oggi detto Sancta Sanctorum (Rome, 1747), ch. XXXVII, pp. 235–236: the image of the Saviour sent to Abgar, king of Edessa, ‘divinely portrayed on a linen cloth’, kept at San Silvestro in Capite and thought brought to Rome under Innocent III; the letters of Christ and Abgar placed by Pope Gelasius among the apocrypha but, Marangoni insists, never condemned as false; and ch. XXVII, pp. 153–154, on Julian’s removal of the statue of Christ at Caesarea. Cited by Lecky in vol. I, Chapter III, notes 35 and 36."
 heading: Marangoni, <em>Istoria della Cappella di Sancta Sanctorum</em>
-subtitle: "The portrait Christ sent to the king of Edessa"
+subtitle: "The portrait Christ sent to the king of Edessa, and the statue Julian pulled down"
 back_link:
   url: index.html
   text: Sources
 meta_rows:
   - ["Author", "Giovanni Marangoni, canon and antiquary of Rome, also the author of <a href=\"marangoni-cose-gentilesche.html\"><em>Delle cose gentilesche e profane</em></a>."]
-  - ["Edition used", "<em>Istoria dell’antichissimo oratorio o cappella di San Lorenzo nel Patriarchio Lateranense comunemente appellato Sancta Sanctorum</em> (Rome, 1747; title from the archive.org record): Internet Archive <a href=\"https://archive.org/details/gri_33125008477321\">gri_33125008477321</a>; p. 235 = <a href=\"https://archive.org/details/gri_33125008477321/page/n268/mode/2up\">n268</a>, p. 236 = <a href=\"https://archive.org/details/gri_33125008477321/page/n269/mode/2up\">n269</a>, p. 237 = <a href=\"https://archive.org/details/gri_33125008477321/page/n270/mode/2up\">n270</a>. The year and pages match Lecky’s (“Romæ, 1747”, pp. 235–239)."]
-  - ["Cited in", "Rationalism, vol. I, ch. III, <a href=\"../rationalism/vol1-ch3.html#fn35\">note 35</a>."]
-  - ["Status", "pp. 235–236 read on the page images and transcribed; p. 237 from the OCR, with its page head read on the image; pp. 238–239 not read."]
+  - ["Edition used", "<em>Istoria dell’antichissimo oratorio o cappella di San Lorenzo nel Patriarchio Lateranense comunemente appellato Sancta Sanctorum</em> (Rome, 1747; title from the archive.org record): Internet Archive <a href=\"https://archive.org/details/gri_33125008477321\">gri_33125008477321</a>; p. 235 = <a href=\"https://archive.org/details/gri_33125008477321/page/n268/mode/2up\">n268</a>, p. 236 = <a href=\"https://archive.org/details/gri_33125008477321/page/n269/mode/2up\">n269</a>, p. 153 = <a href=\"https://archive.org/details/gri_33125008477321/page/n184/mode/2up\">n184</a>, p. 237 = <a href=\"https://archive.org/details/gri_33125008477321/page/n270/mode/2up\">n270</a>. The year and pages match Lecky’s (“Romæ, 1747”, pp. 235–239)."]
+  - ["Cited in", "Rationalism, vol. I, ch. III, <a href=\"../rationalism/vol1-ch3.html#fn35\">note 35</a> (pp. 235–239) and <a href=\"../rationalism/vol1-ch3.html#fn36\">note 36</a> (no page)."]
+  - ["Status", "pp. 235–236 read on the page images and transcribed; p. 237 from the OCR, with its page head read on the image; pp. 238–239 not read. pp. 153–154 read on the images."]
 abstract: |
   <p>Lecky’s note on the portrait “which, according to tradition, Christ had sent to Abgarus, king of Edessa” follows this chapter closely. Marangoni says the image is kept in the church of San Silvestro in Capite, that it was “divinely portrayed on a linen cloth”, showing only the face, and that many believe it came to Rome under Innocent III, when the Eastern emperor sent envoys to the pope; his marginal reference is Baronius “ad an. 1198”, Lecky’s date.</p>
   <p>Where they part is the letter. Lecky calls it accepted by Eusebius and “of course … now generally admitted to be apocryphal”. Marangoni, writing in Rome a century earlier, grants that Pope Gelasius I put the two letters “among the apocryphal books”, but only, he says after Baronius, because the Evangelists do not mention them: “they were not, however, condemned as false”, since they were kept in the archives of Edessa and Eusebius translated them from the Syriac.</p>
@@ -31,4 +31,20 @@ abstract: |
 </div>
 </div>
 <p>Between the two extracts (p. 236, read on the image) Marangoni retells the story: Abgar, gravely ill, wrote to Christ offering him his city as a refuge from the Jews, and Christ answered that he must finish his work in Jerusalem but would send a disciple. On p. 237 (OCR) he gives the version in which Abgar’s painter, dazzled by the light of Christ’s face, could not draw it, and Christ pressed a linen cloth to his face and left his likeness on it; and he notes that the image was taken with the letter to Constantinople in 944.</p>
+</section>
+
+<section id="paneas" class="passage">
+<h2>Julian and the statue at Caesarea (ch. XXVII, pp. 153–154)</h2>
+<p class="passage-source">Italian: ch. XXVII, p. 153 (<a href="https://archive.org/details/gri_33125008477321/page/n184/mode/2up">scan n184</a>) and p. 154 (<a href="https://archive.org/details/gri_33125008477321/page/n185/mode/2up">n185</a>). Lecky’s note 36 cites “Marangoni, <i>Sancta Sanctorum</i>” without a page; the passage is our identification. <span class="cited-passage">Highlighted</span>: the story Lecky tells in his text.</p>
+<figure class="facsimile"><a href="../assets/img/ref/marangoni-sancta-sanctorum-1747-p153.jpg"><img src="../assets/img/ref/marangoni-sancta-sanctorum-1747-p153.jpg" alt="Printed text: “Quindi Giuliano Apostata, per rimettere in piedi il Gentilesimo … facendo togliere dalla sua base la di lui celebre statua erettagli in Cesarea dalla Donna Emorroissa da esso curata, ed in suo luogo porvi la propria; ma essendo questa stata fulminata dal Cielo, quella del Salvatore fù rotta in pezzi, ed infranta (Sozom. Hist. Eccl. lib. 5. cap. 20. &amp; 21.)”" loading="lazy"></a><figcaption>Marangoni, <em>Sancta Sanctorum</em> (1747), foot of p. 153 and top of p. 154. <span class="credit">Scan: Internet Archive · public domain</span></figcaption></figure>
+<div class="parallel">
+<div class="original" lang="it">
+<p>Quindi Giuliano Apostata, per rimettere in piedi il Gentilesimo, mostrandosi tutto favorevole, e benefico à Giudei, sino a raccomandarsi alle loro Orazioni, ed ad ordinare, che fosse loro riedificato il Tempio in Gerusalemme (benche in darno) <span class="cited-passage">se la prese contro l’ Immagine del Salvatore, facendo togliere dalla sua base la di lui celebre statua erettagli in Cesarea dalla Donna Emorroissa da esso curata, ed in suo luogo porvi la propria; ma essendo questa stata fulminata dal Cielo, quella del Salvatore fù rotta in pezzi, ed infranta</span> (<i>Sozom. Hist. Eccl. lib. 5. cap. 20. &amp; 21.</i>)</p>
+</div>
+<div class="rendering">
+<p>So Julian the Apostate, to set paganism on its feet again, showing himself all favour and kindness to the Jews, even to commending himself to their prayers and ordering that their Temple in Jerusalem be rebuilt for them (though in vain), <span class="cited-passage">turned against the image of the Saviour, having his famous statue, erected to him at Caesarea by the woman with the issue of blood whom he had healed, taken from its base and his own put in its place; but this having been struck by lightning from heaven, that of the Saviour was broken in pieces and shattered</span> (Sozomen, <i>Ecclesiastical History</i>, book 5, chs. 20 and 21).</p>
+<p class="editorial-note">Translation: this edition’s draft.</p>
+</div>
+</div>
+<p>Marangoni goes on (p. 154, read on the image) to the Iconoclasts of the eighth century, raised up, he says, by “the enemy of the truth” when neither Julian nor the Arians had prevailed. A page earlier (p. 153, OCR) he cites Nicephorus, book X, ch. 30, for Christians flocking to see the Caesarea statue. The healing plant that grew up to its hem, in Lecky’s text, is not in this passage.</p>
 </section>
