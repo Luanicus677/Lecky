@@ -984,4 +984,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="king-psalter-of-the-blessed-virgin.html"><em>The Psalter of the Blessed Virgin Mary</em> (ascribed to Bonaventure)</a><span class="work-status">1 passage</span></div>
 <div class="work-desc">The Psalms rewritten for the Virgin: “Dixit Dominus Dominæ nostræ”, “Domina mea in te speravi” (Robert King’s Latin–English edition, Dublin 1840). Cited in vol. I, ch. III, note 33.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="collin-de-plancy-dictionnaire-infernal.html">Collin de Plancy, <em>Dictionnaire infernal</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Swinden’s hell in the sun, “because the sun is the perpetual fire”, and sunspots caused by “the too great number of people sent there”, an addition by unnamed “some”, not early theologians (art. “Enfer”, 1825). Cited in vol. I, ch. III, note 177.</div>
+</li>
 </ul>
