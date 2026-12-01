@@ -621,8 +621,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-desc">Edward VI signs Joan Bocher’s death warrant in tears; the Scots demand no toleration (1645); the Presbyterian heresy ordinance of 1648, “a comprehensive engine of cruelty” (Dublin ed.), cited in ch. IV (continued), notes 48, 60, 85.</div>
 </li>
 <li>
-<div class="work-title"><a class="popup-ref" href="matter-histoire-du-gnosticisme.html">Matter, <em>Histoire critique du gnosticisme</em></a><span class="work-status">2 passages</span></div>
-<div class="work-desc">Cathars who starved or poisoned themselves, and Catholics killed for looking pale; the heretics of Arras for whom Adam and Eve’s union was the first sin (2nd ed., tome III, 1844, pp. 259–264), cited in ch. I, note 47, and ch. III, note 58.</div>
+<div class="work-title"><a class="popup-ref" href="matter-histoire-du-gnosticisme.html">Matter, <em>Histoire critique du gnosticisme</em></a><span class="work-status">3 passages</span></div>
+<div class="work-desc">Cathars who starved or poisoned themselves, and Catholics killed for looking pale; the heretics of Arras for whom Adam and Eve’s union was the first sin (2nd ed., tome III, 1844, pp. 259–264), cited in ch. I, note 47, and ch. III, note 58; and the Gnostic hymns of Bardesanes, replaced by Ephrem’s on the same tunes (tome I, pp. 300–302; Lecky’s pp. 360–362 do not match), ch. III, note 26.</div>
 </li>
 <li>
 <div class="work-title"><a class="popup-ref" href="bianchi-puissance-ecclesiastique.html">Bianchi, <em>Traité de la puissance ecclésiastique</em></a><span class="work-status">2 passages</span></div>
@@ -1015,10 +1015,6 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <li>
 <div class="work-title"><a class="popup-ref" href="craig-theologiae-christianae-principia.html">Craig, <em>Theologiæ Christianæ Principia Mathematica</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">The probability of the gospel history will vanish 3150 years after Christ’s birth, so Christ must come again within 1454 years (London 1699), p. 24. Cited in vol. I, ch. IV, note 39.</div>
-</li>
-<li>
-<div class="work-title"><a class="popup-ref" href="matter-histoire-du-gnosticisme.html">Matter, <em>Histoire critique du gnosticisme</em></a><span class="work-status">1 passage</span></div>
-<div class="work-desc">Bardesanes’s hundred and fifty Gnostic hymns, his son Harmonius’s finer ones, and Ephrem’s orthodox hymns “on the same rhythm and for the same tunes” (2nd ed., 1843, vol. I, pp. 300–302; Lecky’s pp. 360–362 do not match). Cited in vol. I, ch. III, note 26.</div>
 </li>
 <li>
 <div class="work-title"><a class="popup-ref" href="platina-lives-of-the-popes.html">Platina, <em>The Lives of the Popes</em> (Paul II)</a><span class="work-status">1 passage</span></div>
