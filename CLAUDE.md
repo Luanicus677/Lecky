@@ -24,7 +24,8 @@ offsets, findings, and the DEAD ENDS list; grep it for an author before searchin
 - Never invent a citation, page number, reading, date or biographical fact. Verify on a scan, or label it unverified/"from the OCR"/
   "our identification". Facts from memory must be checked or left out.
 - Translations are this edition's drafts and say so (`p.editorial-note` "Translation: this edition's draft.").
-- Only public-domain material goes to Muse (see below); never put keys in code, chat or env vars.
+- Only public-domain material goes to Muse or the Claude API (see below); never put keys in code, chat or commits, and
+  never print one. The one env var holding a key is LECKY_ANTHROPIC_KEY, set by the owner (see Tools).
 
 ## State of the text
 All of *Rationalism in Europe* is transcribed: `content/rationalism/vol1-ch1..ch4.md`, `vol2-ch4..ch6.md` (vol. II ch. IV is
@@ -89,6 +90,12 @@ read Gallica, HathiTrust or Google Books page images: books only there go on the
 - Muse (`tools/muse.py`, Meta's model; key is a network secret added by the proxy): public-domain text only; first drafts and
   bulk searching only; never trust its page numbers or flags unverified. Cap: about $0.20 per session.
 - Preview: `cd docs && nohup python3 -m http.server 8911 >/dev/null 2>&1 &`. Playwright: `require('/opt/node-tools/node_modules/playwright')`.
+- Claude API on the owner's Console credits: `tools/claude_api.py --label "..." [--image page.jpg] "prompt"` (Opus 5.5;
+  key in env var LECKY_ANTHROPIC_KEY, which the owner set because Anthropic hosts cannot take network secrets; never name
+  it ANTHROPIC_API_KEY, which would bill whole Claude Code sessions to the credits). Use it for bulk reading: whole-book
+  hunts, page-image transcription checks, first-draft translations; verify everything on the scan. Every call is logged in
+  notes/api-spend.tsv; caps: about $2 per scheduled run, $10 per interactive session, $8/day (the tool enforces this);
+  the Console workspace "Lecky" has the monthly hard limit. `--spent` prints totals.
 - Never put `cat` without a file in a shell chain; never combine `pkill` with other commands.
 - Commit to `main` and push (`git push -u origin main`, retry on network errors). Pages redeploys in about a minute.
 

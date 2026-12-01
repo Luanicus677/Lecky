@@ -1,3 +1,4 @@
 Markdown==3.11.2
 Jinja2==3.1.6
 PyYAML==6.0.3
+anthropic==2.16.0

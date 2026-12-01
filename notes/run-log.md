@@ -196,3 +196,10 @@ Vol. I ch. III 118/184 → 121/184; vol. II ch. VI 122/189 → 128/189.
 - Questions for the owner: still open: should apparent digit slips (Montalembert 124/184, Babbage 132/123) and misread
   words in quotations ("hic" for "Nic.") go on as-printed.md, or only on "Lecky and his sources"?
 
+- 1 Dec 2026: Claude API set-up for the owner's $100 of Console credits. Network secrets cannot be saved for Anthropic's own
+  hosts, so the key goes in an environment variable the owner adds: LECKY_ANTHROPIC_KEY (not ANTHROPIC_API_KEY, which
+  Claude Code would use for itself). New tools/claude_api.py (Opus 5.5, streaming, server-side fallbacks, page images,
+  ledger notes/api-spend.tsv, $8/day cap); tested to the API with a dummy key (401 as expected); anthropic SDK added to
+  requirements.txt. Not yet tested with the real key. First API jobs, in order: (1) whole-book hunts for unlinked
+  footnotes whose book is online (coverage.py --todo minus DEAD ENDS); (2) proofread "from the OCR" transcriptions on
+  source pages against their page images; (3) first-draft translations of untranslated passages.
