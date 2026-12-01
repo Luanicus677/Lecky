@@ -1036,4 +1036,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="gataker-nature-and-use-of-lots.html">Gataker, <em>Of the Nature and Use of Lots</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Chance is not of itself “a worke of Gods speciall or immediate providence”: a hare crossing your path is “meerely casuall” (London 1619), p. 22. Cited in vol. I, ch. III, note 108.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="locke-considerations-lowering-of-interest.html">Locke, <em>Some Considerations of the Consequences of the Lowering of Interest</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Interest “cannot be regulated by Law”, yet a stated rate is needed to protect “young Men, and those in want” from “Money Jobbers” (London 1692), pp. 101–102. Cited in vol. II, ch. VI, note 58.</div>
+</li>
 </ul>

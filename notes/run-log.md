@@ -174,10 +174,10 @@ The worker stopped at about 14:58 with the Berkeley work uncommitted; it was fou
   edition but its signature reads "Œuvres de L. — VII".
 - The 1 Dec 02:43 firing was not delivered to this session until 14:43 (no run then).
 
-## 2026-12-01 14:43–15:10 UTC (scheduled run)
-Vol. I ch. III 118/184 → 121/184; vol. II ch. VI 122/189 → 127/189.
+## 2026-12-01 14:43–15:08 UTC (scheduled run)
+Vol. I ch. III 118/184 → 121/184; vol. II ch. VI 122/189 → 128/189.
 - New: platina-lives-of-the-popes (n77), gataker-nature-and-use-of-lots (n108), bodin-six-livres-de-la-republique (vol2-ch6 n163;
-  OCR fix "La Repulliqite" -> "*La République*", checked), bertrand-magnetisme-animal-en-france (n98), brady-historical-treatise-of-cities (n21).
+  OCR fix "La Repulliqite" -> "*La République*", checked), bertrand-magnetisme-animal-en-france (n98), brady-historical-treatise-of-cities (n21), locke-considerations-lowering-of-interest (n58).
   Extended: matter-histoire-du-gnosticisme (tome I pp. 300-302, n26), bedarride-les-juifs-en-france (pp. 258-259, n82).
 - Mistake and repair: I first wrote matter-histoire-du-gnosticisme.md as a new file, overwriting the existing tome III page
   (#pallor, #arras); linkcheck caught it and the page was restored from git and merged (commit after 20fa963). Lesson: always
@@ -192,7 +192,7 @@ Vol. I ch. III 118/184 → 121/184; vol. II ch. VI 122/189 → 127/189.
 - Not done: Sharon Turner vol. iv pp. 39-40 (vol2-ch6 n99): `duringmiddleages04turnuoft` (1853) has no text layer; the 1828-1839
   scans tried have no "Roger Bacon"; not resolved. Augustine Epist. 28 (vol1-ch4 n6): passage not identified.
 - Linkcheck: 0 broken links. Muse not used ($0).
-- ALL: 627/850 linked; 147 unlinked notes cite a work
+- ALL: 628/850 linked; 146 unlinked notes cite a work
 - Questions for the owner: still open: should apparent digit slips (Montalembert 124/184, Babbage 132/123) and misread
   words in quotations ("hic" for "Nic.") go on as-printed.md, or only on "Lecky and his sources"?
 

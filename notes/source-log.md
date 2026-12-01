@@ -719,7 +719,7 @@ Notes for continuing:
   nature-a-use-of-_gataker-thomas_1619`: p. 22 = n37; Just Defence 1623 `..._a-just-defence-of-certai_gataker-thomas_1623`.
   Bodin République Paris 1577 `lessixliuresdela00bodi`: p. 47 = n60 (also `bub_gb_MVm59jCyHbIC` 1577). Bertrand 1826
   `b2932211x`: image = page + 45 (p. 13 = n58). Brady 1690 `bim_early-english-books-1641-1700_an-historical-treatise-o_brady-
-  robert_1690`: p. 18 = n29, p. 20 = n31. Bédarride 1859 pp. 258-259 = n273-n274.
+  robert_1690`: p. 18 = n29, p. 20 = n31. Bédarride 1859 pp. 258-259 = n273-n274. Locke Lowering of Interest 1692 : p. 101 = n96, p. 102 = n97.
   Unresolved: Sharon Turner Hist. of England vol. iv pp. 39-40 (vol2-ch6 n99, Roger Bacon): 1853 Middle Ages vol. 4
   `duringmiddleages04turnuoft` has no djvu.txt; `historyofengland04turnuoft` (1839) has no Roger Bacon.
 
