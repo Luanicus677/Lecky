@@ -741,7 +741,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^162]: M'Pherson's Annals of Commerce, vol. ii. p. 638. <a class="popup-ref" href="../ref/macpherson-annals-of-commerce.html#convention-1689">source page</a> At a much later period, in 1689, the English made a convention with Spain to supply the West Indies with slaves from Jamaica.
 
-[^163]: This was noticed by Bodin in his time. See La Repulliqite, p. 47 (1577).
+[^163]: This was noticed by Bodin in his time. See <a class="popup-ref" href="../ref/bodin-six-livres-de-la-republique.html#espagne-p47">*La République*, p. 47 (1577)</a>.
 
 [^164]: Blanqui, Hist. Econ. Pol., tom. i. p. 277. <a class="popup-ref" href="../ref/blanqui-histoire-de-leconomie-politique.html#mercantile-spain">source page</a>
 
