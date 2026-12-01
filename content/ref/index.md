@@ -1032,4 +1032,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="brady-historical-treatise-of-cities.html">Brady, <em>An Historical Treatise of Cities</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">The Norman “usurpers” buying the towns with immunities, and the bondman made free by a year and a day in a burgh (1690), p. 18. Quoted in vol. II, ch. VI, note 21.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="gataker-nature-and-use-of-lots.html">Gataker, <em>Of the Nature and Use of Lots</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Chance is not of itself “a worke of Gods speciall or immediate providence”: a hare crossing your path is “meerely casuall” (London 1619), p. 22. Cited in vol. I, ch. III, note 108.</div>
+</li>
 </ul>
