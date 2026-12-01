@@ -29,7 +29,7 @@ Ranked by how many unlinked footnotes each book unlocks. Built 1 Dec 2026 from d
 
 | Book | Lecky's edition | Notes it unlocks | Where to look |
 |---|---|---|---|
-| Montfaucon (ed.), *Collectio nova patrum et scriptorum graecorum*, tome II (contains Cosmas Indicopleustes, *Topographia Christiana*) | Paris 1706 | 5: vol1-ch3 n94, 95, 96, 98, 110 | Google Books; Gallica |
+| DONE (uploaded 1 Dec): Montfaucon (ed.), *Collectio nova patrum et scriptorum graecorum*, tome II (contains Cosmas Indicopleustes, *Topographia Christiana*) | Paris 1706 | 5: vol1-ch3 n94, 95, 96, 98, 110 | Google Books; Gallica |
 | Adam Anderson, *An Historical and Chronological Deduction of the Origin of Commerce* | unknown: his pages match none of the 1764, 1787 and 1801 scans. Look for any other edition (e.g. 1789-1790 Dublin, 4 vols) | 5: vol1-ch3 n81; vol2-ch6 n50, 84, 86, 91 | Google Books; HathiTrust |
 | [Bayle, attrib.], *Avis important aux réfugiez sur leur prochain retour en France* | 1692 | 4: vol2-ch5 n4, 32, 106, 135 | Google Books; Gallica |
 | Isaac de Beausobre, *Histoire critique de Manichée et du manichéisme*, tome I | Amsterdam 1734 | 3: vol1-ch3 n88, 93, 144 | Google Books ids already known: vol. 1 `ticVAAAAQAAJ` (https://books.google.com/books?id=ticVAAAAQAAJ) |
@@ -67,3 +67,5 @@ Judaeis* (vol2-ch6 n67) · Augustine's letters in a pre-Maurist edition (vol1-ch
 ## Owner uploads
 
 (add archive.org addresses here)
+
+- 1 Dec 2026: Montfaucon, Collectio nova, tomus II = https://archive.org/details/tu-en-hagiois-patros-mon-athanasiou-ta-d (added to the queue; vol1-ch3 n94, 95, 96, 98, 110)

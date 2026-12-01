@@ -21,7 +21,7 @@ citation contains a bold word below. Re-try only with a new idea, and record the
 - **Rios**: French translation not online (Spanish original `estudioshistoric00amad` only).
 - **Kellerus**: Tyrannicidium (Latin) not online; German tr. 1611 = `10521040bsb`.
 - **Suarez de Paz**: Praxis ecclesiastica: not on archive.org.
-- **Cosmas**: Montfaucon, Collectio nova vol. II (Latin Topographia): not found.
+- Cosmas: SOLVED 1 Dec 2026. The owner uploaded Montfaucon, Collectio nova, tome II (imprint date not yet read on the title page; Topographia pp. 113-346) from Google Books as `tu-en-hagiois-patros-mon-athanasiou-ta-d`.
 - **Castellio**: Latin De haereticis (Bellius) not found; French 1913 ed. used.
 - **Melanchthon**: De anima p. 420: no scan found by title.
 - **Strauss**: Life of Jesus quotation not in the Eliot translation (Gutenberg 64037).

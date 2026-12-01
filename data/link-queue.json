@@ -6047,12 +6047,14 @@
      "lecky_locator": "p. 115",
      "edition_hint": "Montfaucon, Collectio nova patrum, Paris 1706, vol. II",
      "existing_slug": null,
-     "dead_end": true,
-     "status": "dead_end",
-     "ids": [],
-     "volume": "tome 2",
-     "lecky_edition_likely": false,
-     "match_note": "Montfaucon Collectio nova vol. II not found"
+     "dead_end": false,
+     "status": "online",
+     "ids": [
+      "tu-en-hagiois-patros-mon-athanasiou-ta-d"
+     ],
+     "volume": "tomus II",
+     "lecky_edition_likely": true,
+     "match_note": "Owner upload 1 Dec 2026 (Google Books PDF); Topographia Christiana pp. 113-346"
     }
    ],
    "state": "todo"
@@ -7474,15 +7476,17 @@
      "lecky_locator": "tom. ii.",
      "edition_hint": "Paris 1706",
      "existing_slug": null,
-     "dead_end": true,
-     "status": "dead_end",
-     "ids": [],
-     "volume": "tome 2",
-     "lecky_edition_likely": false,
-     "match_note": "no candidates"
+     "dead_end": false,
+     "status": "online",
+     "ids": [
+      "tu-en-hagiois-patros-mon-athanasiou-ta-d"
+     ],
+     "volume": "tomus II",
+     "lecky_edition_likely": true,
+     "match_note": "Owner upload 1 Dec 2026 (Google Books PDF); Topographia Christiana pp. 113-346"
     }
    ],
-   "state": "skip"
+   "state": "todo"
   },
   {
    "id": "vol1-ch3#95",
@@ -7499,15 +7503,17 @@
      "lecky_locator": "Lib. i. prologus 2.",
      "edition_hint": "Montfaucon, Collectio nova patrum, Paris 1706, vol. II (Greek with Latin version)",
      "existing_slug": null,
-     "dead_end": true,
-     "status": "dead_end",
-     "ids": [],
-     "volume": "tome 2",
-     "lecky_edition_likely": false,
-     "match_note": "no candidates"
+     "dead_end": false,
+     "status": "online",
+     "ids": [
+      "tu-en-hagiois-patros-mon-athanasiou-ta-d"
+     ],
+     "volume": "tomus II",
+     "lecky_edition_likely": true,
+     "match_note": "Owner upload 1 Dec 2026 (Google Books PDF); Topographia Christiana pp. 113-346"
     }
    ],
-   "state": "skip"
+   "state": "todo"
   },
   {
    "id": "vol1-ch3#96",
@@ -7524,15 +7530,17 @@
      "lecky_locator": "P. 126.",
      "edition_hint": "Montfaucon, Collectio nova patrum, Paris 1706, vol. II",
      "existing_slug": null,
-     "dead_end": true,
-     "status": "dead_end",
-     "ids": [],
-     "volume": "tome 2",
-     "lecky_edition_likely": false,
-     "match_note": "no candidates"
+     "dead_end": false,
+     "status": "online",
+     "ids": [
+      "tu-en-hagiois-patros-mon-athanasiou-ta-d"
+     ],
+     "volume": "tomus II",
+     "lecky_edition_likely": true,
+     "match_note": "Owner upload 1 Dec 2026 (Google Books PDF); Topographia Christiana pp. 113-346"
     }
    ],
-   "state": "skip"
+   "state": "todo"
   },
   {
    "id": "vol1-ch3#98",
@@ -7549,15 +7557,17 @@
      "lecky_locator": "",
      "edition_hint": "Montfaucon, Collectio nova patrum, Paris 1706, vol. II",
      "existing_slug": null,
-     "dead_end": true,
-     "status": "dead_end",
-     "ids": [],
-     "volume": "tome 2",
-     "lecky_edition_likely": false,
-     "match_note": "no candidates"
+     "dead_end": false,
+     "status": "online",
+     "ids": [
+      "tu-en-hagiois-patros-mon-athanasiou-ta-d"
+     ],
+     "volume": "tomus II",
+     "lecky_edition_likely": true,
+     "match_note": "Owner upload 1 Dec 2026 (Google Books PDF); Topographia Christiana pp. 113-346"
     }
    ],
-   "state": "skip"
+   "state": "todo"
   },
   {
    "id": "vol1-ch4#24",
