@@ -611,7 +611,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^97]: As early as 1282, a magistracy had been constituted at Florence exclusively of merchants; and the example was soon followed by Sienna, and in a great measure by Venice and Genoa. (See <a class="popup-ref" href="../ref/blanqui-histoire-de-leconomie-politique.html">Blanqui</a>, tom. i. p. 245; Rossi, tom. i. p. 266.)
 
-[^98]: Many of these views were almost identical with those of Mesmer and his followers. (See Bertrand, Hist. du Magnetisme Animal en France, pp. 13-17.)
+[^98]: Many of these views were almost identical with those of Mesmer and his followers. (See <a class="popup-ref" href="../ref/bertrand-magnetisme-animal-en-france.html#propositions">Bertrand, Hist. du Magnetisme Animal en France, pp. 13-17</a>.)
 
 [^99]: Sharon Turner's Hist. of England, vol. iv. pp. 39-40.
 
