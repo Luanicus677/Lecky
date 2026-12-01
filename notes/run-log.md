@@ -216,3 +216,21 @@ Vol. I ch. III 118/184 → 121/184; vol. II ch. VI 122/189 → 128/189.
   - Not attempted: Webster 1677 (n128): no usable OCR on archive.org.
 - Next: write source pages for the three finds (normal workflow, images first). Cost lesson for later hunts: grep first to
   pick the volume, and send only the relevant chapter or volume unless keywords fail.
+
+## 2026-12-01 21:00–22:10 UTC (interactive; sorting pass, batches, work queue)
+The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently) and approved this plan.
+- New tools: tools/claude_batch.py (Message Batches, half price; tested), tools/build_hunts.py (narrowed hunts: best
+  ~40k characters of a book per note, not the whole book), tools/link_queue.py (the queue). claude_api.py: no daily cap
+  by default, new --max-tokens. Lesson: one high-effort call spent all 32k output tokens thinking and returned nothing
+  ($0.90 lost); split inputs and use medium effort.
+- Sorting pass over all 222 unlinked notes (the 146 Muse found plus 76 it had parsed as citing nothing): 45 cite no
+  work; 177 cite works; 122 have every cited work on archive.org with a text layer, 21 some, 24 only dead ends,
+  8 nothing found. Result: data/link-queue.json (143 notes "todo"). Books for the owner: notes/owner-pdf-list.md.
+- Hunts round 1 (batch, 101 requests, $3.66): 33 found, 17 partial, 51 not found; 49 of the 50 anchor lines confirmed
+  in the OCR. 47 notes are now "hunted" (ready to write up). Round 2 (44 requests, new search terms, ~$2.6) submitted
+  as msgbatch_0145RRfC6vx4qPpSYv3JsKAp; collect it next run.
+- Spend so far: $12.92 of $100.
+- The scheduled task's prompt could not be changed from this session (only its own conversation may). The new prompt
+  is in notes/worker-prompt.md for the owner to install.
+- NEXT RUN (02:43): follow the steps in notes/worker-prompt.md rather than the stored prompt's step 2: collect and
+  merge batches, then write up notes from `python3 tools/link_queue.py next 10`, reading every passage on the image.

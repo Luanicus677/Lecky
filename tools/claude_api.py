@@ -13,7 +13,8 @@ NOT called ANTHROPIC_API_KEY: Claude Code itself would pick that name up and bil
 the credits. Never print, log or commit the key.
 
 Every call is appended to notes/api-spend.tsv (date, label, tokens, estimated dollars), and the tool
-refuses to run once today's ledger total passes --daily-cap (default $8). The hard backstop is the
+can refuse to run once today's ledger total passes --daily-cap (default 0 = no cap: the owner lifted the
+$8/day cap on 1 Dec 2026). The hard backstop is the
 monthly spend limit on the Console workspace "Lecky". Costs are estimates at Claude Opus 5.5 list
 prices ($4 per million input tokens, $20 per million output tokens); the Console's Usage page is
 the real figure.
@@ -71,7 +72,7 @@ def image_block(path, max_side):
                                         "data": base64.standard_b64encode(buf.getvalue()).decode()}}
 
 
-def ask(prompt, label, images=(), system=None, effort="medium", max_tokens=32000, max_side=1568, daily_cap=8.0):
+def ask(prompt, label, images=(), system=None, effort="medium", max_tokens=32000, max_side=1568, daily_cap=0.0):
     """Return the answer text. Streams the reply (the environment's proxy drops silent connections)."""
     import anthropic
     key = os.environ.get("LECKY_ANTHROPIC_KEY")
@@ -79,7 +80,7 @@ def ask(prompt, label, images=(), system=None, effort="medium", max_tokens=32000
         sys.exit("LECKY_ANTHROPIC_KEY is not set: the owner adds it in the environment's settings "
                  "(Edit environment > environment variables); a new session then picks it up.")
     today = datetime.date.today().isoformat()
-    if spent(today) >= daily_cap:
+    if daily_cap and spent(today) >= daily_cap:
         sys.exit(f"Daily cap reached: ${spent(today):.2f} spent today (cap ${daily_cap:.2f}). See notes/api-spend.tsv.")
     content = [image_block(p, max_side) for p in images] + [{"type": "text", "text": prompt}]
     client = anthropic.Anthropic(api_key=key)
@@ -113,7 +114,9 @@ def main():
     ap.add_argument("--system")
     ap.add_argument("--effort", default="medium", choices=["low", "medium", "high", "xhigh", "max"])
     ap.add_argument("--max-side", type=int, default=1568, help="downscale images to this long edge")
-    ap.add_argument("--daily-cap", type=float, default=8.0)
+    ap.add_argument("--daily-cap", type=float, default=0.0, help="0 = no cap")
+    ap.add_argument("--max-tokens", type=int, default=32000,
+                    help="output cap; thinking counts toward it (high effort can use it all up)")
     ap.add_argument("--spent", action="store_true", help="print ledger totals and exit")
     a = ap.parse_args()
     if a.spent:
@@ -125,7 +128,8 @@ def main():
         prompt = a.stdin_prefix + "\n\n" + sys.stdin.read()
     elif not prompt:
         prompt = sys.stdin.read()
-    print(ask(prompt, a.label, a.image, a.system, a.effort, max_side=a.max_side, daily_cap=a.daily_cap))
+    print(ask(prompt, a.label, a.image, a.system, a.effort, max_tokens=a.max_tokens, max_side=a.max_side,
+              daily_cap=a.daily_cap))
 
 
 if __name__ == "__main__":

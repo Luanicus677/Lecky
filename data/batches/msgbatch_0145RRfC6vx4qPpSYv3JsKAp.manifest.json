@@ -1,0 +1,445 @@
+{
+ "label": "hunts round 2 (new terms)",
+ "requests": {
+  "r0000": {
+   "id": "vol1-ch1#13|0|r2",
+   "meta": {
+    "note": "vol1-ch1#13",
+    "work": 0,
+    "archive_id": "b22010282",
+    "round": 2,
+    "blocks": 24
+   }
+  },
+  "r0001": {
+   "id": "vol1-ch1#34|0|r2",
+   "meta": {
+    "note": "vol1-ch1#34",
+    "work": 0,
+    "archive_id": "bub_gb_79w_SibSXLQC",
+    "round": 2,
+    "blocks": 24
+   }
+  },
+  "r0002": {
+   "id": "vol1-ch4#5|0|r2",
+   "meta": {
+    "note": "vol1-ch4#5",
+    "work": 0,
+    "archive_id": "hieronymistridon00jero",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0003": {
+   "id": "vol2-ch5#39|0|r2",
+   "meta": {
+    "note": "vol2-ch5#39",
+    "work": 0,
+    "archive_id": "oceanaofjamesha00harr",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0004": {
+   "id": "vol2-ch6#108|0|r2",
+   "meta": {
+    "note": "vol2-ch6#108",
+    "work": 0,
+    "archive_id": "generalhistoryofc02nean",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0005": {
+   "id": "vol2-ch6#121|1|r2",
+   "meta": {
+    "note": "vol2-ch6#121",
+    "work": 1,
+    "archive_id": "histoiredesfran03montgoog",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0006": {
+   "id": "vol2-ch6#22|0|r2",
+   "meta": {
+    "note": "vol2-ch6#22",
+    "work": 0,
+    "archive_id": "essaisurlhistoir00thieuoft",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0007": {
+   "id": "vol2-ch6#68|0|r2",
+   "meta": {
+    "note": "vol2-ch6#68",
+    "work": 0,
+    "archive_id": "originesdudroit01michgoog",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0008": {
+   "id": "vol1-ch1#164|1|r2",
+   "meta": {
+    "note": "vol1-ch1#164",
+    "work": 1,
+    "archive_id": "bub_gb_7cDeih1PbMkC",
+    "round": 2,
+    "blocks": 14
+   }
+  },
+  "r0009": {
+   "id": "vol1-ch1#18|0|r2",
+   "meta": {
+    "note": "vol1-ch1#18",
+    "work": 0,
+    "archive_id": "bub_gb_Fur8i-1p1YUC",
+    "round": 2,
+    "blocks": 24
+   }
+  },
+  "r0010": {
+   "id": "vol1-ch1#90|0|r2",
+   "meta": {
+    "note": "vol1-ch1#90",
+    "work": 0,
+    "archive_id": "essaisdemicheld00clergoog",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0011": {
+   "id": "vol1-ch1#96|0|r2",
+   "meta": {
+    "note": "vol1-ch1#96",
+    "work": 0,
+    "archive_id": "bub_gb_1NBYqt39EzMC",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0012": {
+   "id": "vol1-ch2#17|0|r2",
+   "meta": {
+    "note": "vol1-ch2#17",
+    "work": 0,
+    "archive_id": "bub_gb_KT2eWHXmjWEC",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0013": {
+   "id": "vol1-ch3#128|0|r2",
+   "meta": {
+    "note": "vol1-ch3#128",
+    "work": 0,
+    "archive_id": "bub_gb_GoFLFzpUc78C",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0014": {
+   "id": "vol1-ch3#175|0|r2",
+   "meta": {
+    "note": "vol1-ch3#175",
+    "work": 0,
+    "archive_id": "religiongeology01hitcgoog",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0015": {
+   "id": "vol1-ch3#175|1|r2",
+   "meta": {
+    "note": "vol1-ch3#175",
+    "work": 1,
+    "archive_id": "religiongeology01hitcgoog",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0016": {
+   "id": "vol1-ch3#39|0|r2",
+   "meta": {
+    "note": "vol1-ch3#39",
+    "work": 0,
+    "archive_id": "bub_gb_copfc1kCJBQC",
+    "round": 2,
+    "blocks": 3
+   }
+  },
+  "r0017": {
+   "id": "vol1-ch3#47|0|r2",
+   "meta": {
+    "note": "vol1-ch3#47",
+    "work": 0,
+    "archive_id": "delesprit01helvuoft",
+    "round": 2,
+    "blocks": 17
+   }
+  },
+  "r0018": {
+   "id": "vol1-ch3#47|1|r2",
+   "meta": {
+    "note": "vol1-ch3#47",
+    "work": 1,
+    "archive_id": "korancommonlyca01salegoog",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0019": {
+   "id": "vol1-ch3#54|0|r2",
+   "meta": {
+    "note": "vol1-ch3#54",
+    "work": 0,
+    "archive_id": "00074302bsb",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0020": {
+   "id": "vol1-ch4#15|0|r2",
+   "meta": {
+    "note": "vol1-ch4#15",
+    "work": 0,
+    "archive_id": "histoiredesdoct01mattgoog",
+    "round": 2,
+    "blocks": 9
+   }
+  },
+  "r0021": {
+   "id": "vol1-ch4#15|4|r2",
+   "meta": {
+    "note": "vol1-ch4#15",
+    "work": 4,
+    "archive_id": "reponseauxquesti0102bayl",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0022": {
+   "id": "vol1-ch4#15|5|r2",
+   "meta": {
+    "note": "vol1-ch4#15",
+    "work": 5,
+    "archive_id": "essaisdethodice00leibgoog",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0023": {
+   "id": "vol1-ch4#15|6|r2",
+   "meta": {
+    "note": "vol1-ch4#15",
+    "work": 6,
+    "archive_id": "essaisurlindif01lame",
+    "round": 2,
+    "blocks": 12
+   }
+  },
+  "r0024": {
+   "id": "vol1-ch4#33|0|r2",
+   "meta": {
+    "note": "vol1-ch4#33",
+    "work": 0,
+    "archive_id": "ioanniscalviniop00calv",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0025": {
+   "id": "vol1-ch4#33|1|r2",
+   "meta": {
+    "note": "vol1-ch4#33",
+    "work": 1,
+    "archive_id": "ioanniscalviniop00calv",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0026": {
+   "id": "vol2-ch4#80|0|r2",
+   "meta": {
+    "note": "vol2-ch4#80",
+    "work": 0,
+    "archive_id": "speechesofrighth03grat",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0027": {
+   "id": "vol2-ch5#1|0|r2",
+   "meta": {
+    "note": "vol2-ch5#1",
+    "work": 0,
+    "archive_id": "nouveaumanuelco02nicagoog",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0028": {
+   "id": "vol2-ch6#101|0|r2",
+   "meta": {
+    "note": "vol2-ch6#101",
+    "work": 0,
+    "archive_id": "bub_gb_Q4aXWjEPh2sC",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0029": {
+   "id": "vol2-ch6#102|0|r2",
+   "meta": {
+    "note": "vol2-ch6#102",
+    "work": 0,
+    "archive_id": "lifedavidgarric01murpgoog",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0030": {
+   "id": "vol2-ch6#12|0|r2",
+   "meta": {
+    "note": "vol2-ch6#12",
+    "work": 0,
+    "archive_id": "historygreeceil01grotgoog",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0031": {
+   "id": "vol2-ch6#138|1|r2",
+   "meta": {
+    "note": "vol2-ch6#138",
+    "work": 1,
+    "archive_id": "historyspanisha01boutgoog",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0032": {
+   "id": "vol2-ch6#166|0|r2",
+   "meta": {
+    "note": "vol2-ch6#166",
+    "work": 0,
+    "archive_id": "lifetimesandcor01fitzgoog",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0033": {
+   "id": "vol2-ch6#38|2|r2",
+   "meta": {
+    "note": "vol2-ch6#38",
+    "work": 2,
+    "archive_id": "oeuvresrevuessur31bossuoft",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0034": {
+   "id": "vol2-ch6#99|0|r2",
+   "meta": {
+    "note": "vol2-ch6#99",
+    "work": 0,
+    "archive_id": "historyenglandd00turngoog",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0035": {
+   "id": "vol1-ch1#31|0|r2",
+   "meta": {
+    "note": "vol1-ch1#31",
+    "work": 0,
+    "archive_id": "julianemperorcon0000king",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0036": {
+   "id": "vol1-ch1#62|0|r2",
+   "meta": {
+    "note": "vol1-ch1#62",
+    "work": 0,
+    "archive_id": "bub_gb_OnkHAAAAQAAJ",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0037": {
+   "id": "vol1-ch1#95|0|r2",
+   "meta": {
+    "note": "vol1-ch1#95",
+    "work": 0,
+    "archive_id": "bub_gb_GXEIjq-pMQ8C",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0038": {
+   "id": "vol1-ch3#73|1|r2",
+   "meta": {
+    "note": "vol1-ch3#73",
+    "work": 1,
+    "archive_id": "dearchitectural00schngoog",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0039": {
+   "id": "vol2-ch4#19|0|r2",
+   "meta": {
+    "note": "vol2-ch4#19",
+    "work": 0,
+    "archive_id": "libaniiopera00libagoog",
+    "round": 2,
+    "blocks": 24
+   }
+  },
+  "r0040": {
+   "id": "vol2-ch4#36|0|r2",
+   "meta": {
+    "note": "vol2-ch4#36",
+    "work": 0,
+    "archive_id": "histoireuniverse0022labb",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0041": {
+   "id": "vol2-ch6#181|0|r2",
+   "meta": {
+    "note": "vol2-ch6#181",
+    "work": 0,
+    "archive_id": "aboutcontemplati00philuoft",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0042": {
+   "id": "vol2-ch6#36|2|r2",
+   "meta": {
+    "note": "vol2-ch6#36",
+    "work": 2,
+    "archive_id": "lesloixcivilesda00doma",
+    "round": 2,
+    "blocks": 20
+   }
+  },
+  "r0043": {
+   "id": "vol2-ch6#55|0|r2",
+   "meta": {
+    "note": "vol2-ch6#55",
+    "work": 0,
+    "archive_id": "bub_gb_qpj0WoK82igC",
+    "round": 2,
+    "blocks": 20
+   }
+  }
+ }
+}

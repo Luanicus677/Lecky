@@ -1,0 +1,2 @@
+{"id": "test#1", "meta": {}, "result": "succeeded", "stop_reason": "end_turn", "input_tokens": 17, "output_tokens": 3, "usd": 0.0001, "text": "one"}
+{"id": "test#2", "meta": {}, "result": "succeeded", "stop_reason": "end_turn", "input_tokens": 17, "output_tokens": 3, "usd": 0.0001, "text": "two"}

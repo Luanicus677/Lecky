@@ -94,8 +94,16 @@ read Gallica, HathiTrust or Google Books page images: books only there go on the
   key in env var LECKY_ANTHROPIC_KEY, which the owner set because Anthropic hosts cannot take network secrets; never name
   it ANTHROPIC_API_KEY, which would bill whole Claude Code sessions to the credits). Use it for bulk reading: whole-book
   hunts, page-image transcription checks, first-draft translations; verify everything on the scan. Every call is logged in
-  notes/api-spend.tsv; caps: about $2 per scheduled run, $10 per interactive session, $8/day (the tool enforces this);
-  the Console workspace "Lecky" has the monthly hard limit. `--spent` prints totals.
+  notes/api-spend.tsv; `--spent` prints totals. Budget (owner, 1 Dec 2026): $100 of credits, no daily cap; spend it
+  efficiently. Stop submitting new API work once the ledger's all-time total passes $90 and ask the owner. High effort can
+  spend the whole `--max-tokens` on thinking and return nothing: use medium for bulk work and split big inputs.
+- Overnight batches (half price, results within 24 h, usually 1 h): `tools/claude_batch.py submit jobs.jsonl --label ..
+  --max-usd N` / `status` / `collect`; log in notes/api-batches.tsv, results in data/batches/. Never send a whole book:
+  `tools/build_hunts.py --out jobs.jsonl` cuts each book to its best-scoring ~40k characters (books
+  cached in git-ignored cache/books/). Batches cannot use the refusal fallback: re-run refused items with claude_api.py.
+- Work queue: `data/link-queue.json` (built 1 Dec 2026: every unlinked note, the works it cites, archive.org ids with a
+  text layer, priority 1 = easy .. 4 = nothing online). `tools/link_queue.py merge | next N | done ID | retry | summary`.
+  Books only the owner can fetch are in `notes/owner-pdf-list.md`; check "Owner uploads" there at the start of a run.
 - Never put `cat` without a file in a shell chain; never combine `pkill` with other commands.
 - Commit to `main` and push (`git push -u origin main`, retry on network errors). Pages redeploys in about a minute.
 
@@ -103,5 +111,6 @@ read Gallica, HathiTrust or Google Books page images: books only there go on the
 A scheduled task ("Lecky footnote run", `trig_01DBy6yKKdPpcSc7xVc9DzwV`, created 28 Nov 2026) wakes the worker session
 "Lecky scheduled worker" (`session_018ENGuFD2ki7nJ1NMGhj7gy`) twice a day (02:43 and 14:43 Europe/Dublin). Each run follows its stored prompt:
 about 45 minutes, the next batch from `tools/coverage.py --todo`, verified source pages, commits to main, an entry in
-notes/run-log.md. Unattended runs must not create or change scheduled tasks, environments or network settings, must not
+notes/run-log.md. Since 2 Dec 2026 runs collect API batches, write up notes from `link_queue.py next`, and submit the
+next hunt batch (at most $10 per run). Unattended runs must not create or change scheduled tasks, environments or network settings, must not
 spend more than ~$0.20 on Muse, and write anything needing a human decision under "Questions for the owner" in the run log.

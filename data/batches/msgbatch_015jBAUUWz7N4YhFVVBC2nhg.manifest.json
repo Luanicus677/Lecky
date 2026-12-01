@@ -1,0 +1,13 @@
+{
+ "label": "smoke test",
+ "requests": {
+  "r0000": {
+   "id": "test#1",
+   "meta": {}
+  },
+  "r0001": {
+   "id": "test#2",
+   "meta": {}
+  }
+ }
+}
