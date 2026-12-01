@@ -1,6 +1,6 @@
 ---
 title: Berkeley, The Querist
-description: "George Berkeley’s The Querist (Dublin, 1735), queries 57–58: whether servitude, chains and hard labour would not be ‘a more adequate punishment for felons than even death itself’, quoted by Lecky in Chapter III, note 183; with the neighbouring queries on idle gentlemen and Dutch workhouses."
+description: "George Berkeley’s The Querist (Dublin, 1735), queries 57–58, and the 1750 edition, queries 161 and 555–559 against the ‘balance of trade’: whether servitude, chains and hard labour would not be ‘a more adequate punishment for felons than even death itself’, quoted by Lecky in Chapter III, note 183, and vol. II, Chapter VI, note 170; with the neighbouring queries on idle gentlemen and Dutch workhouses."
 heading: Berkeley, <em>The Querist</em>
 subtitle: "A bishop’s questions to Ireland: hard labour instead of the gallows"
 back_link:
@@ -8,9 +8,9 @@ back_link:
   text: Sources
 meta_rows:
   - ["Author", "<a href=\"https://en.wikipedia.org/wiki/George_Berkeley\">George Berkeley</a> (1685–1753), philosopher and Bishop of Cloyne. <em>The Querist</em> (three parts, 1735–1737) is a sequence of hundreds of short questions on Irish poverty, money and industry."]
-  - ["Edition used", "<em>The Querist, containing several queries, proposed to the consideration of the public</em>, Part I, Dublin 1735 (Internet Archive <a href=\"https://archive.org/details/bim_eighteenth-century_the-querist-containing-_berkeley-george_1735\">scan</a>), p. 13 = <a href=\"https://archive.org/details/bim_eighteenth-century_the-querist-containing-_berkeley-george_1735/page/n12/mode/2up\">n12</a>. In the revised edition of 1750 the queries are renumbered and reworded (Nos. 53, 384–390)."]
-  - ["Cited in", "<a href=\"../rationalism/vol1-ch3.html#fn183\">Rationalism, ch. III, note 183</a> (“Querist, No. 54”)."]
-  - ["Status", "One page read on the image and transcribed. Lecky’s number (54) matches neither edition seen; his wording is that of 1735."]
+  - ["Edition used", "<em>The Querist, containing several queries, proposed to the consideration of the public</em>, Part I, Dublin 1735 (Internet Archive <a href=\"https://archive.org/details/bim_eighteenth-century_the-querist-containing-_berkeley-george_1735\">scan</a>), p. 13 = <a href=\"https://archive.org/details/bim_eighteenth-century_the-querist-containing-_berkeley-george_1735/page/n12/mode/2up\">n12</a>. In the revised edition of 1750 the queries are renumbered and reworded (Nos. 53, 384–390). That edition (<a href=\"https://archive.org/details/bim_eighteenth-century_the-querist-containing-_berkeley-george_1750\">scan</a>; London or Dublin not checked) is the one whose numbers Lecky uses in vol. II: p. 18 = <a href=\"https://archive.org/details/bim_eighteenth-century_the-querist-containing-_berkeley-george_1750/page/n23/mode/2up\">n23</a>, p. 60 = <a href=\"https://archive.org/details/bim_eighteenth-century_the-querist-containing-_berkeley-george_1750/page/n65/mode/2up\">n65</a>."]
+  - ["Cited in", "<a href=\"../rationalism/vol1-ch3.html#fn183\">Rationalism, ch. III, note 183</a> (“Querist, No. 54”); vol. II, ch. VI, <a href=\"../rationalism/vol2-ch6.html#fn170\">note 170</a> (“Querist, 161, 555, 556, 557, 559”)."]
+  - ["Status", "One page read on the image and transcribed. Lecky’s number (54) matches neither edition seen; his wording is that of 1735. For vol. II, note 170, the 1750 queries 161 and 555–559 were read on the images; Lecky’s numbers match that edition."]
 abstract: |
   <p>Lecky cites Berkeley as an early voice for replacing the death penalty with penal labour. The words are Berkeley’s first-edition query 58, but Lecky has made one silent change: Berkeley asks whether we may “contrive Employment for <em>them</em>”, meaning the criminals of the previous query, whom Ireland was sending “either to America, or to the other World”, presumably transportation or the gallows. In the revised edition of 1750 Berkeley went further and asked “whether all sturdy Beggars should not be seized and made Slaves to the Public, for a certain Term of Years”. The facing page has a query that still bites: “Whether … the fine Gentlemen, whose Employment is only to dress, drink, and play, be not a public Nuisance?”</p>
 ---
@@ -26,4 +26,30 @@ abstract: |
 <p>60. <i>Qu.</i> Whether it be true, that the Poor in Holland have no Resource but their own Labour, and yet there are no Beggars in their Streets?</p>
 </blockquote>
 <p>And on the facing page (p. 14): “62. <i>Qu.</i> Whether, consequently, the fine Gentlemen, whose Employment is only to dress, drink, and play, be not a public Nuisance?”</p>
+</section>
+
+<section id="balance-of-trade" class="passage">
+<h2>Against the balance of trade (1750 edition, queries 161, 555–559)</h2>
+<p class="passage-source">English: <em>The Querist</em>, 1750 edition, p. 18 (<a href="https://archive.org/details/bim_eighteenth-century_the-querist-containing-_berkeley-george_1750/page/n23/mode/2up">scan n23</a>) and p. 60 (<a href="https://archive.org/details/bim_eighteenth-century_the-querist-containing-_berkeley-george_1750/page/n65/mode/2up">n65</a>). Long s modernised. <span class="cited-passage">Highlighted</span>: what Lecky quotes.</p>
+<figure class="facsimile"><a href="../assets/img/ref/berkeley-querist-1750-161-555.jpg"><img src="../assets/img/ref/berkeley-querist-1750-161-555.jpg" alt="Printed queries: “161. Whether that the Trade should not be accounted most pernicious, wherein the Balance is most against us? And whether this be not the Trade with France?” and “555. Whether the annual Balance of Trade between Italy and Lyons be not about four Millions in Favour of the former …” to “559. Whether he must not be a wrong-headed Pariot or Politician, whose ultimate View was drawing Money into a Country and keeping it there?”" loading="lazy"></a><figcaption>Berkeley, <em>The Querist</em> (1750), query 161 (p. 18) and queries 555–559 (p. 60). <span class="credit">Scan: Internet Archive · public domain</span></figcaption></figure>
+<blockquote>
+<p>161. <span class="cited-passage">Whether that the Trade should not be accounted most pernicious, wherein the Balance is most against us? And whether this be not the Trade with <i>France</i>?</span></p>
+<p>555. <span class="cited-passage">Whether the annual Balance of Trade between <i>Italy</i> and <i>Lyons</i> be not about four Millions in Favour of the former, and yet, whether <i>Lyons</i> be not a Gainer by this Trade?</span></p>
+<p>556. <span class="cited-passage">Whether the general Rule, of determining the Profit of a Commerce by its Balance, doth not, like other general Rules, admit of Exceptions?</span></p>
+<p>557. <span class="cited-passage">Whether it would not be a monstrous Folly to import nothing but Gold and Silver, supposing we might do it, from every foreign Part to which we trade?</span> And yet, whether some Men may not think this foolish Circumstance a very happy one?</p>
+<p>558. But whether we do not all see the Ridicule of the <i>Mogol</i>’s Subjects, who take from us nothing but our Silver, and bury it under Ground in order to make sure thereof against the Resurrection?</p>
+<p>559. <span class="cited-passage">Whether he must not be a wrong-headed Pariot or Politician, whose ultimate View was drawing Money into a Country and keeping it there?</span></p>
+</blockquote>
+<table class="collation">
+<thead><tr><th>Berkeley, 1750</th><th>Lecky, vol. II, note 170</th></tr></thead>
+<tbody>
+<tr><td>the Trade <b>with</b> France</td><td>the trade <b>of</b> France</td></tr>
+<tr><td>the annual <b>Balance of</b> Trade between Italy and Lyons</td><td>the annual trade between Italy and Lyons</td></tr>
+<tr><td>like other <b>general</b> Rules</td><td>like other rules</td></tr>
+<tr><td>557 continues: “And yet, whether some Men may not think this foolish Circumstance a very happy one?”</td><td>(omitted)</td></tr>
+<tr><td>558, on the Mogul’s subjects burying English silver “against the Resurrection”</td><td>(skipped; Lecky’s list runs 555, 556, 557, 559)</td></tr>
+<tr><td>Pariot [the printer’s slip]</td><td>patriot</td></tr>
+</tbody>
+</table>
+<p>Lecky’s readings were checked on his own page (vol. II, image n389). His point stands: these queries doubt that a favourable balance of trade measures a nation’s gain; query 560, next on the page, asks “whether it be not evident, that not Gold, but Industry, causeth a Country to flourish?”</p>
 </section>
