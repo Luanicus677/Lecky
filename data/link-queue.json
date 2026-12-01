@@ -6279,12 +6279,14 @@
      "lecky_locator": "vol. ii. p. 36",
      "edition_hint": "",
      "existing_slug": null,
-     "dead_end": true,
-     "status": "dead_end",
-     "ids": [],
-     "volume": "vol. 2",
-     "lecky_edition_likely": false,
-     "match_note": "no candidates"
+     "dead_end": false,
+     "status": "online",
+     "ids": [
+      "historicalchrono02ande"
+     ],
+     "volume": "vol. II",
+     "lecky_edition_likely": true,
+     "match_note": "1764 ed. (2 vols folio): Staple passage on p. 116/117 = Lecky vol. i p. 117 (checked in OCR, 1 Dec). Earlier \"no edition matches\" was wrong."
     },
     {
      "author": "Francisco Suárez",
@@ -7944,15 +7946,17 @@
      "lecky_locator": "vol. i. p. 304",
      "edition_hint": "",
      "existing_slug": null,
-     "dead_end": true,
-     "status": "dead_end",
-     "ids": [],
-     "volume": "vol. 1",
-     "lecky_edition_likely": false,
-     "match_note": ""
+     "dead_end": false,
+     "status": "online",
+     "ids": [
+      "historicalchrono01ande"
+     ],
+     "volume": "vol. I",
+     "lecky_edition_likely": true,
+     "match_note": "1764 ed. (2 vols folio): Staple passage on p. 116/117 = Lecky vol. i p. 117 (checked in OCR, 1 Dec). Earlier \"no edition matches\" was wrong."
     }
    ],
-   "state": "skip"
+   "state": "todo"
   },
   {
    "id": "vol2-ch6#72",
@@ -8016,18 +8020,20 @@
      "author": "Adam Anderson",
      "title": "An Historical and Chronological Deduction of the Origin of Commerce",
      "lang": "en",
-     "lecky_locator": "vol. i. p. 193; p. 179; vol. iii. pp. 280-281",
+     "lecky_locator": "vol. i. p. 193; p. 179",
      "edition_hint": "",
      "existing_slug": null,
-     "dead_end": true,
-     "status": "dead_end",
-     "ids": [],
-     "volume": "vols. 1, 3",
-     "lecky_edition_likely": false,
-     "match_note": ""
+     "dead_end": false,
+     "status": "online",
+     "ids": [
+      "historicalchrono01ande"
+     ],
+     "volume": "vol. I",
+     "lecky_edition_likely": true,
+     "match_note": "1764 ed. (2 vols folio): Staple passage on p. 116/117 = Lecky vol. i p. 117 (checked in OCR, 1 Dec). Earlier \"no edition matches\" was wrong."
     }
    ],
-   "state": "skip"
+   "state": "todo"
   },
   {
    "id": "vol2-ch6#86",
@@ -8044,15 +8050,17 @@
      "lecky_locator": "vol. i. p. 144",
      "edition_hint": "",
      "existing_slug": null,
-     "dead_end": true,
-     "status": "dead_end",
-     "ids": [],
-     "volume": "vol. 1",
-     "lecky_edition_likely": false,
-     "match_note": ""
+     "dead_end": false,
+     "status": "online",
+     "ids": [
+      "historicalchrono01ande"
+     ],
+     "volume": "vol. I",
+     "lecky_edition_likely": true,
+     "match_note": "1764 ed. (2 vols folio): Staple passage on p. 116/117 = Lecky vol. i p. 117 (checked in OCR, 1 Dec). Earlier \"no edition matches\" was wrong."
     }
    ],
-   "state": "skip"
+   "state": "todo"
   },
   {
    "id": "vol2-ch6#91",
@@ -8069,15 +8077,17 @@
      "lecky_locator": "vol. i. p. 117",
      "edition_hint": "",
      "existing_slug": null,
-     "dead_end": true,
-     "status": "dead_end",
-     "ids": [],
-     "volume": "vol. 1",
-     "lecky_edition_likely": false,
-     "match_note": "No candidates"
+     "dead_end": false,
+     "status": "online",
+     "ids": [
+      "historicalchrono01ande"
+     ],
+     "volume": "vol. I",
+     "lecky_edition_likely": true,
+     "match_note": "1764 ed. (2 vols folio): Staple passage on p. 116/117 = Lecky vol. i p. 117 (checked in OCR, 1 Dec). Earlier \"no edition matches\" was wrong."
     }
    ],
-   "state": "skip"
+   "state": "todo"
   },
   {
    "id": "vol2-ch6#93",

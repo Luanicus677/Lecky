@@ -29,7 +29,7 @@ citation contains a bold word below. Re-try only with a new idea, and record the
 - **Charron**: La Sagesse: Lecky's edition unknown; 1613 scan OCR too poor.
 - **Hotman**: Franco-Gallia lib. i c. 9: chapter numbering differs across editions.
 - **Farinacius**: OCR of all scans too poor to locate p. 205.
-- **Anderson**: Origin of Commerce: Lecky's pagination matches none of the scans (1764, 1787, 1801).
+- Anderson: REOPENED 1 Dec 2026. The 1764 ed. (`historicalchrono01ande`, `historicalchrono02ande`) has the Merchants of the Staple on p. 116/117 = Lecky's vol. i p. 117; the old "matches none" verdict was wrong, at least for vol. I. 1787 (Becket on p. ~185) and Dublin 1790 do not fit.
 - **Mariana**: Historia de rebus Hispaniae lib. XXIV c. 17 (Mariana's De rege is DONE: mariana-de-rege.md) (17,000 recantations): Mainz 1605 `bub_gb_5AyqSyLCJ4kC` OCR too poor;
   try its _djvu.xml or the Spanish Historia general.
 Not reachable from this machine at all (Nov 2026): Gallica and HathiTrust (HTTP 403), Google Books page images, the Google Books API
