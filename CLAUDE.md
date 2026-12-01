@@ -36,6 +36,7 @@ drop caps, TOC, sidenotes) exists in all chapters: never split or reword Lecky's
 ## Source pages (`content/ref/<slug>.md`)
 Workflow for a footnote:
 1. `python3 tools/coverage.py --todo` lists unlinked notes that cite a work. Grep notes/source-log.md for the author first.
+   Also `ls content/ref | grep -i <author>`: a page may already exist under that slug (writing a new file over it destroys it).
 2. Find the book: `https://archive.org/advancedsearch.php?q=...&fl[]=identifier&fl[]=title&fl[]=date&rows=30&output=json`.
    Prefer Lecky's own edition (match his page numbers). Download `<id>_djvu.txt` (curl -sSL, retry: archive.org sometimes
    returns a tiny error page) and grep for distinctive words (long-s OCR reads s as f: try both spellings).

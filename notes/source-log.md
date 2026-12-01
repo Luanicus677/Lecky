@@ -708,6 +708,21 @@ Notes for continuing:
   Fromondus's other works on archive.org: Meteorologica 1627 (`libertifromondim00froi`, `bub_gb_K8pqjAJHZvMC`), Labyrinthus 1631.
   DEAD END: Fromondus, Vesta, sive Anti-Aristarchi Vindex (Antwerp 1634; vol1-ch3 n100): no archive.org hit for title or author.
 
+- 30 Nov 14:44 and 1 Dec 14:43 runs. Wall vol. 1 `historyofinfantb01wall`: image = page + 61 (p. 244 = n305, p. 282 = n343);
+  vol. 2 p. 205 = n228. Taylor Ductor Dubitantium 1660 vol. 2 `taylorductordubitantium02`: III.2 rule V p. 82 = n91, p. 84 = n93.
+  Laplace `theorieanaldepro00laplrich` (record says 1820; signature "Œuvres de L. — VII"): Introduction p. lxxxvii = n100,
+  p. xc = n103. Craig 1699 `bim_early-english-books-1475-1640_theologi-christian-pri_craig-john_1699`: ch. II p. 22 = n21,
+  p. 24 = n23. Berkeley Querist 1750 `bim_eighteenth-century_the-querist-containing-_berkeley-george_1750`: p. 18 = n23,
+  p. 60 = n65 (Lecky's vol. II numbers follow 1750). Matter tome I 1843 `histoirecritique01matt`: image = page + 23 (p. 300 =
+  n323; xml usemap misleading); 1828 `histoirecritiqu05mattgoog` same pagination. Platina English (London: Griffith, record
+  1900) `thelivesofthepop02platuoft`: p. 291 = n308, p. 292 = n309. Gataker 1619 `bim_early-english-books-1475-1640_of-the-
+  nature-a-use-of-_gataker-thomas_1619`: p. 22 = n37; Just Defence 1623 `..._a-just-defence-of-certai_gataker-thomas_1623`.
+  Bodin République Paris 1577 `lessixliuresdela00bodi`: p. 47 = n60 (also `bub_gb_MVm59jCyHbIC` 1577). Bertrand 1826
+  `b2932211x`: image = page + 45 (p. 13 = n58). Brady 1690 `bim_early-english-books-1641-1700_an-historical-treatise-o_brady-
+  robert_1690`: p. 18 = n29, p. 20 = n31. Bédarride 1859 pp. 258-259 = n273-n274.
+  Unresolved: Sharon Turner Hist. of England vol. iv pp. 39-40 (vol2-ch6 n99, Roger Bacon): 1853 Middle Ages vol. 4
+  `duringmiddleages04turnuoft` has no djvu.txt; `historyofengland04turnuoft` (1839) has no Roger Bacon.
+
 
 ## Engagement layer (24 Nov 2026; owner asked for a site that leads to long reading)
 

@@ -161,3 +161,38 @@ Vol. I ch. III (lowest share) 109/184 → 118/184. 9 notes linked: n12, n30, n33
   132/123) also go on as-printed.md? This run put the misquotation "hic" for "Nic." there, on the view that a misread word in a
   quotation is a slip of the same kind.
 
+## 2026-11-30 14:44–14:58 UTC (scheduled run; interrupted, no wrap-up; logged on 1 Dec)
+The worker stopped at about 14:58 with the Berkeley work uncommitted; it was found intact and committed at the start of the
+1 Dec 14:43 run. Vol. I ch. IV 28/45 → 33/45; vol. II ch. VI +1.
+- Extended: wall-history-of-infant-baptism (vol. 1 p. 282, crying babies, n3; vol. 2 p. 205, "everlasting fire", n4),
+  berkeley-querist (1750 ed., queries 161, 555-559, collated, vol2-ch6 n170).
+- New: taylor-ductor-dubitantium (n36; OCR fix "Doctor" -> "Ductor" in the chapter, checked on Lecky's page),
+  laplace-theorie-analytique-des-probabilites (n40), craig-theologiae-christianae-principia (n39).
+- Findings: Wall warns that Augustine's "everlasting fire" for unbaptised infants occurs only in one sermon, perhaps spurious;
+  Lecky drops the caveat (lecky-and-his-sources). Craig computed that Christ must return within 1454 years (curiosity).
+  Lecky's Berkeley numbers fit the 1750 edition; he silently skips query 558. The Laplace scan is catalogued as the 1820
+  edition but its signature reads "Œuvres de L. — VII".
+- The 1 Dec 02:43 firing was not delivered to this session until 14:43 (no run then).
+
+## 2026-12-01 14:43–15:10 UTC (scheduled run)
+Vol. I ch. III 118/184 → 121/184; vol. II ch. VI 122/189 → 127/189.
+- New: platina-lives-of-the-popes (n77), gataker-nature-and-use-of-lots (n108), bodin-six-livres-de-la-republique (vol2-ch6 n163;
+  OCR fix "La Repulliqite" -> "*La République*", checked), bertrand-magnetisme-animal-en-france (n98), brady-historical-treatise-of-cities (n21).
+  Extended: matter-histoire-du-gnosticisme (tome I pp. 300-302, n26), bedarride-les-juifs-en-france (pp. 258-259, n82).
+- Mistake and repair: I first wrote matter-histoire-du-gnosticisme.md as a new file, overwriting the existing tome III page
+  (#pallor, #arras); linkcheck caught it and the page was restored from git and merged (commit after 20fa963). Lesson: always
+  `ls content/ref | grep <author>` before creating a page; the source-log grep alone missed it.
+- Findings (lecky-and-his-sources):
+  - Platina describes the persecution of Pomponio's Academy (scholars accused of Platonism and of loving pagan antiquities),
+    not of "the artists" as Lecky says.
+  - Bodin raises the kind Spanish masters only as an objection ("On dira qu'en Espagne…") and dismisses it with a proverb.
+  - Matter's hymns of Bardesanes are on pp. 300-302 in both editions, not Lecky's pp. 360-362.
+  - Bédarride has no "medicine and money-lending" on pp. 258-259 (noted on the source page only).
+- Curiosities: + Paracelsus's magnetic man (Bertrand).
+- Not done: Sharon Turner vol. iv pp. 39-40 (vol2-ch6 n99): `duringmiddleages04turnuoft` (1853) has no text layer; the 1828-1839
+  scans tried have no "Roger Bacon"; not resolved. Augustine Epist. 28 (vol1-ch4 n6): passage not identified.
+- Linkcheck: 0 broken links. Muse not used ($0).
+- ALL: 627/850 linked; 147 unlinked notes cite a work
+- Questions for the owner: still open: should apparent digit slips (Montalembert 124/184, Babbage 132/123) and misread
+  words in quotations ("hic" for "Nic.") go on as-printed.md, or only on "Lecky and his sources"?
+
