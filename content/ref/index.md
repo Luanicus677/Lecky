@@ -1020,4 +1020,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="matter-histoire-du-gnosticisme.html">Matter, <em>Histoire critique du gnosticisme</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Bardesanes’s hundred and fifty Gnostic hymns, his son Harmonius’s finer ones, and Ephrem’s orthodox hymns “on the same rhythm and for the same tunes” (2nd ed., 1843, vol. I, pp. 300–302; Lecky’s pp. 360–362 do not match). Cited in vol. I, ch. III, note 26.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="platina-lives-of-the-popes.html">Platina, <em>The Lives of the Popes</em> (Paul II)</a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Paul II’s persecution of the Roman Academy, told by one of its victims: the charge of being “too great admirers of pagan antiquities”, from a pope who collected every ancient statue he could find (English translation, vol. 2, p. 291). Cited in vol. I, ch. III, note 77.</div>
+</li>
 </ul>

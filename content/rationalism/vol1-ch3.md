@@ -704,7 +704,7 @@ It has been said that the tendency of religious thought in the present day 'is a
 
 [^76]: When this impulse had ceased in Italy, it was still in some degree continued by the explorations of the French in Greece, where a French consulate was formed about 1630. See <a class="popup-ref" href="../ref/vitet-etudes-sur-lhistoire-de-lart.html#athens-consuls">Vitet, <em>Études sur l'Histoire de l'Art</em>, tom. i. p. 94</a>.
 
-[^77]: See the description in Platina.
+[^77]: See <a class="popup-ref" href="../ref/platina-lives-of-the-popes.html#paul-ii-antiquities">the description in Platina</a>.
 
 [^78]: And was accordingly in sculpture (as in painting) singularly unfortunate in catching the moral expression of Scripture subjects. His Moses—half prize-fighter, half Jupiter Tonans—is certainly the extreme antithesis to 'the meekest man in all the world.' His colossal statue of David after his victory over Goliath (it would be as rational to make a colossal statue of a Lilliputian) would be perfect as an Achilles.
 

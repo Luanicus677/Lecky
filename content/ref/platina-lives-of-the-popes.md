@@ -1,0 +1,26 @@
+---
+title: Platina, Lives of the Popes (Paul II)
+description: "Bartolomeo Platina’s life of Paul II, in an English translation (London: Griffith, vol. 2), pp. 287–291: Platina, racked in Castel Sant’Angelo with the young scholars of Pomponio’s Academy, says Paul charged them with disputing the immortality of the soul and with being ‘too great admirers of pagan antiquities, of which no man could be more fond than himself’. Cited by Lecky in vol. I, Chapter III, note 77."
+heading: "Platina, <em>The Lives of the Popes</em>: Paul II"
+subtitle: "A papal librarian on the rack, and the pope who collected statues"
+back_link:
+  url: index.html
+  text: Sources
+meta_rows:
+  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Bartolomeo_Platina\">Bartolomeo Platina</a>, humanist, later Vatican librarian; one of the men Paul II imprisoned."]
+  - ["Edition used", "<em>The Lives of the Popes from the time of our Saviour Jesus Christ</em>, vol. 2 (London: Griffith; dated 1900 in the archive.org record; translator and editor not checked): Internet Archive <a href=\"https://archive.org/details/thelivesofthepop02platuoft\">thelivesofthepop02platuoft</a>; p. 291 = <a href=\"https://archive.org/details/thelivesofthepop02platuoft/page/n308/mode/2up\">n308</a>, p. 292 = <a href=\"https://archive.org/details/thelivesofthepop02platuoft/page/n309/mode/2up\">n309</a>. An English version, not Platina’s Latin; Lecky names no edition."]
+  - ["Cited in", "Rationalism, vol. I, ch. III, <a href=\"../rationalism/vol1-ch3.html#fn77\">note 77</a> (“See the description in Platina”)."]
+  - ["Status", "p. 291 read on the page image and transcribed; the torture scene (pp. 287–289) from the OCR. The passage is our identification."]
+abstract: |
+  <p>Lecky says that Paul II “in 1468, directed a fierce persecution against the artists at Rome”, and sends the reader to “the description in Platina”. Platina was one of the victims, and his description is of something else: the arrest of Pomponio Leto’s circle, the Roman Academy, a group of scholars and young men “hopeful … for wit and learning”. Twenty were racked in Castel Sant’Angelo in two days, some dying under it, and Platina himself was stripped and hung on the rack (pp. 287–288, OCR).</p>
+  <p>The charges, as Platina gives them, were disputing about the immortality of the soul, holding “the opinion of Plato”, and being “too great admirers of pagan antiquities”. Here is the link with Lecky’s subject, the revival of ancient art: Platina retorts that no man was fonder of antiquities than Paul himself, who gathered “all the statues of the ancients that he could throughout the city” into his palace and struck medals “after the old heathen way”. The victims were scholars, not artists.</p>
+---
+<section id="paul-ii-antiquities" class="passage">
+<h2>“Too great admirers of pagan antiquities” (vol. 2, p. 291)</h2>
+<p class="passage-source">English: vol. 2, life of Paul II, p. 291, <a href="https://archive.org/details/thelivesofthepop02platuoft/page/n308/mode/2up">scan n308</a>. <span class="cited-passage">Highlighted</span>: the charge and Platina’s retort.</p>
+<figure class="facsimile"><a href="../assets/img/ref/platina-lives-popes-paul-ii-p291.jpg"><img src="../assets/img/ref/platina-lives-popes-paul-ii-p291.jpg" alt="Printed page: “But beside, Paul accused us as too great admirers of pagan antiquities, of which no man could be more fond than himself, for he procured all the statues of the ancients that he could throughout the city, and placed them in his house, which he had built near the Campidoglio …”" loading="lazy"></a><figcaption>Platina, <em>The Lives of the Popes</em> (English translation, London: Griffith), vol. 2, p. 291. <span class="credit">Scan: Internet Archive · public domain</span></figcaption></figure>
+<blockquote>
+<p>… But beside, <span class="cited-passage">Paul accused us as too great admirers of pagan antiquities, of which no man could be more fond than himself, for he procured all the statues of the ancients that he could throughout the city, and placed them in his house, which he had built near the Campidoglio</span>; among the rest, he took away a porphyry tomb of St Constantia out of the Church of St Agnes, maugre the denial of the monks of the place, who yet, after Paul’s death, got it again of Pope Sixtus. Beside, after the old heathen way, he coined an infinite number of medals with his own image, of gold, silver, and brass, and laid them in the foundations of his house; herein imitating rather the ancient Paynims than St Peter, Anacletus, or Linus. <span class="cited-passage">Upon a debate of our matter before the court bishops and two friars, one a Franciscan, the other a Dominican, they agreed all that nothing could be charged upon us that favoured of heresy.</span></p>
+</blockquote>
+<p>Earlier on the same page (read on the image) Platina gives the main charge: “that we had disputed concerning the immortality of the soul, and that we held the opinion of Plato”. On the next page (p. 292, read on the image) the Cardinal of St Mark cries out that they were “not academics, but a scandal to the name”, and Paul forbids the Academy to be mentioned “under pain of being pronounced heretical”.</p>
+</section>
