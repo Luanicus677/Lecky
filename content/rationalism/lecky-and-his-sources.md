@@ -97,6 +97,8 @@ These are slips of reference rather than of substance: the passage exists, but n
 - Riccoboni, *Histoire du théâtre italien*, “p. 89” for the Harlequin Cecchini ennobled by the Emperor ([ch. VI, note 123](vol2-ch6.html#fn123)): he is on pp. 42 and 57, although Lecky’s other pages in the same volume fit. [Riccoboni](../ref/riccoboni-histoire-du-theatre-italien.html#cecchini)
 - Concina, *Adversus usuram*, “p. 14” ([ch. VI, note 56](vol2-ch6.html#fn56)): the words are on p. xiv. [Concina](../ref/concina-adversus-usuram-de-spectaculis.html#vix-pervenit-xiv)
 - Pages that do not fit any edition found: Mackay, “vol. ii. pp. 286–297” ([ch. VI, note 115](vol2-ch6.html#fn115); [Mackay](../ref/mackay-progress-of-the-intellect.html)); Milman, “vol. iii. p. 60” ([ch. IV, note 31](vol2-ch4.html#fn31); [Milman](../ref/milman-history-of-christianity.html)); Storch, “tom. iii. p. 403”, a page tome III does not have ([ch. VI, note 111](vol2-ch6.html#fn111); [Storch](../ref/storch-cours-deconomie-politique.html)); Beugnot “p. 148” for p. 143 ([ch. I, note 29](vol1-ch1.html#fn29); [Beugnot](../ref/beugnot-destruction-du-paganisme.html)).
+- **Matter on Bardesanes.** Lecky cites Matter, *Hist. du Gnosticisme*, “tom. i. pp. 360–362” for the hymns of Bardesanes and Harmonius ([ch. III, note 26](vol1-ch3.html#fn26)); in both the 1828 and 1843 editions they are on pp. 300–302; the pages around 360 (1843) are on Marcion. [Matter](../ref/matter-histoire-du-gnosticisme.html#bardesanes-hymns)
+
 
 ## What this does not show
 

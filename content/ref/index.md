@@ -1016,4 +1016,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="craig-theologiae-christianae-principia.html">Craig, <em>Theologiæ Christianæ Principia Mathematica</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">The probability of the gospel history will vanish 3150 years after Christ’s birth, so Christ must come again within 1454 years (London 1699), p. 24. Cited in vol. I, ch. IV, note 39.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="matter-histoire-du-gnosticisme.html">Matter, <em>Histoire critique du gnosticisme</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Bardesanes’s hundred and fifty Gnostic hymns, his son Harmonius’s finer ones, and Ephrem’s orthodox hymns “on the same rhythm and for the same tunes” (2nd ed., 1843, vol. I, pp. 300–302; Lecky’s pp. 360–362 do not match). Cited in vol. I, ch. III, note 26.</div>
+</li>
 </ul>
