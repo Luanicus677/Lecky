@@ -1,0 +1,36 @@
+{
+  "_about": "Claude API whole-book hunts (job 1 of the API queue). Each quoted line was confirmed with grep in the named OCR; passages are NOT yet read on page images. Verify on the scan before writing a source page.",
+  "hunts": [
+    {
+      "note": "vol1-ch3 n111", "cites": "Littré, Vie de Comte",
+      "scan": "augustecomteetla00litt", "edition": "Auguste Comte et la philosophie positive, Paris: Hachette, 1864 (title page in OCR; no edition statement; bub_gb_TB4RAAAAYAAJ is the 'deuxième édition', 1864)",
+      "pages": "81-82 (1864); pp. 79-80 in the 1877 3rd ed. augustecomteetla00littuoft",
+      "ocr_anchor": "Saint-Simon attribue à Descartes le mérite d'avoir fait la",
+      "result": "FOUND. Littré reports Saint-Simon's view that Descartes's vortices, though a false hypothesis, rendered a 'mental' service as the first general view explaining the world by its own mechanism 'sans l'intervention d'aucune idée théologique'; quotes Saint-Simon (Introduction aux travaux scientifiques, 1808, p. 57); says Comte gave the same appreciation; Descartes 'chasse du ciel les essences, les anges, l'intervention divine'. Confirms Lecky's note exactly (St. Simon first, adopted by Comte)."
+    },
+    {
+      "note": "vol1-ch3 n47", "cites": "Helvetius, De l'Esprit",
+      "scan": "delesprit02helvuoft", "edition": "De l'esprit, 1759, vol. 2 (Lecky's edition unknown)",
+      "pages": "Discours III ch. XXV, pp. 124-126 (also ch. XXVI pp. 132-135)",
+      "ocr_anchor": "Ikrimach",
+      "result": "FOUND. Mahomet's voluptuous paradise inflamed the Saracens; the general Ikrimach cries in battle that he sees the black-eyed houris beckoning; while they saw the houris the Saracens conquered more in under a century than Rome in six. Ch. XXVI: the Ismaelites drugged and shown a garden of houris as a foretaste of paradise (anchor 'bofquet charmant'). Fits 'curious instances'."
+    },
+    {
+      "note": "vol1-ch1 n126", "cites": "Casaubon, On Credulity and Incredulity",
+      "scan": "b30323666_0002", "edition": "Of Credulity and Incredulity in things divine & spiritual, London 1670 (OCR misreads date as 1690)",
+      "pages": "about pp. 171-172 (headers garbled; check on images); also pp. 108-109, and the rebuttal of 'a late Writer' pp. 173-191",
+      "ocr_anchor": "believe any [upernatural operations",
+      "result": "FOUND (best candidate). Deniers of witches 'generally observed to be Atheists, or well affected that way' (citing Origen), with the disclaimer 'far be it from me to say' all are bad Christians: Lecky's 'same effect, in more moderate language'. pp. 108-109 anchor 'O Lacredulity worthy'. Title page calls him a prebendary of Christ Church, Canterbury, not Dean as Lecky says: check before claiming an error."
+    },
+    {
+      "note": "vol1-ch3 n125", "cites": "Locke, Treatise on Government",
+      "scan": "twotreatisesofg00lockuoft",
+      "pages": "First Treatise §141, p. 157 (closest); §58, p. 64 (weak)",
+      "ocr_anchor": "Hercules, JBrama, Tamerlane, Pharamond",
+      "result": "NOT FOUND as described. No Euhemerist theory in the Two Treatises. Closest: §141 lists 'Jupiter and Saturn' with Hercules, Tamerlane and Pharamond as famous founders of nations; §58 'when fashion hath once established what folly or craft began, custom makes it sacred'. Lecky's 'adopts very fully' is not borne out: candidate for lecky-and-his-sources ('Stronger than the source') after checking on the images; a work-level link to locke-two-treatises with §141 is defensible."
+    }
+  ],
+  "not_attempted": [
+    {"note": "vol1-ch1 n128", "cites": "Webster, On Witches (Displaying of Supposed Witchcraft, 1677)", "why": "per_witchcraft-in-europe-and-america_john-webster_1677 has ~7,000 words of OCR (partial); McGillLibrary-osl_displaying-witchcraft_folioW3799d1677-22071 has no text layer."}
+  ]
+}

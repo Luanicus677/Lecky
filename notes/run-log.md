@@ -203,3 +203,16 @@ Vol. I ch. III 118/184 → 121/184; vol. II ch. VI 122/189 → 128/189.
   requirements.txt. Not yet tested with the real key. First API jobs, in order: (1) whole-book hunts for unlinked
   footnotes whose book is online (coverage.py --todo minus DEAD ENDS); (2) proofread "from the OCR" transcriptions on
   source pages against their page images; (3) first-draft translations of untranslated passages.
+
+## 2026-12-01 20:30–21:00 UTC (interactive; Claude API queue, job 1 started)
+- Claude API tested with the real key: works (smoke test $0.0002). Ledger notes/api-spend.tsv now committed.
+- Job 1, whole-book hunts, 4 calls, $5.05 in all (whole OCR texts cost more than expected: ~150k-580k input tokens each;
+  Littré alone $2.33). Results in data/api-hunts.json; every quoted line confirmed by grep in the OCR, NOT yet on images.
+  - vol1-ch3 n111 Littré: found, 1864 ed. `augustecomteetla00litt` pp. 81-82 (Saint-Simon on the vortices, Comte adopts it).
+  - vol1-ch3 n47 Helvétius: found, `delesprit02helvuoft` Disc. III ch. XXV pp. 124-126 (Ikrimach and the houris).
+  - vol1-ch1 n126 Casaubon 1670: best candidate pp. ~171-172 (deniers "generally observed to be Atheists").
+  - vol1-ch3 n125 Locke: confirmed NOT in the Two Treatises beyond §141 (Jupiter and Saturn as founders); likely
+    "Stronger than the source".
+  - Not attempted: Webster 1677 (n128): no usable OCR on archive.org.
+- Next: write source pages for the three finds (normal workflow, images first). Cost lesson for later hunts: grep first to
+  pick the volume, and send only the relevant chapter or volume unless keywords fail.

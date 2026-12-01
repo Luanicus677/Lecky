@@ -1,0 +1,6 @@
+time	label	model	input_tokens	output_tokens	usd_estimate
+2026-12-01T20:36:12	smoke test	claude-opus-5-5	18	4	0.0002
+2026-12-01T20:38:24	hunt: Locke Two Treatises, Euhemerus (vol1-ch3 n125)	claude-opus-5-5	210321	1618	0.8736
+2026-12-01T20:38:28	hunt: Helvetius De l'Esprit, Mahometan fanaticism (vol1-ch3 n47)	claude-opus-5-5	297277	1866	1.2264
+2026-12-01T20:38:28	hunt: Littre Auguste Comte, Descartes vortices (vol1-ch3 n111)	claude-opus-5-5	578564	1006	2.3344
+2026-12-01T20:38:29	hunt: Casaubon Of Credulity 1670 (vol1-ch1 n126)	claude-opus-5-5	144493	2030	0.6186
