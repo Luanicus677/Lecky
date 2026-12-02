@@ -1072,4 +1072,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="sewell-christian-politics.html">Sewell, <em>Christian Politics</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">The Church “with one uniform unhesitating voice” has proclaimed “the duty of passive obedience”, though the Christian may petition, protest and refuse to do wrong (London 1844), ch. X, p. 111. Quoted in vol. II, ch. V, note 130.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="bacon-advancement-of-learning.html">Bacon, <em>The Advancement of Learning</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The three “declinations from religion”: heresies, idolatry and witchcraft, “the height of idolatry”, as “your Majesty doth excellently well observe” (London 1861, book II, p. 333). Cited in vol. I, ch. I, note 109.</div>
+</li>
 </ul>

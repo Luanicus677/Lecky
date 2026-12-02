@@ -643,7 +643,7 @@ It is impossible to leave the history of witchcraft without reflecting how vast 
 
 [^108]: On the extent to which the belief was reflected in the dramatic literature of Elizabeth and James I., see <a class="popup-ref" href="../ref/wright-narratives-of-sorcery-and-magic.html">Wright's Sorcery</a>, vol. i. pp. 286, 296. It was afterwards the custom of Voltaire, when decrying the genius of Shakspeare, to dwell constantly on such characters as the witches in Macbeth. But such scenes, though in modern times they may have an unreal and grotesque appearance, did not present the slightest improbability at the time they were written. It is probable that Shakspeare, it is certain that the immense majority even of his most highly educated and gifted contemporaries, believed with an unfaltering faith in the reality of witchcraft. Shakspeare was, therefore, perfectly justified in introducing into his plays personages who were, of all others, most fitted to enhance the grandeur and the solemnity of tragedy, when they faithfully reflected the belief of the audience.
 
-[^109]: Advancement of Learning, xxv. 22. It is true that this book was dedicated to the king, whose writings on the subject were commended.
+[^109]: <a class="popup-ref" href="../ref/bacon-advancement-of-learning.html#declinations">Advancement of Learning, xxv. 22</a>. It is true that this book was dedicated to the king, whose writings on the subject were commended.
 
 [^110]: <a class="popup-ref" href="../ref/selden-table-talk.html#witches">Table-Talk</a>.
 
