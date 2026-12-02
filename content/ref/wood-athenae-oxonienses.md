@@ -1,0 +1,28 @@
+---
+title: Wood, Athenae Oxonienses (John Wagstaffe)
+description: "Anthony à Wood, Athenae Oxonienses, ed. Bliss, vol. III, cols. 1113–1114, art. John Wagstaffe: ‘a little crooked man, and of a despicable presence’, laughed at by the wits of Oxford for his book on witchcraft ‘because, as they said, he himself look’d like a little wizard’; he ‘died in a manner distracted … by a continual bibbing of strong and high tasted liquors’. Cited by Lecky in vol. I, Chapter I, note 129."
+heading: "Wood, <em>Athenae Oxonienses</em>: John Wagstaffe"
+subtitle: "The sceptic about witches who looked like a little wizard"
+back_link:
+  url: index.html
+  text: Sources
+meta_rows:
+  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Anthony_Wood_(antiquary)\">Anthony à Wood</a>, Oxford antiquary; the article is on <a href=\"https://en.wikipedia.org/wiki/John_Wagstaffe\">John Wagstaffe</a>."]
+  - ["Edition used", "<em>Athenae Oxonienses … to which are added the Fasti</em>, vol. III (1813–1820 edition, per the archive.org record; the editor was not read on the title page): Internet Archive <a href=\"https://archive.org/details/athenaeoxoniense03wooduoft\">athenaeoxoniense03wooduoft</a>; cols. 1113–1114 = <a href=\"https://archive.org/details/athenaeoxoniense03wooduoft/page/n564/mode/2up\">n564</a>. Lecky cites the work only."]
+  - ["Cited in", "Rationalism, vol. I, ch. I, <a href=\"../rationalism/vol1-ch1.html#fn129\">note 129</a>."]
+  - ["Status", "Read on the page image and transcribed. Located by an automatic hunt (Claude API). Lecky’s other Wood citation (ch. I, note 120, arts. Glanvil and Crosse) is not done."]
+abstract: |
+  <p>Lecky calls Wagstaffe “a deformed, dwarfish scholar at Oxford”, “the special butt of the Oxonian wit”, who “consoled himself by drinking whisky-punch; and having drunk too much, he died.” Wood says nearly all of this, and one thing better. Wagstaffe was “a little crooked man, and of a despicable presence”, laughed at first for daring to take on the pope, and then, for his <i>Question of Witchcraft Debated</i> (1669), “laughed at by wags of this university, because, as they said, he himself look’d like a little wizard.” He “died in a manner distracted, occasion’d by a deep conceit of his own parts, and by a continual bibbing of strong and high tasted liquors.”</p>
+  <p>The whisky-punch is Lecky’s. Wood names no drink, and gives two causes of the end, drink and “a deep conceit of his own parts”.</p>
+---
+<section id="wagstaffe" class="passage">
+<h2>John Wagstaffe (vol. III, col. 1114)</h2>
+<p class="passage-source">English: vol. III, col. 1114, <a href="https://archive.org/details/athenaeoxoniense03wooduoft/page/n564/mode/2up">scan n564</a>; the article begins at the foot of col. 1113 (“John Wagstaffe son of John Wagstaffe”). Wood’s bracketed shelfmarks omitted. <span class="cited-passage">Highlighted</span>: what Lecky reports.</p>
+<figure class="facsimile"><a href="../assets/img/ref/wood-athenae-oxonienses-iii-wagstaffe.jpg"><img src="../assets/img/ref/wood-athenae-oxonienses-iii-wagstaffe.jpg" alt="Printed column: “citizen of London, descended from those of his name of Hasland hall in Derbyshire … the author was laughed at, because that he, being a little crooked man, and of a despicable presence … he himself look’d like a little wizard … This person died in a manner distracted, occasion’d by a deep conceit of his own parts, and by a continual bibbing of strong and high tasted liquors.”" loading="lazy"></a><figcaption>Wood, <em>Athenae Oxonienses</em>, vol. III, col. 1114. <span class="credit">Scan: Internet Archive · public domain</span></figcaption></figure>
+<blockquote>
+<p>John Wagstaffe son of John Wagstaffe citizen of London, descended from those of his name of Hasland hall in Derbyshire, was born in Cheapside within the city of London, became a commoner of Oriel coll. in the latter end of 1649, took the degrees in arts, and applied himself to the study of politics and other learning. … But before he left Oxon he wrote and published,</p>
+<p><i>Historical Reflections on the Bishop of Rome, chiefly discovering those Events of humane Affairs which most advance the Papal Usurpation.</i> Oxon. 1660. qu. This book, tho’ much commended at its first appearance, yet <span class="cited-passage">the author was laughed at, because that he, being a little crooked man, and of a despicable presence, should adventure to encounter with so great a person as the pope.</span> After he had left the university he wrote and published,</p>
+<p><i>The Question of Witchcraft debated: Or, a Discourse against their Opinion that affirm Witches.</i> Lond. 1669. oct. To which is added Lucian’s Dialogue, called <i>Lovers of Lyes</i>, translated by another hand. But an answer coming out against the said book, entit. <i>The Opinion of Witchcraft vindicated</i>, Lond. 1670. oct. written by R. T. and reflections made on it by Dr. Casaubon in his book <i>Of Credulity and Incredulity</i>, our author Wagstaffe came out with a second edition, and additions therein. Lond. 1671. oct. <span class="cited-passage">For the writing of which book he was also laughed at by wags of this university, because, as they said, he himself look’d like a little wizard.</span> …</p>
+<p>… Wagstaffe, who dying in his lodgings opposite to the end of Chancery-lane in Holbourn on the second day of Septemb. in sixteen hundred seventy and seven, aged 44 or thereabouts, was buried in Guildhall chappel within the city of London … <span class="cited-passage">This person died in a manner distracted, occasion’d by a deep conceit of his own parts, and by a continual bibbing of strong and high tasted liquors.</span></p>
+</blockquote>
+</section>

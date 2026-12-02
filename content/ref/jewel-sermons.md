@@ -7,7 +7,7 @@ back_link:
   url: index.html
   text: Sources
 meta_rows:
-  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/John_Jewel\">John Jewel</a>, Bishop of Salisbury."]
+  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/John_Jewel\">John Jewel</a>, English clergyman, here preaching before the queen."]
   - ["Edition used", "<em>The Works of John Jewel</em>, edited for the Parker Society, vol. 2 (Cambridge: University Press, 1845–50 per the archive.org record): Internet Archive <a href=\"https://archive.org/details/worksofjohnjewel02jeweuoft\">worksofjohnjewel02jeweuoft</a>; “Certain Sermons”, sermon on Luke xi. 15 (page head), p. 1028 = <a href=\"https://archive.org/details/worksofjohnjewel02jeweuoft/page/n489/mode/2up\">n489</a>. Lecky’s edition and page (“Sermons (Parker Society), p. 1028”)."]
   - ["Cited in", "Rationalism, vol. I, ch. I, <a href=\"../rationalism/vol1-ch1.html#fn103\">note 103</a>."]
   - ["Status", "Read on the page image and transcribed; Lecky’s wording checked on his own page. Strype’s Annals, also in the note, not checked. Located by an automatic hunt (Claude API)."]
