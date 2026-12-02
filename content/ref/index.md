@@ -1093,8 +1093,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-desc">Witches and sorcerers “marvellously increased within this your grace’s realm”, and a plea that the laws be “put in due execution” (Parker Society, vol. 2, p. 1028). Quoted in vol. I, ch. I, note 103.</div>
 </li>
 <li>
-<div class="work-title"><a class="popup-ref" href="wood-athenae-oxonienses.html">Wood, <em>Athenae Oxonienses</em> (John Wagstaffe)</a><span class="work-status">1 passage</span></div>
-<div class="work-desc">Wagstaffe, “a little crooked man”, laughed at for his book on witchcraft “because … he himself look’d like a little wizard”, died “by a continual bibbing of strong and high tasted liquors” (vol. III, col. 1114). Cited in vol. I, ch. I, note 129.</div>
+<div class="work-title"><a class="popup-ref" href="wood-athenae-oxonienses.html">Wood, <em>Athenae Oxonienses</em> (Wagstaffe; Crosse)</a><span class="work-status">2 passages</span></div>
+<div class="work-desc">Wagstaffe, “a little crooked man”, laughed at for his book on witchcraft “because … he himself look’d like a little wizard”, died “by a continual bibbing of strong and high tasted liquors” (vol. III, col. 1114); and Crosse’s ballads, which made Glanvill “and his society ridiculous” (vol. IV, col. 124). Cited in vol. I, ch. I, notes 120 and 129.</div>
 </li>
 <li>
 <div class="work-title"><a class="popup-ref" href="toland-life-of-harrington.html">Toland, <em>The Life of James Harrington</em></a><span class="work-status">1 passage</span></div>

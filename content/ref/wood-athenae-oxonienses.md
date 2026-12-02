@@ -1,19 +1,20 @@
 ---
-title: Wood, Athenae Oxonienses (John Wagstaffe)
-description: "Anthony à Wood, Athenae Oxonienses, ed. Bliss, vol. III, cols. 1113–1114, art. John Wagstaffe: ‘a little crooked man, and of a despicable presence’, laughed at by the wits of Oxford for his book on witchcraft ‘because, as they said, he himself look’d like a little wizard’; he ‘died in a manner distracted … by a continual bibbing of strong and high tasted liquors’. Cited by Lecky in vol. I, Chapter I, note 129."
-heading: "Wood, <em>Athenae Oxonienses</em>: John Wagstaffe"
-subtitle: "The sceptic about witches who looked like a little wizard"
+title: Wood, Athenae Oxonienses (Wagstaffe; Crosse)
+description: "Anthony à Wood, Athenae Oxonienses, ed. Bliss, vol. III, cols. 1113–1114, art. John Wagstaffe: ‘a little crooked man, and of a despicable presence’, laughed at by the wits of Oxford for his book on witchcraft ‘because, as they said, he himself look’d like a little wizard’; he ‘died in a manner distracted … by a continual bibbing of strong and high tasted liquors’. Also vol. IV, col. 124, art. Robert Crosse: ‘Crosse wrote ballads against him [Glanvill], and made him and his society ridiculous’. Cited by Lecky in vol. I, Chapter I, notes 120 and 129."
+heading: "Wood, <em>Athenae Oxonienses</em>: Wagstaffe and Crosse"
+subtitle: "The sceptic who looked like a little wizard, and the ballads against Glanvill"
 back_link:
   url: index.html
   text: Sources
 meta_rows:
   - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Anthony_Wood_(antiquary)\">Anthony à Wood</a>, Oxford antiquary; the article is on <a href=\"https://en.wikipedia.org/wiki/John_Wagstaffe\">John Wagstaffe</a>."]
-  - ["Edition used", "<em>Athenae Oxonienses … to which are added the Fasti</em>, vol. III (1813–1820 edition, per the archive.org record; the editor was not read on the title page): Internet Archive <a href=\"https://archive.org/details/athenaeoxoniense03wooduoft\">athenaeoxoniense03wooduoft</a>; cols. 1113–1114 = <a href=\"https://archive.org/details/athenaeoxoniense03wooduoft/page/n564/mode/2up\">n564</a>. Lecky cites the work only."]
-  - ["Cited in", "Rationalism, vol. I, ch. I, <a href=\"../rationalism/vol1-ch1.html#fn129\">note 129</a>."]
-  - ["Status", "Read on the page image and transcribed. Located by an automatic hunt (Claude API). Lecky’s other Wood citation (ch. I, note 120, arts. Glanvil and Crosse) is not done."]
+  - ["Edition used", "<em>Athenae Oxonienses … to which are added the Fasti</em>, vol. III (1813–1820 edition, per the archive.org record; the editor was not read on the title page): Internet Archive <a href=\"https://archive.org/details/athenaeoxoniense03wooduoft\">athenaeoxoniense03wooduoft</a>; vol. III cols. 1113–1114 = <a href=\"https://archive.org/details/athenaeoxoniense03wooduoft/page/n564/mode/2up\">n564</a>. Vol. IV: <a href=\"https://archive.org/details/athenaeoxoniense04wooduoft\">athenaeoxoniense04wooduoft</a>, cols. 123–124 = <a href=\"https://archive.org/details/athenaeoxoniense04wooduoft/page/n79/mode/2up\">n79</a>. Lecky cites the work and articles only."]
+  - ["Cited in", "Rationalism, vol. I, ch. I, <a href=\"../rationalism/vol1-ch1.html#fn129\">note 129</a> (Wagstaffe) and <a href=\"../rationalism/vol1-ch1.html#fn120\">note 120</a> (“arts. Glanvil and Crosse”)."]
+  - ["Status", "Read on the page image and transcribed. Located by an automatic hunt (Claude API). The Crosse article (vol. IV, col. 124) read on the image; Wood’s Glanvill article (vol. III, cols. 1251–1252, per the API hunt) not read."]
 abstract: |
   <p>Lecky calls Wagstaffe “a deformed, dwarfish scholar at Oxford”, “the special butt of the Oxonian wit”, who “consoled himself by drinking whisky-punch; and having drunk too much, he died.” Wood says nearly all of this, and one thing better. Wagstaffe was “a little crooked man, and of a despicable presence”, laughed at first for daring to take on the pope, and then, for his <i>Question of Witchcraft Debated</i> (1669), “laughed at by wags of this university, because, as they said, he himself look’d like a little wizard.” He “died in a manner distracted, occasion’d by a deep conceit of his own parts, and by a continual bibbing of strong and high tasted liquors.”</p>
   <p>The whisky-punch is Lecky’s. Wood names no drink, and gives two causes of the end, drink and “a deep conceit of his own parts”.</p>
+  <p>In note 120 Lecky says that Robert Crosse, after attacking Glanvill in prose, “wrote comic ballads, which Wood assures us ‘made Glanvil and his Society ridiculous.’” Wood’s words are “Crosse wrote ballads against him, and made him and his society ridiculous”; Lecky has put Glanvill’s name into the quotation. Wood adds that “other wags at Oxon” made “a dogrel ballad” of their own on Glanvill and Crosse, and quotes its opening.</p>
 ---
 <section id="wagstaffe" class="passage">
 <h2>John Wagstaffe (vol. III, col. 1114)</h2>
@@ -26,3 +27,14 @@ abstract: |
 <p>… Wagstaffe, who dying in his lodgings opposite to the end of Chancery-lane in Holbourn on the second day of Septemb. in sixteen hundred seventy and seven, aged 44 or thereabouts, was buried in Guildhall chappel within the city of London … <span class="cited-passage">This person died in a manner distracted, occasion’d by a deep conceit of his own parts, and by a continual bibbing of strong and high tasted liquors.</span></p>
 </blockquote>
 </section>
+
+<section id="crosse" class="passage">
+<h2>Robert Crosse and the ballads against Glanvill (vol. IV, col. 124)</h2>
+<p class="passage-source">English: vol. IV, art. Robert Crosse, col. 124, <a href="https://archive.org/details/athenaeoxoniense04wooduoft/page/n79/mode/2up">scan n79</a>; the article begins on col. 123. <span class="cited-passage">Highlighted</span>: the words Lecky quotes.</p>
+<figure class="facsimile"><a href="../assets/img/ref/wood-athenae-oxonienses-iv-crosse.jpg"><img src="../assets/img/ref/wood-athenae-oxonienses-iv-crosse.jpg" alt="Printed column: “… After the letter was abroad, Crosse wrote ballads against him, and made him and his society ridiculous; while other wags at Oxon … made a dogrel ballad on them and their proceedings; the beginning of which is, ‘Two Gospel knights / Both learned wights …’”" loading="lazy"></a><figcaption>Wood, <em>Athenae Oxonienses</em>, vol. IV, col. 124. <span class="credit">Scan: Internet Archive · public domain</span></figcaption></figure>
+<blockquote>
+<p>[Glanvill obtaining the contents of Crosse’s book, sent it in a private letter to Dr. Nath. Ingelo,] fellow of Eaton coll. near Windsor, who sending it also to a friend in London he caused it to be printed, and entitled <i>The Chew Gazette</i>, and dispersed the copies (an 100 only, for no more were printed) into private hands, to the end (as Glanvill says) that ‘his shame might not be made public,’ &amp;c. that ‘a specimen also of the learning he shews in school-scraps and little ends of verse, and children’s phrases (which are all his reading) might be discovered.’ <span class="cited-passage">After the letter was abroad, Crosse wrote ballads against him, and made him and his society ridiculous</span>; while other wags at Oxon, who seemed to be pleased with the controversies, made a dogrel ballad on them and their proceedings; the beginning of which is,</p>
+<p>‘Two Gospel knights<br>Both learned wights<br>And Somerset’s renown a,<br>The one in village of the shire<br>But vicaridge too great I fear,<br>The other lives in town a, &amp;c.</p>
+</blockquote>
+</section>
+
