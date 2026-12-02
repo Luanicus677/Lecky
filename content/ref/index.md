@@ -1080,4 +1080,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="tertullian-de-corona.html">Tertullian, <em>De corona militis</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">The Christian soldier who stood bareheaded with the laurel in his hand and answered “Christianus sum” (ch. 1). Cited in vol. I, ch. I, note 24.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="thierry-histoire-du-tiers-etat.html">Thierry, <em>Essai sur l’histoire du Tiers État</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The consulate appeared first “in the towns which had the most commercial relations with the towns of Italy” (Brussels 1853, ch. I, p. 27; Lecky’s pp. 24–25 are another edition’s). Cited in vol. II, ch. VI, note 22.</div>
+</li>
 </ul>

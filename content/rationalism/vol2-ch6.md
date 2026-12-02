@@ -459,7 +459,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^21]: 'It wants not probability, though it manifestly appears not, that William Rufus, Henry I., and King Stephen, being all usurpers, granted large immunities to burghs to secure them to their party, and by the time that Glanvil wrote, which was in the reign of Henry II., burghs had so great privileges as that, if a bondsman or servant remained in a burgh as a burgess or member of it a year and a day, he was by that very residence made free; and so it was in Scotland: he was always free, and enjoyed the liberty of the burgh if he were able to buy a burgage, and his lord claimed him not within a year and a day.' — <a class="popup-ref" href="../ref/brady-historical-treatise-of-cities.html#year-and-a-day">Brady, Historical Treatise on Cities (1690), p. 18</a>.
 
-[^22]: Thierry, Hist. du Tiers JEtat, pp. 24, 25. It is scarcely necessary to refer to the admirable sketch of the history of towns in the Wealth of Nations.
+[^22]: <a class="popup-ref" href="../ref/thierry-histoire-du-tiers-etat.html#consulat">Thierry, *Hist. du Tiers Etat*, pp. 24, 25</a>. It is scarcely necessary to refer to the admirable sketch of the history of towns in the Wealth of Nations.
 
 [^23]: <a class="popup-ref" href="../ref/say-traite-deconomie-politique.html#assurance">By J. B. Say, in his Traité d'Economie Politique</a>, where the subject of usury is admirably discussed. The term, 'interest of assurance,' however, is defective, because it does not comprise the opprobrium cast upon the lender, which is one great cause of the extraordinary rise of interest.
 
