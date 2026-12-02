@@ -471,7 +471,7 @@ It is impossible to leave the history of witchcraft without reflecting how vast 
 
 [^23]: <a class="popup-ref" href="../ref/tertullian-de-spectaculis.html#ch26">Tertullian De Spectaculis, cap. xxvi.</a> Another woman, this writer assures us, having gone to see an actor, dreamed all the following night of a winding sheet, and heard the actor's name ringing, with frightful reproaches, in her ears. To pass to a much later period, St. Gregory the Great, in the sixth century, mentions a nun who, when walking in a garden, began to eat without making the sign of the cross. She had bitter cause to repent of her indecent haste, for she immediately swallowed a devil in a lettuce (<a class="popup-ref" href="../ref/gregory-dialogues.html#lettuce">Dialogi, lib. i. c. 4</a>). The whole passage, which is rather long for quotation, is extremely curious.
 
-[^24]: De Corona.
+[^24]: <a class="popup-ref" href="../ref/tertullian-de-corona.html#cap-1">De Corona</a>.
 
 [^25]: The history of this movement has been traced with masterly ability by <a class="popup-ref" href="../ref/maury-la-magie-et-lastrologie.html">Maury</a>, Sur la Magie, and also by Beugnot, Destruction de Paganisme, dans l'Occident.
 

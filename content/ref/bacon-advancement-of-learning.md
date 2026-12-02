@@ -1,6 +1,6 @@
 ---
 title: Bacon, The Advancement of Learning
-description: "Francis Bacon, Of the Proficience and Advancement of Learning, book II (London: Bell & Daldy, 1861), p. 333: ‘The declinations from religion, besides the privative, which is atheism … are three; Heresies, Idolatry, and Witchcraft’, with a compliment to King James: ‘for so your Majesty doth excellently well observe, that witchcraft is the height of idolatry.’ Cited by Lecky in vol. I, Chapter I, note 109."
+description: "Francis Bacon, Of the Proficience and Advancement of Learning, book II (London: Bell & Daldy, 1861), p. 333: ‘The declinations from religion, besides the privative, which is atheism … are three; Heresies, Idolatry, and Witchcraft’, with a compliment to the king: ‘for so your Majesty doth excellently well observe, that witchcraft is the height of idolatry.’ Cited by Lecky in vol. I, Chapter I, note 109."
 heading: Bacon, <em>The Advancement of Learning</em>
 subtitle: "Heresy, idolatry and witchcraft: Bacon flatters the king"
 back_link:

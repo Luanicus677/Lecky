@@ -1076,4 +1076,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="bacon-advancement-of-learning.html">Bacon, <em>The Advancement of Learning</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">The three “declinations from religion”: heresies, idolatry and witchcraft, “the height of idolatry”, as “your Majesty doth excellently well observe” (London 1861, book II, p. 333). Cited in vol. I, ch. I, note 109.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="tertullian-de-corona.html">Tertullian, <em>De corona militis</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The Christian soldier who stood bareheaded with the laurel in his hand and answered “Christianus sum” (ch. 1). Cited in vol. I, ch. I, note 24.</div>
+</li>
 </ul>
