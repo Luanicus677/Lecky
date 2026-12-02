@@ -630,7 +630,7 @@ It has been said that the tendency of religious thought in the present day 'is a
 
 [^39]: On the discussions connected with this Council, see Natalis Alexander, *Historia Eccl. Sæculi*, viii.
 
-[^40]: The most celebrated being Hinckmar, Archbishop of Rheims. Baronius inveighed violently against this prelate for terming the sacred images 'dolls;' but Maimbourg contends (Introduction to the *Hist. des Iconocl.*) that the expression is not to be found in any of the works of Hinckmar.
+[^40]: The most celebrated being Hinckmar, Archbishop of Rheims. Baronius inveighed violently against this prelate for terming the sacred images 'dolls;' but Maimbourg contends (<a class="popup-ref" href="../ref/maimbourg-histoire-des-iconoclastes.html#pouppees">Introduction to the *Hist. des Iconocl.*</a>) that the expression is not to be found in any of the works of Hinckmar.
 
 [^41]: There is an edition of his works in one volume (Paris, 1605), and another in two volumes (Paris, 1616). I have quoted from the former.
 
