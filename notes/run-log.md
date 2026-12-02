@@ -234,3 +234,33 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
   is in notes/worker-prompt.md for the owner to install.
 - NEXT RUN (02:43): follow the steps in notes/worker-prompt.md rather than the stored prompt's step 2: collect and
   merge batches, then write up notes from `python3 tools/link_queue.py next 10`, reading every passage on the image.
+
+## 2026-12-02 02:43–03:20 UTC (scheduled run; followed notes/worker-prompt.md)
+- Collected API batch msgbatch_0145RRfC6vx4qPpSYv3JsKAp (hunts round 2, 44 results, $2.79) and merged it into the queue
+  (`pip install -r requirements.txt` was needed first: the anthropic package was missing after the container restart).
+- New source pages from the queue, every passage read on the page image: des-mousseaux-moeurs-et-pratiques-des-demons (vol1-ch1 n19),
+  selden-table-talk (n110; + "Church of Rome", vol1-ch4 n41), wesley-journal (n136, collated), collection-rare-curious-tracts-witchcraft
+  (n116), bacon-advancement-of-learning (n109), tertullian-de-corona (n24), maimbourg-histoire-des-iconoclastes (vol1-ch3 n40),
+  augsburg-confession (vol1-ch4 n11), sewell-christian-politics (vol2-ch5 n130), thierry-histoire-du-tiers-etat (vol2-ch6 n22).
+  Also, before reading the queue instructions: scaligerana (vol1-ch3 n153). 12 notes linked.
+- Transcription fixes checked on Lecky's pages: vol2-ch6 n22 "JEtat" -> "*Tiers Etat*".
+- Findings:
+  - Bury St Edmunds 1664: the report names only "Dr. Brown of Norwich" (the editor identifies him as Sir Thomas Browne) and says he
+    "was desired to give his Opinion"; no oath, though Lecky says he "swore" (lecky-and-his-sources).
+  - Des Mousseaux's Poissy sentence is itself a quotation, from "Jacobi, p. 132".
+  - Maimbourg explains Baronius's error: the words "le culte de leurs pouppées" were the Centuriators', copied in by an assistant (curiosity).
+  - Scaligerana: the slow-fire passage sits beside Scaliger's remark that since Trent no one is burnt alive at Rome; this 1695
+    edition prints "16 ans", Lecky "seize", so his edition may differ.
+- Curiosities: + Selden's "Buz", + Baronius's assistant.
+- Not done: vol2-ch5 n130 has a stray "1" after the quotation in our text (probably a footnote mark from the OCR); not checked
+  on Lecky's page. vol2-ch6 n165 (three works) left in the queue.
+- API: next round NOT submitted. `build_hunts.py --round 3` ran past my 600 s timeout and was killed with a partial jobs file
+  (24 lines), so nothing was sent. Next run: run it in the background without a timeout before starting write-ups.
+- API spend this run: $2.79 (collected batch); all time $15.71. Muse not used.
+- Linkcheck: 0 broken links.
+- ALL: 640/850 linked; 136 unlinked notes cite a work
+- Queue: Counter({'todo': 94, 'skip': 71, 'hunted': 45, 'done': 12})
+- Questions for the owner: (1) still open: should digit slips and misread words in Lecky's quotations go on as-printed.md?
+  (2) notes/worker-prompt.md is not yet installed as the scheduled task's prompt; this run followed it because the last run-log
+  entry said to.
+
