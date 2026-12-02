@@ -1100,4 +1100,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="toland-life-of-harrington.html">Toland, <em>The Life of James Harrington</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Oceana seized at the press and won back through Lady Claypole, whose little daughter Harrington pretended he would steal (London 1700, pp. xix–xx). Cited in vol. II, ch. V, note 39.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="chalmers-discourses-modern-astronomy.html">Chalmers, <em>Discourses … in connection with the Modern Astronomy</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The earth as the one lost sheep among unfallen worlds: “But I know at least of one wanderer” (1817, Discourse V, pp. 180–182). Cited in vol. I, ch. III, note 107.</div>
+</li>
 </ul>

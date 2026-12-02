@@ -7,7 +7,7 @@ back_link:
   url: index.html
   text: Sources
 meta_rows:
-  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/John_Toland\">John Toland</a>; the subject is <a href=\"https://en.wikipedia.org/wiki/James_Harrington\">James Harrington</a> (see also <a href=\"harrington-system-of-politics.html\">his <em>System of Politics</em></a>)."]
+  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/John_Toland\">John Toland</a>; the subject is <a href=\"https://en.wikipedia.org/wiki/James_Harington\">James Harrington</a> (see also <a href=\"harrington-system-of-politics.html\">his <em>System of Politics</em></a>)."]
   - ["Edition used", "<em>The Oceana of James Harrington, and his other works … with an exact account of his life prefix’d, by John Toland</em> (London, 1700, per the archive.org record; title page not read): Internet Archive <a href=\"https://archive.org/details/oceanaofjamesha00harr\">oceanaofjamesha00harr</a>; Life, § 14, p. xix = <a href=\"https://archive.org/details/oceanaofjamesha00harr/page/n26/mode/2up\">n26</a>, p. xx = <a href=\"https://archive.org/details/oceanaofjamesha00harr/page/n27/mode/2up\">n27</a>. Lecky cites the Life only."]
   - ["Cited in", "Rationalism, vol. II, ch. V, <a href=\"../rationalism/vol2-ch5.html#fn39\">note 39</a>."]
   - ["Status", "Read on the page images and transcribed. Located by an automatic hunt (Claude API)."]
