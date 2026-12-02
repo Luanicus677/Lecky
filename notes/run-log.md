@@ -264,3 +264,30 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
   (2) notes/worker-prompt.md is not yet installed as the scheduled task's prompt; this run followed it because the last run-log
   entry said to.
 
+
+## 2026-12-02 14:44–15:20 UTC (scheduled run)
+- Submitted hunts round 3 at the start (msgbatch_017uwCq4bCybxnB6uXBaK24t, 36 requests; build_hunts run in the background) and
+  collected it at the end ($1.48) and merged it into the queue. build_hunts reported "no text" for vol1-ch3#98 (Athanasius):
+  the owner's Montfaucon upload has no OCR text layer.
+- New source pages, every passage read on the page image: michelet-origines-du-droit-francais (vol2-ch6 n68), jewel-sermons
+  (vol1-ch1 n103, collated), wood-athenae-oxonienses (#wagstaffe n129, #crosse n120), toland-life-of-harrington (vol2-ch5 n39),
+  chalmers-discourses-modern-astronomy (vol1-ch3 n107), littre-auguste-comte (vol1-ch3 n111),
+  maine-de-biran-rapports-du-physique-et-du-moral (vol1-ch3 n174), hitchcock-religion-of-geology (vol1-ch3 n175),
+  smollett-humphry-clinker (#york, #durham; vol1-ch3 n83). 10 notes linked.
+- Findings:
+  - Wood on Wagstaffe: "continual bibbing of strong and high tasted liquors"; Lecky's "whisky-punch" is not in Wood (sources page).
+  - Wood on Crosse: Lecky's "made Glanvil and his Society ridiculous" puts Glanvill's name where Wood has "him".
+  - Maine de Biran says Stahl's "physiologie animale"; Lecky says "psychology" (sources page).
+  - Smollett: the round-2 hunt claimed the cathedral passage was about Bath. The scan shows the letter opens at York and the
+    passage follows within it, so Lecky is right; the hunt was wrong. Treat hunt "location" claims as leads only.
+  - Toland: the Lady Claypole anecdote (Harrington's manuscript and her child as a hostage) went into curiosities;
+    Hitchcock's "heaven in the sun" too.
+- Not done: vol1-ch3 n83 also cites Hutcheson, *Inquiry concerning Beauty*, secs. vi–vii (Lecky writes "Hutchinson").
+- API spend this run: $1.48 (batch round 3); all time $17.19. Muse not used.
+- Linkcheck: 0 broken links.
+- ALL: 650/850 linked; 127 unlinked notes cite a work
+- Queue: Counter({'todo': 91, 'skip': 71, 'hunted': 38, 'done': 22})
+- Next run: submit round 4 (`build_hunts.py` in the background, no timeout) before starting write-ups.
+- Questions for the owner: (1) still open: should digit slips and misread words in Lecky's quotations go on as-printed.md?
+  (2) notes/worker-prompt.md is still not installed as the scheduled task's prompt. (3) The Montfaucon Athanasius upload
+  has no text layer, so it cannot be hunted automatically. Could you upload a copy with OCR, or say which volume and page to read?

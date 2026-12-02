@@ -7,7 +7,7 @@ back_link:
   url: index.html
   text: Sources
 meta_rows:
-  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Edward_Hitchcock\">Edward Hitchcock</a>, American geologist; one of Lecky’s “two very ingenious American books”."]
+  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Edward_Hitchcock\">Edward Hitchcock</a>, American paleontologist; one of Lecky’s “two very ingenious American books”."]
   - ["Edition used", "<em>The Religion of Geology and its Connected Sciences</em> (Boston: Phillips, Sampson, and Company, 1851, per the archive.org record; title page not read): Internet Archive <a href=\"https://archive.org/details/religiongeology01hitcgoog\">religiongeology01hitcgoog</a> (a Google scan); p. 400 = <a href=\"https://archive.org/details/religiongeology01hitcgoog/page/n410/mode/2up\">n410</a>. Lecky cites the book only."]
   - ["Cited in", "Rationalism, vol. I, ch. III, <a href=\"../rationalism/vol1-ch3.html#fn175\">note 175</a>."]
   - ["Status", "Read on the page image and transcribed; p. 399 from the OCR. The passage is our identification. Lecky’s mention of Reichenbach’s “odic light” is not on this page (perhaps in the <em>Lectures on the Seasons</em>, not checked). Located by an automatic hunt (Claude API)."]

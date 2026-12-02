@@ -1116,4 +1116,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="hitchcock-religion-of-geology.html">Hitchcock, <em>The Religion of Geology</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">The resurrection body perhaps made of luminiferous ether, so that heaven might even be in the sun (Boston 1851), p. 400. Cited in vol. I, ch. III, note 175.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="smollett-humphry-clinker.html">Smollett, <em>Humphry Clinker</em></a><span class="work-status">2 passages</span></div>
+<div class="work-desc">Matthew Bramble on York Minster’s spire (“a criminal impaled”) and Durham (“a huge gloomy pile”). Lecky’s example of eighteenth-century contempt for Gothic.</div>
+</li>
 </ul>

@@ -2,4 +2,4 @@ batch_id	submitted	label	requests	est_usd	status
 msgbatch_015jBAUUWz7N4YhFVVBC2nhg	2026-12-01T21:16:33	smoke test	2	0.04	collected
 msgbatch_01AEWvoj61qYcZoyMSQeZi2F	2026-12-01T21:38:59	hunts round 1	101	4.43	collected
 msgbatch_0145RRfC6vx4qPpSYv3JsKAp	2026-12-01T21:48:45	hunts round 2 (new terms)	44	2.64	collected
-msgbatch_017uwCq4bCybxnB6uXBaK24t	2026-12-02T14:54:25	hunts round 3	36	1.64	submitted
+msgbatch_017uwCq4bCybxnB6uXBaK24t	2026-12-02T14:54:25	hunts round 3	36	1.64	collected

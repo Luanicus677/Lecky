@@ -735,6 +735,18 @@ Notes for continuing:
   De corona c. 1 pp. 113-114 = n170-n171. Thierry Tiers Etat (Brussels 1853) `essaisurlhistoir00thieuoft`: p. 27 = n34.
 
 
+## Scheduled run 2 Dec 2026 14:44 UTC: scan ids and offsets
+- Michelet, *Origines du droit français* (Paris 1837): `originesdudroit01michgoog`, image = page+135 (p. 368 = n503).
+- Jewel, *Works* vol. 2 (Parker Society): `worksofjohnjewel02jeweuoft`, p. 1028 = n489.
+- Wood, *Athenae Oxonienses* (Bliss): vol. III `athenaeoxoniense03wooduoft` col. 1114 = n564; vol. IV `athenaeoxoniense04wooduoft` cols 123–124 = n79.
+- Toland, Life of Harrington, in *Oceana* (1700): `oceanaofjamesha00harr`, p. xix = n26, xx = n27.
+- Chalmers, *Discourses on the Modern Astronomy* (1817): `aseriesdiscours00chalgoog`, p. 181 = n188.
+- Littré, *Auguste Comte et la philosophie positive* (1864): `augustecomteetla00littuoft`, p. 79 = n102.
+- Maine de Biran, *Rapports du physique et du moral* (1834): `bub_gb_Gbo6AAAAcAAJ`, p. 44 = n95.
+- Hitchcock, *Religion of Geology* (1851): `religiongeology01hitcgoog`, p. 400 = n410.
+- Smollett, *Humphry Clinker* vol. II (Dublin 1771): `bim_eighteenth-century_the-expedition-of-humphr_smollett-tobias-george_1771_2_0`, p. 1 = n2, p. 3 = n4, p. 34 = n33, p. 36 = n35.
+- Dead-ish: the owner's Montfaucon Athanasius upload has no text layer (build_hunts "no text").
+
 ## Engagement layer (24 Nov 2026; owner asked for a site that leads to long reading)
 
 - build.py builds, from the footnote links (`NOTE_REFS`: (chapter stem, note) -> source slugs) and `REFMETA` (title, plain-English
