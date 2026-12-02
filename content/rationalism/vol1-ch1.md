@@ -461,7 +461,7 @@ It is impossible to leave the history of witchcraft without reflecting how vast 
 
 [^18]: De Cultu Fœminarum, lib. i. c. 2. This curious notion is given on the authority of the prophecy of Enoch, which was thought by some — and Tertullian seems to have inclined to their opinion — to be authoritative Scripture. St. Augustine suggests that the 'angels' who were attached to the antediluvians were possibly devils — incubi, as they were called — and that the word angel in the writings attributed to Enoch, and in all parts of Scripture, signifying only messenger, may be applied to any spirit, good or bad. (De Civ. Dei, lib. xv. cap. 23.) This rule of interpretation had, as we shall see, an important influence on the later theology of witchcraft.
 
-[^19]: Much the same notions were long after held about the fairies. A modern French writer states, that till near the middle of the eighteenth century, a mass was annually celebrated in the Abbey of Poissy, for the preservation of the nuns from their power. (Des Mousseaux Pratiques des Démons, p. 81.)
+[^19]: Much the same notions were long after held about the fairies. A modern French writer states, that till near the middle of the eighteenth century, a mass was annually celebrated in the Abbey of Poissy, for the preservation of the nuns from their power. (<a class="popup-ref" href="../ref/des-mousseaux-moeurs-et-pratiques-des-demons.html#poissy">Des Mousseaux Pratiques des Démons, p. 81</a>.)
 
 [^20]: One sect of heretics of the fourth century — the Messalians — went so far as to make spitting a religious exercise, in hopes of thus casting out the devils they inhaled. (Maury, p. 317.) <a class="popup-ref" href="../ref/maury-la-magie-et-lastrologie.html#messaliens-317">source page</a>
 

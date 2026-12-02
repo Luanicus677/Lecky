@@ -1044,4 +1044,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="scaligerana.html"><em>Scaligerana</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Scaliger saw a Jacobin burnt over a slow fire in Guienne, “half consumed before he was dead”; in the same article, no one burnt alive at Rome since Trent, and Clement VIII “does not persecute” (1695), p. 189. Quoted in vol. I, ch. III, note 153.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="des-mousseaux-moeurs-et-pratiques-des-demons.html">Gougenot des Mousseaux, <em>Mœurs et pratiques des démons</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">A yearly mass at Poissy to keep the nuns from the fairies’ power, till the mid-eighteenth century; quoted by the author from Jacobi (Paris 1854), p. 81. Cited in vol. I, ch. I, note 19.</div>
+</li>
 </ul>
