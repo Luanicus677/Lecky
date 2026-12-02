@@ -7,7 +7,7 @@ back_link:
   url: index.html
   text: Sources
 meta_rows:
-  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/John_Selden\">John Selden</a>, English jurist and scholar; the <em>Table-Talk</em> is his conversation as recorded by his secretary."]
+  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/John_Selden\">John Selden</a>, English jurist."]
   - ["Edition used", "<em>The Table-talk of John Selden</em> (London: J. R. Smith, 1860, per the archive.org record; title page not read): Internet Archive <a href=\"https://archive.org/details/tabletalkjohnse01seldgoog\">tabletalkjohnse01seldgoog</a> (a Google scan); art. “Witches”, p. 264 = <a href=\"https://archive.org/details/tabletalkjohnse01seldgoog/page/n272/mode/2up\">n272</a>, p. 265 = <a href=\"https://archive.org/details/tabletalkjohnse01seldgoog/page/n273/mode/2up\">n273</a>. Lecky cites the book only."]
   - ["Cited in", "Rationalism, vol. I, ch. I, <a href=\"../rationalism/vol1-ch1.html#fn110\">note 110</a>."]
   - ["Status", "Read on the page images and transcribed. Located by an automatic hunt (Claude API) and checked on the images."]

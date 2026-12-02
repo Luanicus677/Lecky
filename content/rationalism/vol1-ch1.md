@@ -697,7 +697,7 @@ It is impossible to leave the history of witchcraft without reflecting how vast 
 
 [^135]: <a class="popup-ref" href="../ref/hutchinson-historical-essay.html#liberavimus-167">Hutchinson, pp. 163-171</a>. Some noble and liberal remarks.
 
-[^136]: Journal, 1768.
+[^136]: <a class="popup-ref" href="../ref/wesley-journal.html#giving-up-witchcraft">Journal, 1768</a>.
 
 [^137]: <a class="popup-ref" href="../ref/bodin-demonomanie-des-sorciers.html#p217">Bodin, p. 217</a>.
 

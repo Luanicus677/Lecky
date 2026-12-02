@@ -1052,4 +1052,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="selden-table-talk.html">Selden, <em>Table-Talk</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">“The Law against Witches does not prove there be any; but it punishes the Malice of those People”: the man who turns his hat thrice and cries “Buz” (ed. 1860), pp. 264–265. Cited in vol. I, ch. I, note 110.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="wesley-journal.html">Wesley, <em>Journal</em>, May 1768</a><span class="work-status">1 passage</span></div>
+<div class="work-desc">“The giving up Witchcraft, is in effect, giving up the Bible”: Wesley’s protest before the Sunderland apparitions (Extract XV, 1790, p. 5). Quoted in vol. I, ch. I, note 136.</div>
+</li>
 </ul>
