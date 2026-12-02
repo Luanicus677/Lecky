@@ -657,7 +657,7 @@ It is impossible to leave the history of witchcraft without reflecting how vast 
 
 [^115]: The (indirect) influence of the Royal Society on this subject is noticed by <a class="popup-ref" href="../ref/hutchinson-historical-essay.html">Hutchinson</a>, and indeed most of the writers on witchcraft. See Casaubon On Credulity, p. 191.
 
-[^116]: The report of this trial is reprinted in A Collection of Rare and Curious Tracts relating to Witchcraft (London, 1838).
+[^116]: The report of this trial is reprinted in <a class="popup-ref" href="../ref/collection-rare-curious-tracts-witchcraft.html#bury-1664">A Collection of Rare and Curious Tracts relating to Witchcraft (London, 1838)</a>.
 
 [^117]: Biographie Universelle — an article which is also in the Encyclopedia Britannica.
 
