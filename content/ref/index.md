@@ -1096,4 +1096,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="wood-athenae-oxonienses.html">Wood, <em>Athenae Oxonienses</em> (John Wagstaffe)</a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Wagstaffe, “a little crooked man”, laughed at for his book on witchcraft “because … he himself look’d like a little wizard”, died “by a continual bibbing of strong and high tasted liquors” (vol. III, col. 1114). Cited in vol. I, ch. I, note 129.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="toland-life-of-harrington.html">Toland, <em>The Life of James Harrington</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Oceana seized at the press and won back through Lady Claypole, whose little daughter Harrington pretended he would steal (London 1700, pp. xix–xx). Cited in vol. II, ch. V, note 39.</div>
+</li>
 </ul>
