@@ -1108,4 +1108,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="littre-auguste-comte.html">Littré, <em>Auguste Comte et la philosophie positive</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Saint-Simon on Descartes’s vortices: false, but “the capital service it rendered was mental”, a world explained without theology; Comte agreed (Paris 1864), pp. 79–80. Cited in vol. I, ch. III, note 111.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="maine-de-biran-rapports-du-physique-et-du-moral.html">Maine de Biran, <em>Nouvelles considérations sur les rapports du physique et du moral</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Stahl “the creator of the true animal physiology”, who “overthrew the barrier which separated medicine from philosophy” (Paris 1834), pp. 44–45; Lecky says psychology. Cited in vol. I, ch. III, note 174.</div>
+</li>
 </ul>

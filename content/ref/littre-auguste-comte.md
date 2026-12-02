@@ -7,7 +7,7 @@ back_link:
   url: index.html
   text: Sources
 meta_rows:
-  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/%C3%89mile_Littr%C3%A9\">Émile Littré</a>, French lexicographer and disciple of <a href=\"https://en.wikipedia.org/wiki/Auguste_Comte\">Auguste Comte</a>."]
+  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/%C3%89mile_Littr%C3%A9\">Émile Littré</a>, French lexicographer and philosopher; the book is on <a href=\"https://en.wikipedia.org/wiki/Auguste_Comte\">Auguste Comte</a>."]
   - ["Edition used", "<em>Auguste Comte et la philosophie positive</em> (Paris: L. Hachette, 1864, per the archive.org record; title page not read): Internet Archive <a href=\"https://archive.org/details/augustecomteetla00littuoft\">augustecomteetla00littuoft</a>; part I, p. 79 = <a href=\"https://archive.org/details/augustecomteetla00littuoft/page/n102/mode/2up\">n102</a>, p. 80 = <a href=\"https://archive.org/details/augustecomteetla00littuoft/page/n103/mode/2up\">n103</a>. Lecky calls it “Littré, <i>Vie de Comte</i>” and gives no page."]
   - ["Cited in", "Rationalism, vol. I, ch. III, <a href=\"../rationalism/vol1-ch3.html#fn111\">note 111</a>."]
   - ["Status", "Read on the page images and transcribed. The passage is our identification. Located by an automatic hunt (Claude API)."]
