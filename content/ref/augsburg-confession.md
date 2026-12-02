@@ -7,7 +7,7 @@ back_link:
   url: index.html
   text: Sources
 meta_rows:
-  - ["Author", "The Lutheran confession presented at Augsburg in 1530 (see <a href=\"https://en.wikipedia.org/wiki/Augsburg_Confession\">Augsburg Confession</a>); this is an English translation, not the Latin or German text."]
+  - ["Author", "The Lutheran confession (see <a href=\"https://en.wikipedia.org/wiki/Augsburg_Confession\">Augsburg Confession</a>); this is an English translation, not the Latin or German text."]
   - ["Edition used", "<em>The Augsburg Confession: translated from the Latin, in 1536</em> (Philadelphia: Lutheran Publication Society, 1888, per the archive.org record; the translator’s name, Taverner, is in the archive identifier and was not read on the title page): Internet Archive <a href=\"https://archive.org/details/augsburgconfessi00tave\">augsburgconfessi00tave</a>; art. 2, p. 18 = <a href=\"https://archive.org/details/augsburgconfessi00tave/page/n29/mode/2up\">n29</a>; art. 9, p. 24 = <a href=\"https://archive.org/details/augsburgconfessi00tave/page/n35/mode/2up\">n35</a>. Lecky cites the articles only."]
   - ["Cited in", "Rationalism, vol. I, ch. IV, <a href=\"../rationalism/vol1-ch4.html#fn11\">note 11</a> (“Arts. ii. and ix.”)."]
   - ["Status", "Read on the page images and transcribed; the editor’s superscript variant numbers are left out. Located by an automatic hunt (Claude API)."]

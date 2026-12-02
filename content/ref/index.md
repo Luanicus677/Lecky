@@ -1049,8 +1049,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-desc">A yearly mass at Poissy to keep the nuns from the fairies’ power, till the mid-eighteenth century; quoted by the author from Jacobi (Paris 1854), p. 81. Cited in vol. I, ch. I, note 19.</div>
 </li>
 <li>
-<div class="work-title"><a class="popup-ref" href="selden-table-talk.html">Selden, <em>Table-Talk</em></a><span class="work-status">1 passage</span></div>
-<div class="work-desc">“The Law against Witches does not prove there be any; but it punishes the Malice of those People”: the man who turns his hat thrice and cries “Buz” (ed. 1860), pp. 264–265. Cited in vol. I, ch. I, note 110.</div>
+<div class="work-title"><a class="popup-ref" href="selden-table-talk.html">Selden, <em>Table-Talk</em></a><span class="work-status">2 passages</span></div>
+<div class="work-desc">“The Law against Witches does not prove there be any; but it punishes the Malice of those People”: the man who turns his hat thrice and cries “Buz” (ed. 1860), pp. 264–265; and “is that an Argument their Church is better than ours because it has less Charity?” (pp. 130–131). Cited in vol. I, ch. I, note 110, and ch. IV, note 41.</div>
 </li>
 <li>
 <div class="work-title"><a class="popup-ref" href="wesley-journal.html">Wesley, <em>Journal</em>, May 1768</a><span class="work-status">1 passage</span></div>
