@@ -1084,4 +1084,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="thierry-histoire-du-tiers-etat.html">Thierry, <em>Essai sur l’histoire du Tiers État</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">The consulate appeared first “in the towns which had the most commercial relations with the towns of Italy” (Brussels 1853, ch. I, p. 27; Lecky’s pp. 24–25 are another edition’s). Cited in vol. II, ch. VI, note 22.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="michelet-origines-du-droit-francais.html">Michelet, <em>Origines du droit français</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">“Until the fourteenth century, Jews were hanged between two dogs, and head downwards”: one of a list of symbolic hangings (Paris 1837), p. 368. Cited in vol. II, ch. VI, note 68.</div>
+</li>
 </ul>
