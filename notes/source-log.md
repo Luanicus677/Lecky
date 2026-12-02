@@ -723,6 +723,17 @@ Notes for continuing:
   Unresolved: Sharon Turner Hist. of England vol. iv pp. 39-40 (vol2-ch6 n99, Roger Bacon): 1853 Middle Ages vol. 4
   `duringmiddleages04turnuoft` has no djvu.txt; `historyofengland04turnuoft` (1839) has no Roger Bacon.
 
+- 2 Dec 02:43 run (from the API hunt queue). Scaligerana 1695 `scaligeranaoubo00cologoog`: art. Heretici p. 189 = n201 (prints
+  "16 ans"; Lecky "seize"; other scans: 1667 `scaligerana00dailgoog`, 1740 `scaligeranathua01lavagoog` etc.). Des Mousseaux,
+  Moeurs et pratiques 1854 `moeursetpratiqu00mousgoog`: p. 81 = n106. Selden Table-Talk 1860 `tabletalkjohnse01seldgoog`:
+  pp. 130-131 = n138-n139, p. 264 = n272 (image = page + 8). Wesley Journal Extract XV 1790
+  `bim_eighteenth-century_an-extract-of-the-rev-m_wesley-john_1790`: p. 5 = n4, p. 7 = n6. Curious Tracts 1838 `b29331110`:
+  p. 16 = n25, p. 20 = n29. Maimbourg Iconoclastes 1674 `histoiredelheres00maim`: Avertissement = n16-n17. Augsburg
+  Confession (1536 tr., 1888) `augsburgconfessi00tave`: p. 18 = n29, p. 24 = n35. Sewell Christian Politics 1844
+  `christianpolitic00sewe`: p. 111 = n126 (txt has a garbage first page; grep works). Bacon Advancement 1861
+  `ofproficienceadv00baco`: p. 333 = n350 (image = page + 17). Tertullian Libri tres (Cambridge) `libritresdespect00tertuoft`:
+  De corona c. 1 pp. 113-114 = n170-n171. Thierry Tiers Etat (Brussels 1853) `essaisurlhistoir00thieuoft`: p. 27 = n34.
+
 
 ## Engagement layer (24 Nov 2026; owner asked for a site that leads to long reading)
 
