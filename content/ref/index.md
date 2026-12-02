@@ -1068,4 +1068,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="augsburg-confession.html">The Augsburg Confession</a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Baptism “necessary to salvation”; original sin brings “everlasting death” to the unbaptised (English translation of 1536, arts. 2 and 9). Cited in vol. I, ch. IV, note 11.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="sewell-christian-politics.html">Sewell, <em>Christian Politics</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The Church “with one uniform unhesitating voice” has proclaimed “the duty of passive obedience”, though the Christian may petition, protest and refuse to do wrong (London 1844), ch. X, p. 111. Quoted in vol. II, ch. V, note 130.</div>
+</li>
 </ul>
