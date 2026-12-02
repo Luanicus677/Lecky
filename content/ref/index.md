@@ -1064,4 +1064,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="maimbourg-histoire-des-iconoclastes.html">Maimbourg, <em>Histoire de l’hérésie des iconoclastes</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">“Le culte de leurs pouppées”: the words Baronius blamed on Hincmar were the Magdeburg Centuriators’, copied in by an assistant (Paris 1674, Avertissement). Cited in vol. I, ch. III, note 40.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="augsburg-confession.html">The Augsburg Confession</a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Baptism “necessary to salvation”; original sin brings “everlasting death” to the unbaptised (English translation of 1536, arts. 2 and 9). Cited in vol. I, ch. IV, note 11.</div>
+</li>
 </ul>
