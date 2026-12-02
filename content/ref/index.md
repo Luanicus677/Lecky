@@ -1104,4 +1104,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="chalmers-discourses-modern-astronomy.html">Chalmers, <em>Discourses … in connection with the Modern Astronomy</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">The earth as the one lost sheep among unfallen worlds: “But I know at least of one wanderer” (1817, Discourse V, pp. 180–182). Cited in vol. I, ch. III, note 107.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="littre-auguste-comte.html">Littré, <em>Auguste Comte et la philosophie positive</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Saint-Simon on Descartes’s vortices: false, but “the capital service it rendered was mental”, a world explained without theology; Comte agreed (Paris 1864), pp. 79–80. Cited in vol. I, ch. III, note 111.</div>
+</li>
 </ul>
