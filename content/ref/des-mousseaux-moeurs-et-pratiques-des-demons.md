@@ -13,7 +13,7 @@ meta_rows:
   - ["Status", "Read on the page image and transcribed. Passage located by an automatic hunt (Claude API) and checked on the image."]
 abstract: |
   <p>Lecky says that “a modern French writer states” that till near the middle of the eighteenth century a mass was said every year in the Abbey of Poissy to preserve the nuns from the power of the fairies. Des Mousseaux’s page says exactly this, but in quotation marks: the sentence is a quotation, and his footnote gives its source as “Jacobi, p. 132”. So the “modern French writer” is repeating someone else; Lecky’s source is one step further from the abbey than he suggests.</p>
-  <p>Des Mousseaux, unlike Lecky, takes the fairies seriously: “For whom, then, did the faithful take these fairies?” he asks; in his view the fairies belong among the demons and “visiting spirits” of his title.</p>
+  <p>Des Mousseaux, unlike Lecky, takes the fairies seriously: “For whom, then, did the faithful take these fairies?” he asks.</p>
 ---
 <section id="poissy" class="passage">
 <h2>The nuns of Poissy (p. 81)</h2>

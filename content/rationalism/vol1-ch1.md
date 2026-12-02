@@ -645,7 +645,7 @@ It is impossible to leave the history of witchcraft without reflecting how vast 
 
 [^109]: Advancement of Learning, xxv. 22. It is true that this book was dedicated to the king, whose writings on the subject were commended.
 
-[^110]: Table-Talk.
+[^110]: <a class="popup-ref" href="../ref/selden-table-talk.html#witches">Table-Talk</a>.
 
 [^111]: <a class="popup-ref" href="../ref/hutchinson-historical-essay.html#table-37">Hutchinson, p. 68.</a>
 
