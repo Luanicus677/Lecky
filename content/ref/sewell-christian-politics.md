@@ -7,7 +7,7 @@ back_link:
   url: index.html
   text: Sources
 meta_rows:
-  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/William_Sewell_(writer)\">William Sewell</a>, Anglican clergyman; Lecky’s “distinguished Anglican divine of our own day”."]
+  - ["Author", "William Sewell, in Lecky’s words “a distinguished Anglican divine of our own day”."]
   - ["Edition used", "<em>Christian Politics</em> (London: J. Burns, 1844, per the archive.org record; title page not read): Internet Archive <a href=\"https://archive.org/details/christianpolitic00sewe\">christianpolitic00sewe</a>; ch. X, p. 111 = <a href=\"https://archive.org/details/christianpolitic00sewe/page/n126/mode/2up\">n126</a>. Lecky cites the chapter only."]
   - ["Cited in", "Rationalism, vol. II, ch. V, <a href=\"../rationalism/vol2-ch5.html#fn130\">note 130</a>."]
   - ["Status", "Read on the page image and transcribed. Located by an automatic hunt (Claude API)."]
