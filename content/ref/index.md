@@ -1112,4 +1112,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="maine-de-biran-rapports-du-physique-et-du-moral.html">Maine de Biran, <em>Nouvelles considérations sur les rapports du physique et du moral</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Stahl “the creator of the true animal physiology”, who “overthrew the barrier which separated medicine from philosophy” (Paris 1834), pp. 44–45; Lecky says psychology. Cited in vol. I, ch. III, note 174.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="hitchcock-religion-of-geology.html">Hitchcock, <em>The Religion of Geology</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The resurrection body perhaps made of luminiferous ether, so that heaven might even be in the sun (Boston 1851), p. 400. Cited in vol. I, ch. III, note 175.</div>
+</li>
 </ul>
