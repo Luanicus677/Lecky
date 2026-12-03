@@ -1200,4 +1200,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="renan-cantique-des-cantiques.html">Renan, <em>Le Cantique des cantiques</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">1860: Niebuhr would think the Bible imperfect without a song of love; the likely source of Lecky’s anecdote.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="de-maistre-du-pape.html">De Maistre, <em>Du Pape</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Malthus enlisted for the papacy: clerical celibacy as the only moral check on marriage.</div>
+</li>
 </ul>

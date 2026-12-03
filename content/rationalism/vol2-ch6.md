@@ -593,7 +593,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^88]: Besides the great work of Malthus, there is an admirable exposition of this doctrine in Senior's Political Economy. Perhaps the most enthusiastic champion of luxury is Filangieri.
 
-[^89]: This has been noticed in a very forcible but, of course, one sided manner by De Maistre, who recurs to the subject again and again in his works; also by Villeneuve Bargemont, Economie Politique Chrétienne.
+[^89]: This has been noticed in a very forcible but, of course, one sided manner by <a class="popup-ref" href="../ref/de-maistre-du-pape.html#malthus-celibacy">De Maistre, who recurs to the subject again and again in his works</a>; also by Villeneuve Bargemont, Economie Politique Chrétienne.
 
 [^90]: Pecchio, Storia della Economia Publica in Italia (Lugano, 1849), p. 11. <a class="popup-ref" href="../ref/pecchio-storia-della-economia-pubblica.html#tavola-amalfitana">source page</a>
 
