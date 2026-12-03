@@ -1156,4 +1156,12 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="bouterwek-spanish-literature.html">Bouterwek, <em>History of Spanish Literature</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">The fifteenth-century Spanish stage: farces “which can scarcely be said to belong to literature”, then the first pastoral dialogues.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="wade-middle-and-working-classes.html">Wade, <em>History of the Middle and Working Classes</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">1833: the pestilence of 1349 doubles wages, and the Statute of Labourers tries to force them back.</div>
+</li>
+<li>
+<div class="work-title"><a class="popup-ref" href="jacob-recueil-de-farces.html">Jacob, <em>Recueil de farces, soties et moralités</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The 1496 “morality” of the blind man and the lame man, who are cured by St Martin and sorry for it.</div>
+</li>
 </ul>

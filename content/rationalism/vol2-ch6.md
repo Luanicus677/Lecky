@@ -589,7 +589,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^86]: Anderson, vol. i. p. 144.
 
-[^87]: Wade, History of the Middle and Working Classes.
+[^87]: <a class="popup-ref" href="../ref/wade-middle-and-working-classes.html#pestilence-1349">Wade, History of the Middle and Working Classes</a>.
 
 [^88]: Besides the great work of Malthus, there is an admirable exposition of this doctrine in Senior's Political Economy. Perhaps the most enthusiastic champion of luxury is Filangieri.
 
@@ -667,7 +667,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^125]: As a comic opera, and also, I believe, as a play. The popularity of the farce of Patelin produced Le Nouveau Patelin and Le Testament de Patelin, both of which have been reprinted by Jacob. Hallam says (<a class="popup-ref" href="../ref/hallam-literature-and-constitutional-history.html#castalio-1854">Hist. of Lit., vol. i. p. 216</a>) that the farce of Patelin was first printed in 1490. There is extreme uncertainty resting upon the early chronology of the drama; scarcely any two authorities agree upon the subject.
 
-[^126]: The term ‘morality,' however, was very loosely used. Jacob has reprinted an old play, called La Moralite de VAveugle et du Boiteux, which is nothing more than a farce. From the religious plays the personifications passed to the ballets, in which they still sometimes appear. An old French poem describes in rapturous terms the performance of a certain Madame de Brancas, in the character of Geometry, in a ballet on the seven liberal arts, danced before Louis XIV. in 1663.
+[^126]: The term ‘morality,' however, was very loosely used. <a class="popup-ref" href="../ref/jacob-recueil-de-farces.html#aveugle-boiteux">Jacob has reprinted an old play, called *La Moralité de l'Aveugle et du Boiteux*</a>, which is nothing more than a farce. From the religious plays the personifications passed to the ballets, in which they still sometimes appear. An old French poem describes in rapturous terms the performance of a certain Madame de Brancas, in the character of Geometry, in a ballet on the seven liberal arts, danced before Louis XIV. in 1663.
 
 [^127]: Farces appear also to have been the chief form of dramatic literature in Spain in the fifteenth century. See <a class="popup-ref" href="../ref/bouterwek-spanish-literature.html#farces">Bouterwek's Hist. of Spanish Literature</a>. They were followed by eclogues.
 
