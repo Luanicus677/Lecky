@@ -787,7 +787,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^185]: A great political economist, in a work which has now become very rare, says, <span class="foreign" lang="fr">‘Toute vertu qui n'a pas l'utilité pour objet immédiat me paraît futile, ridicule, pareille à cette perfection de Talapoin qui consiste à se tenir sur un seul pied plusieurs années de suite, ou dans quelque autre mortification nuisible à lui-même, inutile aux autres, et que son Dieu même doit regarder en pitié.'</span><span class="translation editorial" lang="en">[Every virtue which does not have utility as its immediate object seems to me futile and ridiculous, like that perfection of the Talapoin which consists in standing on one foot for several years on end, or in some other mortification harmful to himself, useless to others, and which his God himself must regard with pity.]</span> (<a class="popup-ref" href="../ref/say-olbie.html#talapoin">J. B. Say, Olbie, p. 81.</a>)
 
-[^186]: Perin, La Richesse dans les Sociétés Chrétiennes.
+[^186]: <a class="popup-ref" href="../ref/perin-richesse-societes-chretiennes.html#renoncement">Perin, La Richesse dans les Sociétés Chrétiennes</a>.
 
 [^187]: Mahomet Effendi. See Bayle, Pensces Diverses, § 182. <a class="popup-ref" href="../ref/bayle-dictionnaire.html#mahomet-efendi">source page</a>
 
