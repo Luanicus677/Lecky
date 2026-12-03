@@ -727,7 +727,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^155]: Those who directly or indirectly depend upon fixed incomes.
 
-[^156]: According to Chevallier (whose book on this subject has been translated and endorsed by Mr. Cobden), the adoption of a gold standard by France is the principal,
+[^156]: According to <a class="popup-ref" href="../ref/chevalier-probable-fall-in-the-value-of-gold.html#parachute">Chevallier (whose book on this subject has been translated and endorsed by Mr. Cobden)</a>, the adoption of a gold standard by France is the principal.
 
 [^157]: The famous sermon of Bishop Latimer, describing the revolution of prices in England, was preached as early as 1548, only twenty-seven years after the conquest of Mexico, and at a time when the great mines of Potosi (which were only discovered in 1545) could scarcely have had any effect upon Europe. The most striking evidence of the perturbation of prices in England in the sixteenth century is given in ‘A Compendious or Briefe Examination of Certayne Ordinary Complaints of divers of our Countrymen, by W. S.1 [probably William Stafford], 1581. The greater part of this curious pamphlet has been reprinted in the fifth volume of the Pamphleteer (1815).
 

@@ -1168,4 +1168,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="colomb-de-batines-bibliografia-rappresentazioni.html">Colomb de Batines, <em>Bibliografia delle antiche rappresentazioni</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Florence, 1852: the bibliography of Italian mystery plays, with Lorenzo de’ Medici’s <em>San Giovanni e Paolo</em>.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="chevalier-probable-fall-in-the-value-of-gold.html">Chevalier, <em>On the Probable Fall in the Value of Gold</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Cobden’s 1859 translation: France’s switch to gold coinage as the “parachute” that slowed the fall of gold.</div>
+</li>
 </ul>
