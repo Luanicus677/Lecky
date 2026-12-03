@@ -240,12 +240,12 @@
      "lecky_edition_likely": true,
      "match_note": "Churchill 1800 translation; German Teil 2 covers book viii",
      "terms": [
+      "imagination",
       "forcerers",
       "magicians",
-      "imagination",
-      "fhamans",
-      "favage nations",
-      "witchcraft"
+      "fchamans",
+      "fpirits",
+      "favages"
      ],
      "hunts": [
       {
@@ -335,6 +335,24 @@
         "fhamans",
         "favage nations",
         "witchcraft"
+       ],
+       "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "b22010282",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "Excerpts come from Books I, II, IV and V (cosmology, the earth, organization of the brain, the powers of nature); none reach Book VIII ch. 2 on the imagination of savage peoples, magicians or shamans.",
+       "terms": [
+        "imagination",
+        "forcerers",
+        "magicians",
+        "fchamans",
+        "fpirits",
+        "favages"
        ],
        "anchor_in_ocr": null
       }
@@ -561,12 +579,12 @@
      "lecky_edition_likely": false,
      "match_note": "single-volume editions containing book xxix",
      "terms": [
-      "intervallatis febribus",
-      "carmine leni",
-      "septem vocales",
-      "marmor",
+      "anilibus incantamentis",
+      "febres",
+      "marmora",
+      "vocalium",
       "stomachi",
-      "anum"
+      "adulescens"
      ],
      "hunts": [
       {
@@ -656,6 +674,24 @@
         "anum"
        ],
        "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "bub_gb_79w_SibSXLQC",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "Excerpts cover only books XIV–XVI. Block 52 (XVI.8) mentions an 'anile incantamentum' to soothe pain under Constantius, but it is not the lib. XXIX case of the old woman and the youth.",
+       "terms": [
+        "anilibus incantamentis",
+        "febres",
+        "marmora",
+        "vocalium",
+        "stomachi",
+        "adulescens"
+       ],
+       "anchor_in_ocr": null
       }
      ]
     }
@@ -692,6 +728,7 @@
       "Black Death",
       "pestilence",
       "beaks",
+      "fashion",
       "wrath of God"
      ],
      "hunts": [
@@ -708,6 +745,24 @@
         "Black Death",
         "pestilence",
         "beaks",
+        "wrath of God"
+       ],
+       "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "india.history.resource.52435",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "Vol. ii p. 150 (blocks 118–119) covers the Templars and witch-trial literature, with nothing on pointed shoes. Block 170 mentions the Black Death only in connection with the Flagellants.",
+       "terms": [
+        "pointed shoes",
+        "Black Death",
+        "pestilence",
+        "beaks",
+        "fashion",
         "wrath of God"
        ],
        "anchor_in_ocr": null
@@ -1579,7 +1634,7 @@
      "lecky_edition_likely": true,
      "match_note": "Torrey translation; confirm vol. 2 pagination",
      "terms": [
-      "actor",
+      "actors",
       "theatre",
       "stage",
       "baptism",
@@ -1676,6 +1731,24 @@
         "players"
        ],
        "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "generalhistoryofc02nean",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "No excerpt mentions actors being refused baptism or excommunicated for going on the stage. This edition's p. 370 covers the Arian controversy, so Lecky's page refers to a different edition.",
+       "terms": [
+        "actors",
+        "theatre",
+        "stage",
+        "baptism",
+        "excommunicated",
+        "players"
+       ],
+       "anchor_in_ocr": null
       }
      ]
     }
@@ -1725,9 +1798,8 @@
       "Mère Sotte",
       "fête des fous",
       "fête de l'âne",
-      "Sots",
-      "pape",
-      "Enfants sans souci"
+      "sots",
+      "Gringore"
      ],
      "hunts": [
       {
@@ -1815,6 +1887,23 @@
         "Sots",
         "pape",
         "Enfants sans souci"
+       ],
+       "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "histoiredesfran03montgoog",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "Excerpts come from the 18th-century volume (Décades, chemistry, Revolution) and its index. None mentions the Feast of Fools, the Mère Sotte, or a quarrel between the king and the pope.",
+       "terms": [
+        "Mère Sotte",
+        "fête des fous",
+        "fête de l'âne",
+        "sots",
+        "Gringore"
        ],
        "anchor_in_ocr": null
       }
@@ -2560,11 +2649,12 @@
      "lecky_edition_likely": false,
      "match_note": "Opera omnia; Lecky's edition unknown; Leopold volume uncertain",
      "terms": [
-      "lanarum medicamina",
       "angeli",
-      "Enoch",
       "filias hominum",
-      "pigmentum"
+      "lanarum medicamina",
+      "Enoch",
+      "pigmenta",
+      "deseruerant"
      ],
      "hunts": [
       {
@@ -2649,6 +2739,24 @@
         "Enoch",
         "filias hominum",
         "pigmentum"
+       ],
+       "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "bub_gb_Fur8i-1p1YUC",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "The excerpts contain only the prefatory testimonia, the Life of Tertullian, a summary of his works and the start of De Pallio. The De cultu feminarum text itself (lib. i, c. 2, angels and Enoch) does not appear.",
+       "terms": [
+        "angeli",
+        "filias hominum",
+        "lanarum medicamina",
+        "Enoch",
+        "pigmenta",
+        "deseruerant"
        ],
        "anchor_in_ocr": null
       }
@@ -2812,9 +2920,9 @@
      "match_note": "Must find volume containing book III",
      "terms": [
       "sorcieres",
-      "boiteux",
       "cuire un homme tout vif",
       "conjectures",
+      "boiteux",
       "tesmoings"
      ],
      "hunts": [
@@ -2903,6 +3011,23 @@
         "tesmoings"
        ],
        "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "essaisdemicheld00clergoog",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "The excerpts come only from Livre II (chapters 11, 12, 17, 19, 27, 32, 37). None contains Livre III ch. 11 'Des boiteux' or its passage on witches. This volume may not include Book III.",
+       "terms": [
+        "sorcieres",
+        "cuire un homme tout vif",
+        "conjectures",
+        "boiteux",
+        "tesmoings"
+       ],
+       "anchor_in_ocr": null
       }
      ]
     }
@@ -2935,12 +3060,11 @@
      "lecky_edition_likely": false,
      "match_note": "Book II is in tome 1; 1886 edition prints book II alone",
      "terms": [
-      "forciers",
-      "loups-garous",
+      "Sorciers",
+      "loups-garoux",
       "fabat",
-      "imagination",
-      "contagieufe",
-      "magie"
+      "contagion",
+      "imagination"
      ],
      "hunts": [
       {
@@ -3029,6 +3153,23 @@
         "imagination",
         "contagieufe",
         "magie"
+       ],
+       "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "bub_gb_1NBYqt39EzMC",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "Excerpts are from Tome II (Livres III–V); the cited passage is in Livre II, partie 3, chap. 6 (Tome I), on imaginary sorcerers and werewolves. Not present.",
+       "terms": [
+        "Sorciers",
+        "loups-garoux",
+        "fabat",
+        "contagion",
+        "imagination"
        ],
        "anchor_in_ocr": null
       }
@@ -3147,6 +3288,23 @@
        "anchor": "",
        "page": "",
        "match": "The excerpts are all from Vol. II (miracles, demoniacs, concluding dissertation). The cited passage is in the Introduction on criteria of the mythical, likely in Vol. I, and does not appear here.",
+       "terms": [
+        "irreconcileable",
+        "universal laws",
+        "course of events",
+        "angels and demons",
+        "simply impossible"
+       ],
+       "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "bub_gb_KT2eWHXmjWEC",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "These excerpts come from Vol. II (ch. IX on, the miracles and demoniacs, plus the Concluding Dissertation). The cited remark belongs to the Introduction's criteria of the unhistorical, which is in Vol. I and not shown here.",
        "terms": [
         "irreconcileable",
         "universal laws",
@@ -3951,8 +4109,8 @@
      "match_note": "volume containing Saeculum VIII not yet identified",
      "terms": [
       "Nicaena",
-      "Francofordiensi",
-      "Carolinos",
+      "Carolini",
+      "Francofordiensis",
       "imaginum",
       "Synodus septima"
      ],
@@ -4037,6 +4195,23 @@
         "Nicaena",
         "Francofordiensi",
         "Carolinos",
+        "imaginum",
+        "Synodus septima"
+       ],
+       "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "bub_gb_copfc1kCJBQC",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "The excerpts contain only running heads for Saeculum V–VII and their dissertations, with almost no readable text. Nothing from Saeculum VIII on Nicaea II or the Caroline Books appears; this volume likely stops before the eighth century.",
+       "terms": [
+        "Nicaena",
+        "Carolini",
+        "Francofordiensis",
         "imaginum",
         "Synodus septima"
        ],
@@ -4233,11 +4408,11 @@
      "match_note": "no locator; German 1764 or French translation",
      "terms": [
       "Löwen",
+      "Stiers",
       "Jupiter",
-      "Stier",
+      "Stirne",
       "Hercules",
-      "Haare",
-      "Stirn"
+      "Thiere"
      ],
      "hunts": [
       {
@@ -4327,6 +4502,24 @@
         "Hercules",
         "Haare",
         "Stirn"
+       ],
+       "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "00074302bsb",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "None of the excerpts says Jupiter's forehead and hair are modelled on a lion or that Hercules borrows the bull's features. The nearby Hercules (p.162) and Jupiter (p.166) passages deal with other matters.",
+       "terms": [
+        "Löwen",
+        "Stiers",
+        "Jupiter",
+        "Stirne",
+        "Hercules",
+        "Thiere"
        ],
        "anchor_in_ocr": null
       }
@@ -4856,6 +5049,23 @@
         "Mantoue"
        ],
        "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "histoiredesdoct01mattgoog",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "The excerpts cover pp. 95–113 and later, not pp. 51–67. Pomponace and Vanini come up only in passing, with no account of Pomponace's career, Leo X's protection, or the remark about Averroes' soul.",
+       "terms": [
+        "Pomponace",
+        "Averroès",
+        "Léon X",
+        "immortalité de l'âme",
+        "Mantoue"
+       ],
+       "anchor_in_ocr": null
       }
      ]
     },
@@ -5019,6 +5229,23 @@
         "immortalité de l'ame"
        ],
        "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "reponseauxquesti0102bayl",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "The excerpts cover Plato on the soul's immortality, Franco-Spanish antipathy, Cartesian proofs, sorcerers and despotism. Nothing on Pomponatius, Leo X, Vanini or Averroes. The note cites Matter, not Bayle, so the passage may not be in this book.",
+       "terms": [
+        "Pomponace",
+        "Averroës",
+        "Vanini",
+        "Leon X",
+        "immortalité de l'ame"
+       ],
+       "anchor_in_ocr": null
       }
      ]
     },
@@ -5041,11 +5268,11 @@
      "match_note": "Discours is prefixed to the Théodicée",
      "terms": [
       "Pomponace",
-      "Averroïstes",
-      "Philosophe et Théologien",
-      "Leon X",
-      "immortalité de l'ame",
-      "Concile de Latran"
+      "Averroïftes",
+      "Averroès",
+      "Philofophie",
+      "Théologie",
+      "immortalité"
      ],
      "hunts": [
       {
@@ -5133,6 +5360,24 @@
         "Leon X",
         "immortalité de l'ame",
         "Concile de Latran"
+       ],
+       "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "essaisdethodice00leibgoog",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "The excerpts cover world disorders, Hobbes on necessity and Vanini's execution. None has Leibniz's discussion of Pomponatius, the Averroists, or the split between philosophical and theological truth from the Discours de la conformité.",
+       "terms": [
+        "Pomponace",
+        "Averroïftes",
+        "Averroès",
+        "Philofophie",
+        "Théologie",
+        "immortalité"
        ],
        "anchor_in_ocr": null
       }
@@ -5239,6 +5484,23 @@
        "anchor": "",
        "page": "",
        "match": "The excerpts come from Lamennais's Essai sur l'indifférence. None of them mention Pomponatius, Leo X, Vanini or Averroes. Matter's Histoire is a different work and may be the real source of the note.",
+       "terms": [
+        "Pomponace",
+        "Averroès",
+        "Vanini",
+        "Léon X",
+        "immortalité de l'âme"
+       ],
+       "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "essaisurlindif01lame",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "Excerpts are from Lamennais's Essai sur l'indifférence (deism, tolerance, Christianity and society); none discusses Pomponatius, Leo X, Vanini, Averroes or the separation of reason and faith.",
        "terms": [
         "Pomponace",
         "Averroès",
@@ -5713,8 +5975,8 @@
      "match_note": "1822 four-volume edition; speech not located",
      "terms": [
       "conscience",
-      "prompter",
       "restrains every other vice",
+      "prompter",
       "bigotry",
       "persecution"
      ],
@@ -5801,6 +6063,23 @@
         "persecution"
        ],
        "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "speechesofrighth03grat",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "None of the excerpts contains the line about conscience becoming 'the prompter here'. Block 45 (1793 Catholic Bill, p. 47) has a nearby idea, bigotry extinguishing the mind, but not this sentence.",
+       "terms": [
+        "conscience",
+        "restrains every other vice",
+        "prompter",
+        "bigotry",
+        "persecution"
+       ],
+       "anchor_in_ocr": null
       }
      ]
     }
@@ -5836,8 +6115,8 @@
       "statues des rois",
       "Capitole",
       "héros romains",
-      "Romulus",
-      "statues honorifiques"
+      "statues honorifiques",
+      "Brutus"
      ],
      "hunts": [
       {
@@ -5926,6 +6205,23 @@
         "statues honorifiques"
        ],
        "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "nouveaumanuelco02nicagoog",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "These excerpts come from the volume on technique, building types and costume. None covers early Roman art, or statues of kings and heroes on the Capitol in place of gods. Lecky cites vol. i, pp. 251-2.",
+       "terms": [
+        "statues des rois",
+        "Capitole",
+        "héros romains",
+        "statues honorifiques",
+        "Brutus"
+       ],
+       "anchor_in_ocr": null
       }
      ]
     }
@@ -5973,6 +6269,23 @@
        "anchor": "",
        "page": "",
        "match": "These excerpts come from Loeb Julian vol. 1 (Orations I-IV). None contains the rescript on Christian teachers, the letter Lecky cites, which would appear in the Letters volume.",
+       "terms": [
+        "Galilaeans",
+        "Matthew and Luke",
+        "Homer and Hesiod",
+        "teachers",
+        "expound"
+       ],
+       "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "in.ernet.dli.2015.183548",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "Excerpts come from Loeb Julian vol. 1 (Orations I-IV: panegyrics, Hymn to Helios); the rescript on Christian teachers (letters, vol. 3) is not present.",
        "terms": [
         "Galilaeans",
         "Matthew and Luke",
@@ -6041,12 +6354,12 @@
      "lecky_edition_likely": true,
      "match_note": "Volume numbers of scans unverified; need tom. VIII",
      "terms": [
-      "Roscius",
+      "Rofcius",
       "Bathyllus",
-      "pantomimi",
       "Alexandrinus",
-      "theatrum",
-      "histriones"
+      "pantomimi",
+      "Aegypto",
+      "declamandi"
      ],
      "hunts": [
       {
@@ -6138,6 +6451,24 @@
         "histriones"
        ],
        "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "bub_gb_Q4aXWjEPh2sC",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "Excerpts come from tome VII (Streinnius on families, Notitia Dignitatum, index); none contain Meursius's De luxu Romanorum or anything on Roscius, Bathyllus, or the theatre coming from Egypt.",
+       "terms": [
+        "Rofcius",
+        "Bathyllus",
+        "Alexandrinus",
+        "pantomimi",
+        "Aegypto",
+        "declamandi"
+       ],
+       "anchor_in_ocr": null
       }
      ]
     }
@@ -6170,11 +6501,11 @@
      "lecky_edition_likely": true,
      "match_note": "1801, 2 vols; no locator",
      "terms": [
-      "Burke",
+      "Mr. Burke",
       "House of Commons",
-      "orator",
       "eloquence",
-      "senate"
+      "orator",
+      "member"
      ],
      "hunts": [
       {
@@ -6259,6 +6590,23 @@
         "orator",
         "eloquence",
         "senate"
+       ],
+       "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "lifedavidgarric01murpgoog",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "The excerpts are from volume 1 (contents, early life, early acting career). None mentions Burke, the House of Commons, or orators learning from Garrick. The passage is likely in volume 2, near Garrick's retirement or death.",
+       "terms": [
+        "Mr. Burke",
+        "House of Commons",
+        "eloquence",
+        "orator",
+        "member"
        ],
        "anchor_in_ocr": null
       }
@@ -6407,12 +6755,12 @@
      "lecky_edition_likely": false,
      "match_note": "Volume 2 of an early edition not clearly identified",
      "terms": [
-      "orphans",
+      "orphan",
+      "humanity",
+      "compassion",
+      "Homeric",
       "minors",
-      "guardians",
-      "archon",
-      "heiress",
-      "Solon"
+      "guardians"
      ],
      "hunts": [
       {
@@ -6502,6 +6850,24 @@
         "archon",
         "heiress",
         "Solon"
+       ],
+       "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "historygreeceil01grotgoog",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "These excerpts come from a later Grote volume (chapters LXII–LXVIII: Thirty, amnesty, Sokrates). Lecky cites vol. ii p. 123, likely legendary or Homeric Greece. No passage on orphans, minors or humane feeling appears.",
+       "terms": [
+        "orphan",
+        "humanity",
+        "compassion",
+        "Homeric",
+        "minors",
+        "guardians"
        ],
        "anchor_in_ocr": null
       }
@@ -6735,9 +7101,10 @@
      "terms": [
       "Italian stage",
       "Spanish comedies",
-      "imitated in Italy",
-      "Italian theatre",
-      "tragi-comedy"
+      "imitated",
+      "Italy",
+      "tragi-comedies",
+      "Italian theatre"
      ],
      "hunts": [
       {
@@ -6825,6 +7192,24 @@
         "imitated in Italy",
         "Italian theatre",
         "tragi-comedy"
+       ],
+       "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "historyspanisha01boutgoog",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "None of the excerpts says Spanish tragi-comedies became dominant in Italy after 1600. They cover the Spanish comedy's character, Naharro at Naples and later French influence only.",
+       "terms": [
+        "Italian stage",
+        "Spanish comedies",
+        "imitated",
+        "Italy",
+        "tragi-comedies",
+        "Italian theatre"
        ],
        "anchor_in_ocr": null
       }
@@ -6987,12 +7372,11 @@
      "lecky_edition_likely": true,
      "match_note": "1861, 2 vols; letters' volume unknown",
      "terms": [
-      "Cloncurry",
       "holidays",
-      "holydays",
+      "Cloncurry",
       "obligation",
-      "Lord Cloncurry",
-      "abridge"
+      "holydays",
+      "labour"
      ],
      "hunts": [
       {
@@ -7078,6 +7462,23 @@
         "obligation",
         "Lord Cloncurry",
         "abridge"
+       ],
+       "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "lifetimesandcor01fitzgoog",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "The excerpts span the preface and Doyle's early life up to about 1825. None contains the Doyle–Cloncurry correspondence on holidays of obligation, which may fall later in this volume or in volume 2.",
+       "terms": [
+        "holidays",
+        "Cloncurry",
+        "obligation",
+        "holydays",
+        "labour"
        ],
        "anchor_in_ocr": null
       }
@@ -7279,9 +7680,8 @@
      "terms": [
       "Mutuum date",
       "nihil inde sperantes",
-      "tradition constante des conciles",
-      "prêt",
       "usure",
+      "tradition constante",
       "Trévoux"
      ],
      "hunts": [
@@ -7367,6 +7767,23 @@
         "tradition constante des conciles",
         "prêt",
         "usure",
+        "Trévoux"
+       ],
+       "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "oeuvresrevuessur31bossuoft",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "This volume (tome XXXI) contains only the Defensio Declarationis Cleri Gallicani; none of the excerpts discuss usury, Luke vi. 35, or the Trévoux New Testament instructions.",
+       "terms": [
+        "Mutuum date",
+        "nihil inde sperantes",
+        "usure",
+        "tradition constante",
         "Trévoux"
        ],
        "anchor_in_ocr": null
@@ -7632,9 +8049,10 @@
      "terms": [
       "Roger Bacon",
       "Arabian",
+      "Avicenna",
       "Arabic",
       "philosophy",
-      "Alhazen"
+      "Grosteste"
      ],
      "hunts": [
       {
@@ -7722,6 +8140,24 @@
         "Alhazen"
        ],
        "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "historyenglandd00turngoog",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "These excerpts are from Turner's first volume (Norman era, crusades). Pages 39-40 here cover Poland and Bohemia, not Roger Bacon or Arabian learning, so Lecky's volume iv is likely not this scan.",
+       "terms": [
+        "Roger Bacon",
+        "Arabian",
+        "Avicenna",
+        "Arabic",
+        "philosophy",
+        "Grosteste"
+       ],
+       "anchor_in_ocr": null
       }
      ]
     }
@@ -7757,8 +8193,8 @@
       "entrails",
       "cross",
       "crown",
-      "sacrifice",
       "victims",
+      "sacrifice",
       "encircled"
      ],
      "hunts": [
@@ -7851,6 +8287,24 @@
         "encircled"
        ],
        "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "julianemperorcon0000king",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "The excerpts show only the opening sections of Gregory's First Invective and Libanius' Oration, plus publisher's lists. Nothing about the entrails at Julian's sacrifice showing a cross encircled by a crown.",
+       "terms": [
+        "entrails",
+        "cross",
+        "crown",
+        "victims",
+        "sacrifice",
+        "encircled"
+       ],
+       "anchor_in_ocr": null
       }
      ]
     }
@@ -7883,11 +8337,11 @@
      "lecky_edition_likely": false,
      "match_note": "no locator; Lecky's Latin edition not seen",
      "terms": [
-      "Zäuberinnen",
+      "Zauberinnen",
       "verbrennen",
       "Hexen",
       "Zauberei",
-      "Teufelsbuhlerin"
+      "Milch stehlen"
      ],
      "hunts": [
       {
@@ -7972,6 +8426,23 @@
         "Hexen",
         "Zauberei",
         "Teufelsbuhlerin"
+       ],
+       "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "bub_gb_OnkHAAAAQAAJ",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "The excerpts come from the Förstemann Tischreden but cover only Scripture, prayer, sacraments and preachers. None contains Luther's remarks on witches (Zauberinnen/Hexen) or on burning them.",
+       "terms": [
+        "Zauberinnen",
+        "verbrennen",
+        "Hexen",
+        "Zauberei",
+        "Milch stehlen"
        ],
        "anchor_in_ocr": null
       }
@@ -8103,6 +8574,23 @@
        "anchor": "",
        "page": "",
        "match": "No excerpt contains Bayle or a middle position between the credulous and the esprits forts. The table of contents puts p. 220 within the Grandier/Loudun trial, which suggests a different work or locator.",
+       "terms": [
+        "Bayle",
+        "esprits forts",
+        "crédules",
+        "sorciers",
+        "milieu"
+       ],
+       "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "bub_gb_GXEIjq-pMQ8C",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "The excerpts are from Garinet's Histoire de la magie en France (introduction, early chapters, tables) but none contains Bayle's middle position between the credulous and the esprits forts on sorcery.",
        "terms": [
         "Bayle",
         "esprits forts",
@@ -8441,8 +8929,8 @@
       "Paulinus",
       "Nola",
       "Campania",
-      "invented",
-      "Pancirollus"
+      "Campanæ",
+      "invented"
      ],
      "hunts": [
       {
@@ -8495,6 +8983,24 @@
         "Campania",
         "invented",
         "Pancirollus"
+       ],
+       "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "historicalchrono02ande",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "The Paulinus/bells passage is not in these excerpts. The vol. ii index lists 'Bells' only at Vol. i. pp. 17, 22, 40, 43, so the passage is likely in vol. i, not at Lecky's 'vol. ii. p. 36'.",
+       "terms": [
+        "Bells",
+        "Paulinus",
+        "Nola",
+        "Campania",
+        "Campanæ",
+        "invented"
        ],
        "anchor_in_ocr": null
       }
@@ -8773,10 +9279,10 @@
      "match_note": "tome xvii not identified among candidates",
      "terms": [
       "concile d'Avignon",
-      "exterminer les hérétiques",
-      "bras séculier",
       "1209",
-      "légats"
+      "hérétiques",
+      "bras séculier",
+      "exterminer"
      ],
      "hunts": [
       {
@@ -8862,6 +9368,23 @@
         "bras séculier",
         "1209",
         "légats"
+       ],
+       "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "histoireuniverse0022labb",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "This is tome XXII (1447–1517: Louis XI, Pius II, Innocent VIII, Lateran V), not tome XVII on Innocent III and the Albigenses. None of the excerpts mentions the Council of Avignon of 1209.",
+       "terms": [
+        "concile d'Avignon",
+        "1209",
+        "hérétiques",
+        "bras séculier",
+        "exterminer"
        ],
        "anchor_in_ocr": null
       }
@@ -9209,11 +9732,11 @@
      "lecky_edition_likely": false,
      "match_note": "Only 1895 Conybeare edition",
      "terms": [
-      "Therapeutae",
+      "poules",
       "Siam",
-      "female",
-      "hens",
-      "Bayle"
+      "femelles",
+      "Syrie",
+      "chair"
      ],
      "hunts": [
       {
@@ -9298,6 +9821,23 @@
         "female",
         "hens",
         "Bayle"
+       ],
+       "anchor_in_ocr": null
+      },
+      {
+       "round": 6,
+       "archive_id": "aboutcontemplati00philuoft",
+       "result": "succeeded",
+       "found": "no",
+       "anchor": "",
+       "page": "",
+       "match": "Lecky's note cites Bayle's Nouvelles Lettres for Siamese keeping no hens and Syrian Christians refusing female flesh. This Philo edition (Conybeare) has nothing of that; Philo is cited only generally, with no locator.",
+       "terms": [
+        "poules",
+        "Siam",
+        "femelles",
+        "Syrie",
+        "chair"
        ],
        "anchor_in_ocr": null
       }
@@ -11079,6 +11619,7 @@
   "msgbatch_015jBAUUWz7N4YhFVVBC2nhg.jsonl",
   "msgbatch_017uwCq4bCybxnB6uXBaK24t.jsonl",
   "msgbatch_01AEWvoj61qYcZoyMSQeZi2F.jsonl",
+  "msgbatch_01J3AbH5B9LaXaSHpi5iHxwM.jsonl",
   "msgbatch_01KkLJiLMA7LRLQkpQ9KDFFk.jsonl",
   "msgbatch_01Qx77NsCKei33aQ3rUBA39b.jsonl"
  ]

@@ -774,6 +774,16 @@ Notes for continuing:
 - Janet, Matérialisme contemporain 1864 `lematrialismeco00jane`: p. 19 = n34.
 - Leroy, Études sur les mystères 1837 `tudessurlesmyst01unkngoog`: p. 5 = n40, p. 6 = n41, p. 42 = n79.
 
+## Scheduled run 3 Dec 2026 14:52 UTC: scan ids and offsets
+- Milton, Poems 1645 `poemsofmrjohnmil00milt`: p. 116 = n129, p. 118 = n131, end of Comus (unnumbered) = n133; Latin part p. (3) = n136.
+- Migne PL 23 (`..._1845_23`): Vita Hilarionis col. 37 = n20, cols 41–42 = n22 (image = (col+3)/2).
+- Renan, Cantique des cantiques 1860 `lecantiquedesca01renagoog`: p. 146 = n172, p. 147 = n173 (OCR reads "167").
+- Scaligerana, Cologne 1667 `bub_gb_RFwBAAAAMAAJ`: p. 115 = n138 (art. Hotomanni).
+- De Maistre, Du Pape (Garnier) `dupape00mais`: p. 304 = n313 (page_numbers.json off by one).
+- Domat, Loix civiles 1777 `lesloixcivilesda00doma`: p. 64 = n117, p. 80 = n133.
+- Pamphleteer vol. 5 (1815) `sim_pamphleteer-dedicated-to-both-houses-of-parliament_1815_5`: p. 247 = n252 (Compendious Examination).
+- Parnell, Penal Laws `historyofpenalla00parnuoft`: reprint paginated 434 ff.; p. 450 = n23, p. 434 = n7.
+
 ## Engagement layer (24 Nov 2026; owner asked for a site that leads to long reading)
 
 - build.py builds, from the footnote links (`NOTE_REFS`: (chapter stem, note) -> source slugs) and `REFMETA` (title, plain-English

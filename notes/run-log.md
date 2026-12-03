@@ -366,3 +366,25 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - Queue: Counter({'todo': 80, 'skip': 70, 'done': 46, 'hunted': 26})
 - Questions for the owner: (1) still open: should slips inside Lecky's quotations go on as-printed.md? (2) worker-prompt.md
   still not installed. (3) This run was fired early at your request; the regular 14:43 run (Dublin) may follow straight after.
+
+## 2026-12-03 14:52–15:15 UTC (scheduled 14:43 run, started right after the early run)
+- Hunts round 6: built in the background, submitted (msgbatch_01J3AbH5B9LaXaSHpi5iHxwM, 31 requests), collected ($1.26), merged.
+- New source pages, every passage read on the page image:
+  - milton-comus (1645 Poems, last page of the mask; vol2-ch5 n122). Lecky "Mortals! who would follow me", Milton "that".
+  - jerome-vita-hilarionis (Migne PL 23 col. 37, § 20, the chariot race at Gaza; vol1-ch1 n30).
+  - renan-cantique-des-cantiques (1860 pp. 146–147, Niebuhr's remark via Bunsen; vol2-ch4 n67, our identification).
+  - scaligerana: new section #hotomanni from the Cologne 1667 edition, p. 115 (vol2-ch5 n108).
+  - de-maistre-du-pape (p. 304: Malthus and clerical celibacy; vol2-ch6 n89).
+  - domat-loix-civiles (1777 p. 80; vol2-ch6 n36).
+  - stafford-compendious-examination (Pamphleteer vol. 5, 1815, p. 247; vol2-ch6 n157). The hunt named the speaker as the
+    Merchant; it is the Capper.
+  - parnell-penal-laws (p. 450; vol2-ch4 n2, a general reference).
+  8 notes linked.
+- OCR fix checked on Lecky's page: vol2-ch6 n157 "W. S.1" -> "W. S.’".
+- Findings: Renan's Niebuhr anecdote is almost certainly Lecky's source (same note mentions Renan); De Maistre credits papal
+  celibacy, not monasteries, where Lecky's text credits monasteries.
+- API this run: $1.26; all time $21.26. Muse not used.
+- Linkcheck: 0 broken links.
+- ALL: 682/850 linked; 100 unlinked notes cite a work
+- Queue: Counter({'todo': 80, 'skip': 70, 'done': 54, 'hunted': 18})
+- Questions for the owner: (1) still open: slips inside Lecky's quotations on as-printed.md? (2) worker-prompt.md not installed.
