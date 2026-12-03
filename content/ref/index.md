@@ -1152,4 +1152,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="sale-koran-preliminary-discourse.html">Sale, <em>Preliminary Discourse</em> to the Koran</a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Sale’s defence of Mohammed against the charge of sensuality: polygamy was already lawful in Arabia.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="bouterwek-spanish-literature.html">Bouterwek, <em>History of Spanish Literature</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The fifteenth-century Spanish stage: farces “which can scarcely be said to belong to literature”, then the first pastoral dialogues.</div>
+</li>
 </ul>

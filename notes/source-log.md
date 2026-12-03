@@ -747,6 +747,23 @@ Notes for continuing:
 - Smollett, *Humphry Clinker* vol. II (Dublin 1771): `bim_eighteenth-century_the-expedition-of-humphr_smollett-tobias-george_1771_2_0`, p. 1 = n2, p. 3 = n4, p. 34 = n33, p. 36 = n35.
 - Dead-ish: the owner's Montfaucon Athanasius upload has no text layer (build_hunts "no text").
 
+## Scheduled run 3 Dec 2026 02:44 UTC: scan ids and offsets
+- Montfaucon, Collectio nova tome II (owner upload) `tu-en-hagiois-patros-mon-athanasiou-ta-d`: files are upper-case
+  `TU_EN_HAGIOIS_PATROS_MON_ATHANASIOU_TA_D_*`; letter-spaced OCR. Half-title n3, Athanasius title (Paris, Rigaud, MDCCVII) n5;
+  Cosmas preface p. v = n205; Topographia p. 114 = n226 (Prologus secundus), p. 125 = n237, p. 126 = n238, p. 129 = n241
+  (image = page + 112). Liber primus heading n225.
+- Glanvill, Vanity of Dogmatizing 1661 `bim_early-english-books-1641-1700_the-vanity-of-dogmatizin_glanvill-joseph_1661`: p. 95 = n126, p. 99 = n130 (image = page + 31).
+- Legrand d'Aussy 1815 tome III `india.history.resource.17477` (tome II = `...17478`): image = page + 4 (p. 116 = n120, p. 127 = n131, p. 129 = n133).
+- Ouin-Lacroix, Corporations de Rouen 1850 `histoiredesancie00ouinuoft`: p. 55 = n80, p. 76 = n105 (plates bound in; plate n103).
+- Macpherson Annals vol. ii `annalsofcommerce02macpuoft`: p. 447 = n456.
+- Baxter, Certainty of the World of Spirits 1691 `b30334202`: p. 126 = n149, p. 127 = n150.
+- Whewell, Hist. of Scientific Ideas 1858 vol. II `historyofscienti02whewrich`: p. 249 = n270, p. 250 = n271 (page_numbers.json is off by one).
+- Warburton, Divine Legation 1765 vol. I `divinelegationof176501warb`: p. 5 = n76, p. 6 = n77.
+- Sabatier, Femmes publiques 1828 `b29301592`: p. 17 = n22, p. 18 = n23.
+- Sale, Koran 1838 `korancommonlyca01salegoog`: Prelim. Disc. p. 29 = n51.
+- Bouterwek, Spanish Lit. 1823 vol. I `historyspanisha01boutgoog`: p. 128 = n156, p. 129 = n157.
+- Grotius, Epistolae 1687 `bub_gb_7cDeih1PbMkC`: letter to Cordesius on Bodin (vol1-ch1 n164) not yet located on an image.
+
 ## Engagement layer (24 Nov 2026; owner asked for a site that leads to long reading)
 
 - build.py builds, from the footnote links (`NOTE_REFS`: (chapter stem, note) -> source slugs) and `REFMETA` (title, plain-English

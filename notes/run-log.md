@@ -291,3 +291,41 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - Questions for the owner: (1) still open: should digit slips and misread words in Lecky's quotations go on as-printed.md?
   (2) notes/worker-prompt.md is still not installed as the scheduled task's prompt. (3) The Montfaucon Athanasius upload
   has no text layer, so it cannot be hunted automatically. Could you upload a copy with OCR, or say which volume and page to read?
+
+## 2026-12-03 02:44–03:15 UTC (scheduled run)
+- Montfaucon upload: its text layer DOES exist, but the files are named after the PDF (`TU_EN_HAGIOIS_..._djvu.txt`), so
+  build_hunts reported "no text". Fixed: `tools/build_hunts.py` now falls back to the archive.org file list. The OCR spaces
+  out every letter; search it by stripping spaces (scratchpad mont_leaf.py idea: hocr_searchtext + hocr_pageindex give leaf numbers).
+- New source pages, every passage read on the page image:
+  - cosmas-topographia-christiana (Montfaucon, Collectio nova II; vol1-ch3 n94, 95, 96, 97, 98). Lecky's pages 126, 129 match.
+  - glanvill-vanity-of-dogmatizing (1661, ch. XI p. 95; vol1-ch1 n119).
+  - ouin-lacroix-corporations-rouen (Rouen 1850, p. 76; vol2-ch6 n165), with new sections on legrand-daussy (tome III,
+    pp. 127, 129: #liqueurs-chaudes) and macpherson (vol. ii p. 447: #coffee-1652) for the same note.
+  - baxter-certainty-world-of-spirits (1691, pp. 126–127; vol1-ch1 n10, the Baxter half; Luther's Colloquia not done).
+  - whewell-history-of-scientific-ideas (1858 vol. II p. 249; vol1-ch3 n119).
+  - warburton-divine-legation (1765 vol. I p. 5; vol1-ch3 n140, Warburton only; Whately not done).
+  - sabatier-legislation-femmes-publiques (1828, pp. 17–18; vol1-ch3 n71).
+  - sale-koran-preliminary-discourse (1838, p. 29; vol1-ch3 n47; Helvétius not done).
+  - bouterwek-spanish-literature (1823 vol. I pp. 128–129; vol2-ch6 n127).
+  13 notes linked.
+- OCR fix checked on Lecky's page: vol2-ch6 n165 "Privee des Franqais" -> "Privée des Français".
+- Findings:
+  - Lecky's "mistranslated in the Septuagint" (Cosmas) comes from Montfaucon's preface p. v, which says the Isaiah and Job
+    verses are from the LXX and the Hebrew differs. Montfaucon also argues the Holy Spirit kept quiet about the Antipodes so as
+    not to distract readers (curiosity).
+  - The Montfaucon tome II copy is dated MDCCVII (1707) on the Athanasius title; Lecky says 1706.
+  - Cosmas note 98: Lecky prints "id nos quod fatemur gnari, scilicet ... credendum" for Montfaucon's "id nos quoque fatemur,
+    gnari scilicet ... credendum esse" (checked on Lecky's page; collation table on the source page).
+  - "Pierre Lacroix" (vol2-ch6 n165) is Charles Ouin-Lacroix, a Rouen guild history; Lecky's "first coffee-house at Marseilles
+    in 1664" is from him, not from d'Aussy (who has Marseilles merchants bringing coffee home in 1644). Sources-page entry added.
+  - The round-3 hunt for Glanvill picked the wrong chapter (XV); Lecky's text says the chapter is on the imagination = ch. XI.
+- Not finished: vol1-ch1 n164 (Grotius to Cordesius on Bodin, in Epistolae 1687 `bub_gb_7cDeih1PbMkC`, OCR line ~22290; the
+  OCR is very poor and leaves n139-n140 are pp. 124-125 of the 1634 letters, not this one; find the letter's leaf by its date).
+- API: round 4 (msgbatch_01Qx77NsCKei33aQ3rUBA39b, 33 requests) submitted and collected this run, $1.43; all time $18.62.
+  Muse not used.
+- Linkcheck: 0 broken links.
+- ALL: 663/850 linked; 117 unlinked notes cite a work
+- Queue: Counter({'todo': 83, 'skip': 70, 'done': 35, 'hunted': 34})
+- Questions for the owner: (1) still open: should digit slips and misread words in Lecky's quotations go on as-printed.md
+  (e.g. Cosmas "quod" for "quoque")? (2) notes/worker-prompt.md is still not installed as the scheduled task's prompt.
+  (The Montfaucon question from the last run is answered: the upload works.)
