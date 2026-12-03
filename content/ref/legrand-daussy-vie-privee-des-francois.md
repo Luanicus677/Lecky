@@ -1,19 +1,20 @@
 ---
 title: Legrand d’Aussy, Histoire de la vie privée des François
-description: "Legrand d’Aussy, Histoire de la vie privée des François, new edition by Roquefort, tome I (Paris, 1815), pp. 62–63: windmills, said to come from Asia Minor with the crusaders, are already named in a charter of William, Count of Mortain, dated 1105 (published by Mabillon, as the footnote says). Cited by Lecky in vol. II, Chapter VI, note 174."
+description: "Legrand d’Aussy, Histoire de la vie privée des François, new edition by Roquefort, tome I (Paris, 1815), pp. 62–63: windmills, said to come from Asia Minor with the crusaders, are already named in a charter of William, Count of Mortain, dated 1105 (published by Mabillon, as the footnote says). Cited by Lecky in vol. II, Chapter VI, note 174. Also tome III (Paris, 1815), pp. 115–129: the history of hot drinks (tea, coffee, chocolate), which Lecky says he “followed closely” in note 165."
 heading: Legrand d’Aussy, <em>Histoire de la vie privée des François</em>
-subtitle: "The first windmills in France: a charter of 1105"
+subtitle: "The first windmills in France, and how coffee came to Paris"
 back_link:
   url: index.html
   text: Sources
 meta_rows:
   - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Pierre_Jean-Baptiste_Legrand_d%27Aussy\">Pierre Jean-Baptiste Legrand d’Aussy</a> (1737–1800), historian of French daily life; first published 1782, re-edited with notes by J.-B.-B. de Roquefort."]
-  - ["Edition used", "<em>Histoire de la vie privée des François, depuis l’origine de la nation jusqu’à nos jours</em>, nouvelle édition par J.-B.-B. de Roquefort, tome I (Paris, 1815): Internet Archive <a href=\"https://archive.org/details/histoiredelavie00roqugoog\">histoiredelavie00roqugoog</a>; p. 62 = <a href=\"https://archive.org/details/histoiredelavie00roqugoog/page/n77/mode/2up\">n77</a>, p. 63 = <a href=\"https://archive.org/details/histoiredelavie00roqugoog/page/n78/mode/2up\">n78</a>. Lecky’s pages match this edition. In the 1782 first edition (<a href=\"https://archive.org/details/b2152550x_0001\">b2152550x_0001</a>) the passage is on pp. 44–45, with the same footnote citing Mabillon (OCR)."]
-  - ["Cited in", "Rationalism, vol. II, ch. VI, <a href=\"../rationalism/vol2-ch6.html#fn174\">note 174</a>."]
-  - ["Status", "Read on the page images and transcribed; the 1782 pages compared in the OCR only."]
+  - ["Edition used", "<em>Histoire de la vie privée des François, depuis l’origine de la nation jusqu’à nos jours</em>, nouvelle édition par J.-B.-B. de Roquefort, tome I (Paris, 1815): Internet Archive <a href=\"https://archive.org/details/histoiredelavie00roqugoog\">histoiredelavie00roqugoog</a>; p. 62 = <a href=\"https://archive.org/details/histoiredelavie00roqugoog/page/n77/mode/2up\">n77</a>, p. 63 = <a href=\"https://archive.org/details/histoiredelavie00roqugoog/page/n78/mode/2up\">n78</a>. Lecky’s pages match this edition. In the 1782 first edition (<a href=\"https://archive.org/details/b2152550x_0001\">b2152550x_0001</a>) the passage is on pp. 44–45, with the same footnote citing Mabillon (OCR). Tome III (Paris, 1815): Internet Archive <a href=\"https://archive.org/details/india.history.resource.17477\">india.history.resource.17477</a> (Digital Library of India scan); image = page + 4 (p. 127 = <a href=\"https://archive.org/details/india.history.resource.17477/page/n131/mode/2up\">n131</a>, p. 129 = <a href=\"https://archive.org/details/india.history.resource.17477/page/n133/mode/2up\">n133</a>). Lecky’s pp. 116–129 match this edition."]
+  - ["Cited in", "Rationalism, vol. II, ch. VI, <a href=\"../rationalism/vol2-ch6.html#fn174\">note 174</a>; <a href=\"../rationalism/vol2-ch6.html#fn165\">note 165</a>."]
+  - ["Status", "Read on the page images and transcribed; the 1782 pages compared in the OCR only. Tome III: pp. 116, 127 and 129 read on the page images; pp. 115 and 128 from the OCR."]
 abstract: |
   <p>Lecky’s note on the first European windmill (“a charter of William, Count of Mortain (grandson of William the Conqueror), dated 1105, which has been published by Mabillon … supposed to have been brought from Asia Minor”) is a close summary of these two pages. The text gives the charter and the Asia Minor origin; the reference to Mabillon’s <em>Annales Ordinis S. Benedicti</em> is in the footnote, which also says the charter let Vitalis, abbot of Savigny, build windmills in the dioceses of Évreux, Bayeux and Coutances.</p>
   <p>Lecky’s “earliest European notice … I believe” leaves out a rival that d’Aussy reports and doubts: a Bohemian chronicle, cited by Heringius, which says windmills were already used in Bohemia before the first water-mill was built there in 718.</p>
+  <p>For the history of hot drinks (vol. II, ch. VI, note 165) Lecky says he “followed closely” d’Aussy’s tome III, pp. 116–129, a section headed “Liqueurs chaudes” (hot drinks). Much of his paragraph is there: Soliman Aga, ambassador of Mahomet IV, made coffee fashionable in Paris (1669), and in 1672 “un Arménien, nommé Pascal” opened the first coffee-shop in Paris. But Lecky’s “first coffee-house … at Marseilles in 1664” is not d’Aussy’s: d’Aussy says only that in 1644 some Marseilles merchants brought the custom home. The date 1664 is in Lecky’s other source, <a href="ouin-lacroix-corporations-rouen.html#cafe-76">Ouin-Lacroix</a>.</p>
 ---
 <section id="moulins-62" class="passage">
 <h2>Windmills and the charter of 1105 (pp. 62–63)</h2>
@@ -33,4 +34,35 @@ abstract: |
 </div>
 </div>
 <p>The note continues (read on the image, not transcribed here; this part is Roquefort’s, since it corrects “Le Grand d’Aussy”) that d’Aussy was wrong to say the charter was cited by Du Cange. His own note on p. 62 says he could find no old coats of arms containing parts of a mill. The Bohemian passage, quoted in Latin in note 3 on p. 63, dates the first water-mill in Bohemia to 718, “when before they used only mills driven by the wind and built on hills”.</p>
+</section>
+
+<section id="liqueurs-chaudes" class="passage">
+<h2>Hot drinks: coffee comes to Paris (tome III, pp. 127–129)</h2>
+<p class="passage-source">French: tome III, Section VIII, “Liqueurs chaudes” (begins p. 115, OCR); p. 127, <a href="https://archive.org/details/india.history.resource.17477/page/n131/mode/2up">scan n131</a>, and p. 129, <a href="https://archive.org/details/india.history.resource.17477/page/n133/mode/2up">scan n133</a>. Our selection from the pages Lecky cites.</p>
+<figure class="facsimile"><a href="../assets/img/ref/legrand-daussy-1815-iii-p127-cafe.jpg"><img src="../assets/img/ref/legrand-daussy-1815-iii-p127-cafe.jpg" alt="Printed page: “En 1644, quelques Négocians Marseillois en rapportèrent de même l’usage dans leur patrie. Thévenot en usoit à Paris, au retour de ses voyages, vers 1658 …”" loading="lazy"></a><figcaption>Legrand d’Aussy, <em>Vie privée des François</em>, tome III (Paris, 1815), p. 127. <span class="credit">Scan: Internet Archive · public domain</span></figcaption></figure>
+<div class="parallel">
+<div class="original" lang="fr">
+<p><span class="cited-passage">En 1644, quelques Négocians Marseillois en rapportèrent de même l’usage dans leur patrie.</span></p>
+<p>Thévenot en usoit à Paris, au retour de ses voyages, vers 1658; et, lorsqu’il donnoit à dîner, il ne manquoit jamais d’en régaler ses hôtes. Mais ce n’étoit-là qu’une bizarrerie de voyageur, qui, chez un peuple tel que les Parisiens, ne devoit faire aucune fortune. Pour accréditer le café, et lui donner quelque mérite, il falloit une circonstance extraordinaire et frappante. Or voilà ce qui arriva en 1669, à l’époque de l’Ambassade que le Grand Seigneur, Mahomet IV, envoya à Louis XIV.</p>
+</div>
+<div class="rendering">
+<p>In 1644 some Marseilles merchants likewise brought the custom back to their own country.</p>
+<p>Thévenot drank it in Paris on his return from his travels, about 1658, and when he gave a dinner he never failed to treat his guests to it. But that was only a traveller’s oddity, which, among a people like the Parisians, was bound to come to nothing. To give coffee credit and some merit, an extraordinary and striking event was needed. And this is what happened in 1669, at the time of the embassy that the Grand Seigneur, Mahomet IV, sent to Louis XIV.</p>
+</div>
+</div>
+<p>D’Aussy goes on (pp. 127–129, OCR) to describe how Soliman Aga, head of the embassy, received Parisian ladies in Turkish style, with coffee served by slaves in porcelain cups and napkins fringed with gold, so that “a Turk, a gallant Turk” made the bitter black drink the rage.</p>
+<figure class="facsimile"><a href="../assets/img/ref/legrand-daussy-1815-iii-p129-cafe.jpg"><img src="../assets/img/ref/legrand-daussy-1815-iii-p129-cafe.jpg" alt="Printed page 129: “Trois ans après (ann. 1672), un Arménien, nommé Pascal, établi à Paris, ouvrit, à la foire Saint-Germain …”" loading="lazy"></a><figcaption>Legrand d’Aussy, <em>Vie privée des François</em>, tome III (Paris, 1815), p. 129. <span class="credit">Scan: Internet Archive · public domain</span></figcaption></figure>
+<div class="parallel">
+<div class="original" lang="fr">
+<p>Ce n’étoit pourtant pas une chose aisée. La fève précieuse avec laquelle on le faisoit, étoit encore une marchandise inconnue dans le commerce. On ne pouvoit en trouver qu’à Marseille, et Marseille elle-même en avoit fort peu. Aussi Labat (<em>Voyage aux Antilles</em>) assure-t-il que dans ces commencements la livre se vendit jusqu’à quarante écus.</p>
+<p><span class="cited-passage">Trois ans après (ann. 1672), un Arménien, nommé Pascal, établi à Paris, ouvrit, à la foire Saint-Germain, puis ensuite sur le quai de l’École, une boutique de café, pareille à celles qu’il avoit vues à Constantinople ou dans le Levant.</span></p>
+<p>On nomma la sienne Café; expression impropre et amphibologique que la langue n’eût pas dû admettre, puisque par-là elle ne se donnoit qu’un seul et même mot pour désigner le fruit, la liqueur, et le lieu de la vente.</p>
+</div>
+<div class="rendering">
+<p>It was not, however, an easy thing. The precious bean from which it was made was still a commodity unknown to trade. It could be found only at Marseilles, and Marseilles itself had very little. So Labat (<em>Voyage to the Antilles</em>) assures us that in those early days the pound sold for as much as forty écus.</p>
+<p>Three years later (in 1672) an Armenian named Pascal, settled in Paris, opened at the Saint-Germain fair, and afterwards on the Quai de l’École, a coffee-shop like those he had seen at Constantinople or in the Levant.</p>
+<p>His was called a <em>Café</em>: an improper and ambiguous expression which the language should not have admitted, since it thereby gave itself one and the same word for the fruit, the drink and the place where it was sold.</p>
+</div>
+</div>
+<p class="editorial-note">Translation: this edition’s draft. Lecky’s remark that coffee gave “a serious and almost instantaneous check to drunkenness” was not located on these pages; d’Aussy discusses drunkenness on p. 130 or later (OCR), not checked.</p>
 </section>

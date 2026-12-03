@@ -1,6 +1,6 @@
 ---
 title: Macpherson, Annals of Commerce
-description: "David Macpherson’s Annals of Commerce (1805): the 1346 footnote on the office of consul (vol. i, p. 536), the Portuguese ransom of Moors for negro slaves (vol. i, p. 661) and the first English–Spanish slave convention (vol. ii, p. 638), cited in Chapter VI, notes 94, 160 and 162."
+description: "David Macpherson’s Annals of Commerce (1805): the 1346 footnote on the office of consul (vol. i, p. 536), the Portuguese ransom of Moors for negro slaves (vol. i, p. 661) the first English–Spanish slave convention (vol. ii, p. 638) and coffee in England (vol. ii, p. 447), cited in Chapter VI, notes 94, 160, 162 and 165."
 heading: Macpherson, <em>Annals of Commerce</em>
 subtitle: "Macpherson’s 1346 consul footnote is not about English consuls"
 back_link:
@@ -9,7 +9,7 @@ back_link:
 meta_rows:
   - ["Author", "<a href=\"https://en.wikipedia.org/wiki/David_Macpherson_(historian)\">David Macpherson</a> (1746–1816), <em>Annals of Commerce, Manufactures, Fisheries, and Navigation</em>, four volumes quarto, London, 1805. Lecky spells the name “Maepherson” (OCR for Macpherson) and “M’Pherson” in <a href=\"../rationalism/vol2-ch6.html\">Chapter VI</a>."]
   - ["Edition used", "The 1805 quarto. Vol. i: <a href=\"https://archive.org/details/annalsofcommerce01macp\">annalsofcommerce01macp</a> (p. 536 = image <a href=\"https://archive.org/details/annalsofcommerce01macp/page/n547/mode/2up\">n547</a>; p. 661 = image <a href=\"https://archive.org/details/annalsofcommerce01macp/page/n672/mode/2up\">n672</a>; image = page + 11). Vol. ii: <a href=\"https://archive.org/details/annalsofcommerce02macpuoft\">annalsofcommerce02macpuoft</a> (p. 638 = image <a href=\"https://archive.org/details/annalsofcommerce02macpuoft/page/n647/mode/2up\">n647</a>; image = page + 9). Lecky’s page numbers match. The long s is printed as s below."]
-  - ["Cited in", "<a href=\"../rationalism/vol2-ch6.html#fn94\">Rationalism, ch. VI, note 94</a>, <a href=\"../rationalism/vol2-ch6.html#fn160\">160</a> and <a href=\"../rationalism/vol2-ch6.html#fn162\">162</a>."]
+  - ["Cited in", "<a href=\"../rationalism/vol2-ch6.html#fn94\">Rationalism, ch. VI, note 94</a>, <a href=\"../rationalism/vol2-ch6.html#fn160\">160</a> and <a href=\"../rationalism/vol2-ch6.html#fn162\">162</a>; <a href=\"../rationalism/vol2-ch6.html#fn165\">165</a> (vol. ii, p. 447 = image <a href=\"https://archive.org/details/annalsofcommerce02macpuoft/page/n456/mode/2up\">n456</a>)."]
   - ["Status", "Three passages transcribed from the page images. Lecky’s paraphrase of two of them differs from the book, as set out below. Macpherson’s own sources (Rymer’s Foedera, Faria y Sousa, Cada Mosto) are not checked."]
 abstract: |
   <p>Lecky’s ‘earliest notice … of an English consul’ in 1346 is not what Macpherson wrote. Macpherson’s footnote describes the consul of the Venetian merchants at Bruges, noticed in an English record, not a consul of English merchants abroad. The other pages are closer, but Macpherson heads the ransom of Moors for ten negro slaves 1443, not Lecky’s 1440, and puts the first convention only at ‘about this time’ on a page headed 1689.</p>
@@ -46,3 +46,13 @@ abstract: |
 <details class="collapse editor-notes"><summary>Editor’s notes on this page</summary>
 <p>All three pages are as Lecky cites them, but only the third agrees with his sentence without qualification. Note 94 turns Macpherson’s footnote into a claim about the “English consul”; the footnote says something narrower. In note 160 Lecky’s 1440 is Macpherson’s 1443 (the page is headed A.D. 1443 and says “this year”). In note 162 Macpherson dates the first Anglo-Spanish convention for supplying the Spanish West Indies with negro slaves from Jamaica only to “about this time”, on a page headed A.D. 1689; Lecky’s “in 1689” is a little firmer than the book.</p>
 </details>
+
+<section id="coffee-1652" class="passage">
+<h2>Coffee comes to London, 1652 (vol. ii, p. 447)</h2>
+<p class="passage-source">English: vol. ii, p. 447, <a href="https://archive.org/details/annalsofcommerce02macpuoft/page/n456/mode/2up">scan n456</a>, under A.D. 1652. Lecky cites vol. ii, pp. 447–489 “for the English part of the history” of hot drinks; this is the first entry in that range, and the source of his sentence on Alpinus, Bacon and Edwards.</p>
+<figure class="facsimile"><a href="../assets/img/ref/macpherson-annals-ii-p447-coffee.jpg"><img src="../assets/img/ref/macpherson-annals-ii-p447-coffee.jpg" alt="Printed page: “This year Mr Edwards, an English Turkey merchant, brought home with him a Greek servant who understood the roasting and making of coffee, till then unknown in England.”" loading="lazy"></a><figcaption>Macpherson, <em>Annals of Commerce</em> (1805), vol. ii, p. 447. <span class="credit">Scan: Internet Archive · public domain</span></figcaption></figure>
+<blockquote>
+<p><span class="cited-passage">This year Mr Edwards, an English Turkey merchant, brought home with him a Greek servant who understood the roasting and making of coffee, till then unknown in England.</span> This man was the first who sold coffee, and kept a house for that purpose in London. <span class="cited-passage">Prosper Alpinus, a learned physician of Venice, who flourished about the year 1591, was the first who wrote of the nature of the coffee plant and berry: our great Lord Bacon, in his Natural history, was the next;</span> and the ingenious Mr. John Ray afterwards.</p>
+</blockquote>
+<p>Note that it was Edwards’s Greek servant, not Edwards, who “kept a house” and sold coffee; Lecky says the drink “was introduced into England in 1652 by an English Turkey merchant named Edwards”, which is fair. The rest of Lecky’s range (to p. 489) was not read.</p>
+</section>

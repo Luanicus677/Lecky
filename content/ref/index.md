@@ -1128,4 +1128,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="glanvill-vanity-of-dogmatizing.html">Glanvill, <em>The Vanity of Dogmatizing</em></a><span class="work-status">2 passages</span></div>
 <div class="work-desc">The witch-believer’s sceptical first book: chapter XI on “the fallacy of our Imaginations”, with the man who thought himself made of glass.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="ouin-lacroix-corporations-rouen.html">Ouin-Lacroix, <em>Histoire des anciennes corporations</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Rouen’s guilds (1850), which Lecky cites as “Pierre Lacroix”: the first coffee-room in France, Marseilles 1664, and Lecky’s date for it.</div>
+</li>
 </ul>
