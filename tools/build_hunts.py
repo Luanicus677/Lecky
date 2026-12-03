@@ -84,6 +84,7 @@ def select(text, terms, pages, max_chars):
 
 def fetch(ident, books):
     import time
+    import urllib.parse
     import urllib.request
     p = Path(books) / f"{ident}.txt"
     if p.exists() and p.stat().st_size > 20000:
@@ -99,6 +100,19 @@ def fetch(ident, books):
         except Exception:
             pass
         time.sleep(4 * (attempt + 1))
+    # Uploads made from a PDF name their files after the PDF (e.g. upper case), not after the item id.
+    try:
+        import json
+        with urllib.request.urlopen(f"https://archive.org/metadata/{ident}/files", timeout=60) as r:
+            names = [f["name"] for f in json.load(r).get("result", []) if f["name"].endswith("_djvu.txt")]
+        for name in names[:1]:
+            with urllib.request.urlopen(f"https://archive.org/download/{ident}/{urllib.parse.quote(name)}", timeout=300) as r:
+                b = r.read()
+            if len(b) > 20000:
+                p.write_bytes(b)
+                return p
+    except Exception:
+        pass
     return None
 
 

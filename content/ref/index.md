@@ -1124,4 +1124,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="cosmas-topographia-christiana.html">Cosmas Indicopleustes, <em>Topographia Christiana</em></a><span class="work-status">4 passages</span></div>
 <div class="work-desc">The sixth-century proof from Scripture that the world is a flat, oblong room under a vaulted heaven glued to the earth; with Montfaucon’s note that the key verses come from the Septuagint. Lecky’s edition.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="glanvill-vanity-of-dogmatizing.html">Glanvill, <em>The Vanity of Dogmatizing</em></a><span class="work-status">2 passages</span></div>
+<div class="work-desc">The witch-believer’s sceptical first book: chapter XI on “the fallacy of our Imaginations”, with the man who thought himself made of glass.</div>
+</li>
 </ul>
