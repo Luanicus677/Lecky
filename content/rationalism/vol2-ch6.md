@@ -587,7 +587,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^85]: Blanqui, tom. i. p. 250. <a class="popup-ref" href="../ref/blanqui-histoire-de-leconomie-politique.html#florence-luxe">source page</a>
 
-[^86]: Anderson, vol. i. p. 144.
+[^86]: <a class="popup-ref" href="../ref/anderson-origin-of-commerce.html#bruges-1301">Anderson, vol. i. p. 144</a>.
 
 [^87]: <a class="popup-ref" href="../ref/wade-middle-and-working-classes.html#pestilence-1349">Wade, History of the Middle and Working Classes</a>.
 
