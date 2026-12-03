@@ -342,7 +342,7 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
   - anderson-origin-of-commerce (1764 vol. I pp. 117, 144, 179, 193, 304; n50, n84, n86, n91). Lecky's pages match.
   - janet-materialisme-contemporain (1864 pp. 18–19; n189).
   - leroy-etudes-sur-les-mysteres (1837 pp. 5–6; n116, Leroy only).
-  12 notes linked.
+  11 notes linked.
 - Transcription fixes checked on Lecky's pages: n126 "La Moralite de VAveugle" -> "*La Moralité de l'Aveugle et du Boiteux*";
   n122 "SecoliXV." -> "Secoli XV."; n156 final comma -> full stop (the note really ends "is the principal."); n116 accents
   restored ("*Piété du Moyen Age*", "*Études sur les Mystères*").
