@@ -1132,4 +1132,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="ouin-lacroix-corporations-rouen.html">Ouin-Lacroix, <em>Histoire des anciennes corporations</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Rouen’s guilds (1850), which Lecky cites as “Pierre Lacroix”: the first coffee-room in France, Marseilles 1664, and Lecky’s date for it.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="baxter-certainty-world-of-spirits.html">Baxter, <em>The Certainty of the World of Spirits</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Baxter’s 1691 casebook of apparitions: Melanchthon on an illiterate woman who spoke Greek when possessed, and a girl who ate money made from hairs.</div>
+</li>
 </ul>
