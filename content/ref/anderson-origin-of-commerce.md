@@ -1,18 +1,19 @@
 ---
 title: Anderson, Origin of Commerce
-description: "Adam Anderson, An Historical and Chronological Deduction of the Origin of Commerce, vol. I (London, 1764), p. 144: in 1301 Queen Jane of France, visiting Bruges with Philip the Fair, exclaimed ‘I had thought that I was the only Queen here, but I find here are above 600 more Queens in this City.’ Cited by Lecky in vol. II, Chapter VI, note 86."
+description: "Adam Anderson, An Historical and Chronological Deduction of the Origin of Commerce, vol. I (London, 1764), p. 144: in 1301 Queen Jane of France, visiting Bruges with Philip the Fair, exclaimed ‘I had thought that I was the only Queen here, but I find here are above 600 more Queens in this City.’ Also pp. 117 (the first English merchant companies) and 304 (usury permitted under Henry VIII). Cited by Lecky in vol. II, Chapter VI, notes 50, 86 and 91."
 heading: Anderson, <em>Origin of Commerce</em>
-subtitle: "Six hundred queens at Bruges"
+subtitle: "Six hundred queens at Bruges, the first merchant companies, and lawful interest"
 back_link:
   url: index.html
   text: Sources
 meta_rows:
   - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Adam_Anderson_(economist)\">Adam Anderson</a>."]
-  - ["Edition used", "<em>An Historical and Chronological Deduction of the Origin of Commerce, from the earliest accounts to the present time</em>, vol. I (London: A. Millar, J. and R. Tonson, 1764, per the archive.org record; title page not read): Internet Archive <a href=\"https://archive.org/details/historicalchrono01ande\">historicalchrono01ande</a>; p. 144 = <a href=\"https://archive.org/details/historicalchrono01ande/page/n203/mode/2up\">n203</a> (p. 145 = n204). Lecky’s “vol. i. p. 144” matches this edition."]
-  - ["Cited in", "Rationalism, vol. II, ch. VI, <a href=\"../rationalism/vol2-ch6.html#fn86\">note 86</a>. Other notes citing Anderson (ch. III note 81; ch. VI notes 50, 84, 91) are not yet linked."]
+  - ["Edition used", "<em>An Historical and Chronological Deduction of the Origin of Commerce, from the earliest accounts to the present time</em>, vol. I (London: A. Millar, J. and R. Tonson, 1764, per the archive.org record; title page not read): Internet Archive <a href=\"https://archive.org/details/historicalchrono01ande\">historicalchrono01ande</a>; p. 117 = <a href=\"https://archive.org/details/historicalchrono01ande/page/n176/mode/2up\">n176</a>, p. 144 = <a href=\"https://archive.org/details/historicalchrono01ande/page/n203/mode/2up\">n203</a>, p. 304 = <a href=\"https://archive.org/details/historicalchrono01ande/page/n363/mode/2up\">n363</a> (image = page + 59). Lecky’s page numbers (vol. i. pp. 117, 144, 304) match this edition."]
+  - ["Cited in", "Rationalism, vol. II, ch. VI, notes <a href=\"../rationalism/vol2-ch6.html#fn50\">50</a>, <a href=\"../rationalism/vol2-ch6.html#fn86\">86</a>, <a href=\"../rationalism/vol2-ch6.html#fn91\">91</a>. Vol. I ch. III note 81 and vol. II ch. VI note 84 are not yet linked."]
   - ["Status", "Read on the page image and transcribed."]
 abstract: |
   <p>Lecky writes that the French king and queen, visiting Bruges “early in the fourteenth century”, saw such wealth that the queen “was unable to restrain her tears; for, as she complained, she ‘found herself in presence of 600 ladies more queenly than herself.’” Anderson, his cited source, dates the visit to 1301 and, following Guicciardini’s <em>Description of the Low Countries</em>, gives the queen’s words as: “I had thought that I was the only Queen here, but I find here are above 600 more Queens in this City.” The ladies “put her Majesty out of all Patience”, but Anderson says nothing of tears. Lecky’s quotation marks surround his own paraphrase.</p>
+  <p>The other two pages Lecky cites say what he says. On p. 117 (A.D. 1248) “the first commercial Society of English Merchants” was “The Brotherhood of St. Thomas Becket”, from which “did the Company spring, stiled the Merchants of the Staple of England”. On p. 304 Anderson remarks that the Church had condemned all usury, “till at length … Usury was permitted by an Act of the 37th Year of King Henry VIII”.</p>
 ---
 <section id="bruges-1301" class="passage">
 <h2>“Above 600 more Queens in this City” (vol. I, p. 144)</h2>
@@ -27,4 +28,22 @@ abstract: |
 <tr><td>put her Majesty out of all Patience</td><td>was unable to restrain her tears</td></tr>
 <tr><td>“I find here are above 600 more Queens in this City”</td><td>“found herself in presence of 600 ladies more queenly than herself”</td></tr>
 </table>
+</section>
+
+<section id="merchant-companies" class="passage">
+<h2>The first English merchant companies (vol. I, p. 117)</h2>
+<p class="passage-source">English: vol. I, p. 117, <a href="https://archive.org/details/historicalchrono01ande/page/n176/mode/2up">scan n176</a>, under A.D. 1248.</p>
+<figure class="facsimile"><a href="../assets/img/ref/anderson-origin-of-commerce-1764-i-p117.jpg"><img src="../assets/img/ref/anderson-origin-of-commerce-1764-i-p117.jpg" alt="Printed page: “Some Authors date the Rise of the first commercial Society of English Merchants, stiled, of St. Thomas Becket, from this Year …”" loading="lazy"></a><figcaption>Anderson, <em>Origin of Commerce</em> (1764), vol. I, p. 117. <span class="credit">Scan: Internet Archive · public domain</span></figcaption></figure>
+<blockquote>
+<p><span class="cited-passage">Some Authors date the Rise of the first commercial Society of <em>English</em> Merchants, stiled, of <em>St. Thomas Becket</em>,</span> from this Year, when they are said to have had Privileges granted them in the <em>Netherlands</em> by <em>John</em> Duke of <em>Brabant</em>; whither, it seems, they had begun to resort with our <em>English Wool</em>, <em>Lead</em> and <em>Tin</em>, and to trade for their fine Woollen Cloths, &amp;c. <span class="cited-passage">From which Society did the Company spring, stiled the <em>Merchants of the Staple</em> of England.</span></p>
+</blockquote>
+</section>
+
+<section id="usury-henry-viii" class="passage">
+<h2>“Usury was permitted by an Act of the 37th Year of King Henry VIII” (vol. I, p. 304)</h2>
+<p class="passage-source">English: vol. I, p. 304, <a href="https://archive.org/details/historicalchrono01ande/page/n363/mode/2up">scan n363</a>, under A.D. 1487, after an act of Henry VII against usury; margin: “Remarks on this Law.”</p>
+<figure class="facsimile"><a href="../assets/img/ref/anderson-origin-of-commerce-1764-i-p304.jpg"><img src="../assets/img/ref/anderson-origin-of-commerce-1764-i-p304.jpg" alt="Printed page: “No Law as yet had ascertained any Rate of Usury … Usury was permitted by an Act of the 37th Year of King Henry VIII.”" loading="lazy"></a><figcaption>Anderson, <em>Origin of Commerce</em> (1764), vol. I, p. 304. <span class="credit">Scan: Internet Archive · public domain</span></figcaption></figure>
+<blockquote>
+<p>No Law as yet had ascertained any Rate of <em>Usury</em>, [<em>i. e.</em> Interest for Money] but every one took as much as he could agree for. The Church generally condemned all <em>Usury</em> as absolutely unlawful, from a false Notion, That Christians were bound by a Law which prohibited <em>Jews</em> from taking <em>Use</em> or <em>Usury</em> from any <em>Jew</em> for Money lent. Yet neither did that mistaken Notion, nor even this and a former Act of Parliament, effectually hinder the taking of <em>Usury</em>; <span class="cited-passage">till at length, as Mens Minds became more enlarged, and the Increase of Commerce brought in additional Occasions for Money, <em>Usury</em> was permitted by an Act of the 37th Year of King <em>Henry</em> VIII.</span> The Generalty of rational Men were long before sensible of the Reasonableness of an Allowance to the Lender of Money; and it was accordingly in universal Practice, although they still went on in the old Cant for Form’s Sake, to stile <em>Usury unlawful</em>.</p>
+</blockquote>
 </section>

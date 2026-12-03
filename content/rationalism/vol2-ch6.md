@@ -515,7 +515,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^49]: <a class="popup-ref" href="../ref/concina-adversus-usuram-de-spectaculis.html#calvin-molinaeus">Concina, Adversus Usuram, p. 2</a>. This view was also adopted by Molinaeus: <span class="foreign" lang="la">'Carolus Molinaeus contendit acerrime usuram, nisi fraus adsit aut debitor nimium opprimatur, licitam esse. Doctores omnes a sexcentis annis contrarium docuerunt'</span><span class="translation editorial" lang="en">[Charles Du Moulin contends most vigorously that usury, unless there is fraud or the debtor is unduly oppressed, is lawful. All the doctors for six hundred years have taught the contrary]</span> (Leotardus, De Usuris, p. 15). Calvin was one of the very first who exposed the folly of the old notion about the sterility of money. — See a remarkable passage in one of his letters quoted by <a class="popup-ref" href="../ref/mcculloch-political-economy.html#calvin">M'Culloch, Pol. Econ., pt. iii. ch. viii.</a>
 
-[^50]: Anderson, Hist. of Commerce, vol. i. p. 304.
+[^50]: <a class="popup-ref" href="../ref/anderson-origin-of-commerce.html#usury-henry-viii">Anderson, Hist. of Commerce, vol. i. p. 304</a>.
 
 [^51]: <a class="popup-ref" href="../ref/grotius-de-jure-belli-ac-pacis.html#ii-12-20">De Jure Belli et Pads, lib. ii. cap. 12.</a>
 
@@ -597,7 +597,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^90]: Pecchio, Storia della Economia Publica in Italia (Lugano, 1849), p. 11. <a class="popup-ref" href="../ref/pecchio-storia-della-economia-pubblica.html#tavola-amalfitana">source page</a>
 
-[^91]: Anderson, Hist. of Commerce, vol. i. p. 117. The first English commercial companies were 'the Merchants of the Staple' and 'the Merchants of St. Thomas a Becket.'
+[^91]: <a class="popup-ref" href="../ref/anderson-origin-of-commerce.html#merchant-companies">Anderson, Hist. of Commerce, vol. i. p. 117</a>. The first English commercial companies were 'the Merchants of the Staple' and 'the Merchants of St. Thomas a Becket.'
 
 [^92]: <a class="popup-ref" href="../ref/van-bruyssel-histoire-du-commerce.html#thirty-kingdoms">Van Bruyssel, Hist. du Commerce Belge, tom. i. p. 234.</a>
 
