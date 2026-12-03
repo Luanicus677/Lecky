@@ -1140,4 +1140,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="whewell-history-of-scientific-ideas.html">Whewell, <em>History of Scientific Ideas</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Whewell (1858) on why the new science of morphology leaves the argument from design untouched: “our Morphology cannot prejudice our Teleology”.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="warburton-divine-legation.html">Warburton, <em>The Divine Legation of Moses</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The famous paradox: the law of Moses must be divine because it says nothing of rewards and punishments after death.</div>
+</li>
 </ul>
