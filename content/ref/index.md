@@ -1204,4 +1204,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="de-maistre-du-pape.html">De Maistre, <em>Du Pape</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Malthus enlisted for the papacy: clerical celibacy as the only moral check on marriage.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="domat-loix-civiles.html">Domat, <em>Les loix civiles dans leur ordre naturel</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The great French jurist on usury as a crime against the natural order of society.</div>
+</li>
 </ul>
