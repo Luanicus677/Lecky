@@ -1208,4 +1208,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="domat-loix-civiles.html">Domat, <em>Les loix civiles dans leur ordre naturel</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">The great French jurist on usury as a crime against the natural order of society.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="stafford-compendious-examination.html">W. S., <em>A Compendious or Briefe Examination</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The 1581 dialogue on dear times, reprinted in 1815: everything costs “more by the thyrde parte”.</div>
+</li>
 </ul>
