@@ -1188,4 +1188,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="leroy-etudes-sur-les-mysteres.html">Leroy, <em>Études sur les mystères</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">1837: the nun Hroswitha’s play of the hermit who goes to a brothel in a soldier’s hat to rescue his niece.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="milton-comus.html">Milton, <em>Comus</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The Attendant Spirit’s last lines, “Love vertue, she alone is free”, in the 1645 <em>Poems</em>.</div>
+</li>
 </ul>

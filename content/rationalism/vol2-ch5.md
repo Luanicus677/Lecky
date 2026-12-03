@@ -649,7 +649,7 @@ It is thus that amid the transformation or dissolution of intellectual dogmas th
 
 [^121]: See some striking remarks on this in <a class="popup-ref" href="../ref/froude-nemesis-of-faith.html#gravitate-towards-rome">Froude’s <em>Nemesis of Faith</em>, pp. 160, 161</a>.
 
-[^122]: What, for example, could be more opposed to the spirit of the modern Evangelical party, which is supposed by some to represent the Puritanism of the 17th century, than those noble lines of the great poet of the latter? — 'Mortals! who would follow me, Love virtue, she alone is free: She can teach ye how to climb Higher than the sphery chime! Or, if virtue feeble were, Heaven itself would stoop to her.' — Comus.
+[^122]: What, for example, could be more opposed to the spirit of the modern Evangelical party, which is supposed by some to represent the Puritanism of the 17th century, than those noble lines of the great poet of the latter? — 'Mortals! who would follow me, Love virtue, she alone is free: She can teach ye how to climb Higher than the sphery chime! Or, if virtue feeble were, Heaven itself would stoop to her.' — <a class="popup-ref" href="../ref/milton-comus.html#closing-lines">Comus</a>.
 
 [^123]: <a class="popup-ref" href="../ref/cibrario-economia-politica.html">Cibrario, Economia Politica del Medio Evo, vol. ii. p. 247 (2nd ed.).</a> This tendency was turned to ridicule by Ulrich von Hutten in a very witty but very profane adaptation of the Fables of Ovid to the Christian history (Epistolæ Obscurorum Virorum [London, 1689], pp. 103-107), and also by Rabelais.
 
