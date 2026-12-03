@@ -1136,4 +1136,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="baxter-certainty-world-of-spirits.html">Baxter, <em>The Certainty of the World of Spirits</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Baxter’s 1691 casebook of apparitions: Melanchthon on an illiterate woman who spoke Greek when possessed, and a girl who ate money made from hairs.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="whewell-history-of-scientific-ideas.html">Whewell, <em>History of Scientific Ideas</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Whewell (1858) on why the new science of morphology leaves the argument from design untouched: “our Morphology cannot prejudice our Teleology”.</div>
+</li>
 </ul>
