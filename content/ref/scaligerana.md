@@ -9,8 +9,8 @@ back_link:
 meta_rows:
   - ["Author", "Table talk of <a href=\"https://en.wikipedia.org/wiki/Joseph_Justus_Scaliger\">Joseph Justus Scaliger</a>, recorded by others; Lecky says by “an intimate friend who lived in his house”."]
   - ["Edition used", "<em>Scaligerana, ou bons mots, rencontres agréables, et remarques judicieuses et sçavantes de J. Scaliger</em> (1695, per the archive.org record; title page not read): Internet Archive <a href=\"https://archive.org/details/scaligeranaoubo00cologoog\">scaligeranaoubo00cologoog</a> (a Google scan); art. “Heretici”, p. 189 = <a href=\"https://archive.org/details/scaligeranaoubo00cologoog/page/n201/mode/2up\">n201</a>. Lecky names no edition; his quotation reads “environ seize ans” where this one prints “16”, so his edition may be another."]
-  - ["Cited in", "Rationalism, vol. I, ch. III, <a href=\"../rationalism/vol1-ch3.html#fn153\">note 153</a> (“Art. <i>Heretici</i>”)."]
-  - ["Status", "p. 189 read on the page image and transcribed. Lecky’s other references in the note (art. <i>Sorciers</i>; Cousin on Vanini) are not checked."]
+  - ["Cited in", "Rationalism, vol. I, ch. III, <a href=\"../rationalism/vol1-ch3.html#fn153\">note 153</a> (“Art. <i>Heretici</i>”); vol. II, ch. V, <a href=\"../rationalism/vol2-ch5.html#fn108\">note 108</a> (“art. Hottomannus”), from the Cologne edition of 1667: Internet Archive <a href=\"https://archive.org/details/bub_gb_RFwBAAAAMAAJ\">bub_gb_RFwBAAAAMAAJ</a> (a Google scan), p. 115 = <a href=\"https://archive.org/details/bub_gb_RFwBAAAAMAAJ/page/n138/mode/2up\">n138</a>."]
+  - ["Status", "p. 189 (1695) and p. 115 (1667) read on the page images and transcribed. Lecky’s other references in the note (art. <i>Sorciers</i>; Cousin on Vanini) are not checked."]
 abstract: |
   <p>Lecky uses Scaliger’s memory as evidence that “the use of the <i>slow</i> fire in burning heretics was in many districts habitual”: at about sixteen Scaliger saw a Jacobin friar, “who used to stop the mouths of the Papists”, degraded and burnt “à petit feu”, hung by the armpits with wet ropes near the gallows over the fire, “so that he was half consumed before he was dead.” The article says so, word for word, apart from the number.</p>
   <p>What Lecky leaves out is the rest of the same article, which points the other way about Rome. The first man burnt at Rome for heresy, Cujas told Scaliger, was burnt “for little enough”; but “since the canons of Trent, no one is burnt alive at Rome”, and the present pope, Clement VIII, “does not persecute, and puts no one to death for religion”. He forgave some Frenchmen who had spoken rashly, and said it was wrong to call him Antichrist, since he persecuted no Christians.</p>
@@ -29,4 +29,19 @@ abstract: |
 </div>
 </div>
 <p>The article goes on (p. 190, read on the image) about the Capuchin who had come to Geneva to dispute with the heretics, was dealt with by Beza, Perrot and Goulart and won over, then returned to Rome, took the habit again, and was condemned by the pope himself; and about an Englishman who snatched the Host from a priest in St Peter’s.</p>
+</section>
+
+<section id="hotomanni" class="passage">
+<h2>“Franco-Gallia est bonne, j’y ay aidé” (art. Hotomanni)</h2>
+<p class="passage-source">French and Latin: <em>Scaligerana</em> (Cologne, 1667), p. 115, <a href="https://archive.org/details/bub_gb_RFwBAAAAMAAJ/page/n138/mode/2up">scan n138</a>, art. “Hotomanni”. Lecky calls it “art. Hottomannus”.</p>
+<figure class="facsimile"><a href="../assets/img/ref/scaligerana-1667-p115-hotomanni.jpg"><img src="../assets/img/ref/scaligerana-1667-p115-hotomanni.jpg" alt="Printed page: “Hotomanni Franco-Gallia est bonne, j’y ay aidé; il y a au Catalogue brutum fulmen …”" loading="lazy"></a><figcaption><em>Scaligerana</em> (Cologne, 1667), p. 115. <span class="credit">Scan: Internet Archive · public domain</span></figcaption></figure>
+<div class="parallel">
+<div class="original" lang="fr">
+<p><span class="cited-passage">Hotomanni Franco-Gallia est bonne, j’y ay aidé;</span> il y a au Catalogue brutum fulmen, s’il est de Geneve, volo, s’il est de cette ville, ne emas. Fulmen brutum liber mihi donatus ab ipso Hotomanno, est præclarus liber, multa bona dicit, sed multa addita sunt in editione Leydensi; præstat Genevensis.</p>
+</div>
+<div class="rendering">
+<p>Hotman’s <em>Franco-Gallia</em> is good; I helped with it. There is a <em>Brutum fulmen</em> in the catalogue: if it is the Geneva one, I want it; if it is from this town, don’t buy it. The <em>Brutum fulmen</em>, a book given me by Hotman himself, is an excellent book, says many good things, but much has been added in the Leiden edition; the Geneva one is better.</p>
+</div>
+</div>
+<p class="editorial-note">Translation: this edition’s draft. Scaliger’s table talk mixes French and Latin, as here.</p>
 </section>

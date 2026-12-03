@@ -1041,7 +1041,7 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-desc">Interest “cannot be regulated by Law”, yet a stated rate is needed to protect “young Men, and those in want” from “Money Jobbers” (London 1692), pp. 101–102. Cited in vol. II, ch. VI, note 58.</div>
 </li>
 <li>
-<div class="work-title"><a class="popup-ref" href="scaligerana.html"><em>Scaligerana</em></a><span class="work-status">1 passage</span></div>
+<div class="work-title"><a class="popup-ref" href="scaligerana.html"><em>Scaligerana</em></a><span class="work-status">2 passages</span></div>
 <div class="work-desc">Scaliger saw a Jacobin burnt over a slow fire in Guienne, “half consumed before he was dead”; in the same article, no one burnt alive at Rome since Trent, and Clement VIII “does not persecute” (1695), p. 189. Quoted in vol. I, ch. III, note 153.</div>
 </li>
 <li>
