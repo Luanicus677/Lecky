@@ -1120,4 +1120,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="smollett-humphry-clinker.html">Smollett, <em>Humphry Clinker</em></a><span class="work-status">2 passages</span></div>
 <div class="work-desc">Matthew Bramble on York Minster’s spire (“a criminal impaled”) and Durham (“a huge gloomy pile”). Lecky’s example of eighteenth-century contempt for Gothic.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="cosmas-topographia-christiana.html">Cosmas Indicopleustes, <em>Topographia Christiana</em></a><span class="work-status">4 passages</span></div>
+<div class="work-desc">The sixth-century proof from Scripture that the world is a flat, oblong room under a vaulted heaven glued to the earth; with Montfaucon’s note that the key verses come from the Septuagint. Lecky’s edition.</div>
+</li>
 </ul>
