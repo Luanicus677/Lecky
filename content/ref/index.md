@@ -1148,4 +1148,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="sabatier-legislation-femmes-publiques.html">Sabatier, <em>Histoire de la législation sur les femmes publiques</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Paris, 1828: how Venice’s Council of Ten banished the courtesans and had to bring them back.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="sale-koran-preliminary-discourse.html">Sale, <em>Preliminary Discourse</em> to the Koran</a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Sale’s defence of Mohammed against the charge of sensuality: polygamy was already lawful in Arabia.</div>
+</li>
 </ul>
