@@ -764,6 +764,16 @@ Notes for continuing:
 - Bouterwek, Spanish Lit. 1823 vol. I `historyspanisha01boutgoog`: p. 128 = n156, p. 129 = n157.
 - Grotius, Epistolae 1687 `bub_gb_7cDeih1PbMkC`: letter to Cordesius on Bodin (vol1-ch1 n164) not yet located on an image.
 
+## Scheduled run 3 Dec 2026 14:27 UTC: scan ids and offsets
+- Wade, Middle and Working Classes 1833 `historymiddlean00wadegoog`: p. 15 = n43, p. 16 = n44.
+- Jacob, Recueil de farces 1859 `recueildefarcess00jacouoft`: Aveugle half-title n256, p. 211 = n258, p. 215 = n260, p. 216 = n261, p. 222 = n267 (page_numbers.json off by 11).
+- Colomb de Batines, Bibliografia 1852 `bibliografiadell00colouoft`: p. 13 = n16, p. 42 = n45 (page_numbers.json wrong).
+- Chevalier/Cobden, Fall in the Value of Gold 1859 `onprobablefallin00chev`: preface p. vii = n10; Chevalier's ch. IV "parachute" at djvu line ~3013 (image not located).
+- Périn, Richesse 1861 vol. I `delarichessedans01pruoft`: preface p. vii = n12, p. viii = n13 (faint scan; autocontrast).
+- Anderson, Origin of Commerce 1764 vol. I `historicalchrono01ande`: image = page + 59 for pp. 117-304 (p. 117 = n176, 144 = n203, 179 = n238, 193 = n252, 304 = n363); a second run of page numbers exists (n96 = "p. 36", A.D. 808). Vol. II = `historicalchrono02ande`. Bells/Paulinus (vol1-ch3 n81) at vol. I djvu line 7179.
+- Janet, Matérialisme contemporain 1864 `lematrialismeco00jane`: p. 19 = n34.
+- Leroy, Études sur les mystères 1837 `tudessurlesmyst01unkngoog`: p. 5 = n40, p. 6 = n41, p. 42 = n79.
+
 ## Engagement layer (24 Nov 2026; owner asked for a site that leads to long reading)
 
 - build.py builds, from the footnote links (`NOTE_REFS`: (chapter stem, note) -> source slugs) and `REFMETA` (title, plain-English

@@ -647,7 +647,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^115]: <a class="popup-ref" href="../ref/mackay-progress-of-the-intellect.html#sacred-drama">Mackay's Religious Developement of the Greeks and Hebrews, vol. ii. pp. 286-297.</a> Besides the drama, it is probable that the gladiatorial spectacles (which are of Etruscan origin) were originally religious. They seem at first to have been celebrated at the graves, and in honour of the dead.
 
-[^116]: See Villemain, Moyen Age; Martonne, Piete du Moyen Age; Leroy, Etudes sur les Mysteres, p. 41.
+[^116]: See Villemain, *Moyen Age*; Martonne, *Piété du Moyen Age*; <a class="popup-ref" href="../ref/leroy-etudes-sur-les-mysteres.html#hroswitha">Leroy, *Études sur les Mystères*, p. 41</a>.
 
 [^117]: Concina, who published his work, De Spectaculis, in 1752, at the <a class="popup-ref" href="../ref/concina-adversus-usuram-de-spectaculis.html#hortante">request of Benedict XIV.</a>, mentions that the custom still continued in some monasteries; and he <a class="popup-ref" href="../ref/concina-adversus-usuram-de-spectaculis.html#regulares">devoted a dissertation</a> to proving that monks who laid aside their ecclesiastical dress to personate laymen were guilty of mortal sin.
 

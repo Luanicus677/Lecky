@@ -329,3 +329,40 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - Questions for the owner: (1) still open: should digit slips and misread words in Lecky's quotations go on as-printed.md
   (e.g. Cosmas "quod" for "quoque")? (2) notes/worker-prompt.md is still not installed as the scheduled task's prompt.
   (The Montfaucon question from the last run is answered: the upload works.)
+
+## 2026-12-03 14:27–14:55 UTC (scheduled run, fired early by the owner)
+- Started hunts round 5 in the background at the start; submitted (msgbatch_01KkLJiLMA7LRLQkpQ9KDFFk, 34 requests),
+  collected ($1.39) and merged within the run.
+- Worked vol. II ch. VI (lowest linked share). New source pages, every passage read on the page image:
+  - wade-middle-and-working-classes (1833 pp. 15–16; n87).
+  - jacob-recueil-de-farces (1859 pp. 211, 215–216; n126). Curiosity: beggars cured by St Martin against their will.
+  - colomb-de-batines-bibliografia-rappresentazioni (1852 p. 13; n122, the Bibliografia; Roscoe not done).
+  - chevalier-probable-fall-in-the-value-of-gold (Cobden's preface p. vii; n156).
+  - perin-richesse-societes-chretiennes (1861 preface p. vii; n186).
+  - anderson-origin-of-commerce (1764 vol. I pp. 117, 144, 179, 193, 304; n50, n84, n86, n91). Lecky's pages match.
+  - janet-materialisme-contemporain (1864 pp. 18–19; n189).
+  - leroy-etudes-sur-les-mysteres (1837 pp. 5–6; n116, Leroy only).
+  12 notes linked.
+- Transcription fixes checked on Lecky's pages: n126 "La Moralite de VAveugle" -> "*La Moralité de l'Aveugle et du Boiteux*";
+  n122 "SecoliXV." -> "Secoli XV."; n156 final comma -> full stop (the note really ends "is the principal."); n116 accents
+  restored ("*Piété du Moyen Age*", "*Études sur les Mystères*").
+- As printed: "Chevallier" for Chevalier (n156) added to as-printed.md (Spellings) with the line image. "Le Materialisme
+  Contemporaine" (n189) is also as printed; not added to as-printed.md.
+- Findings (sources page entries added):
+  - Bruges 1301 (n86): Anderson's queen is "out of all Patience", not in tears, and says "above 600 more Queens in this City";
+    Lecky's quotation is his own paraphrase.
+  - "Eight laws against French fashions" (n84): Anderson p. 193 has eight sumptuary laws of 1363 against luxury by rank
+    (food, cloth prices); the French fashions are on p. 179 (1348). Lecky has merged two pages.
+  - Leroy "p. 41" (n116): in the 1837 edition the Hroswitha passage is on pp. 4–6; p. 41 is about the Puy of Valenciennes.
+- Not finished:
+  - vol1-ch3 n81 (bells invented by Paulinus of Nola): in the 1764 Anderson the passage is in VOL. I (djvu line 7179,
+    "Pancirollus says, that about the Year 400, Bells were invented by Paulinus"), not vol. ii p. 36 as Lecky says; the
+    scan has two runs of page numbers (leaf 96 = p. 36 of a later run, A.D. 808), image not located.
+  - vol2-ch6 n84's Scottish part ("Ibid. vol. iii. pp. 280-281") and its text ("should i be abuilzied", "See, too, p. 179,
+    More than a century") look garbled by OCR; not checked on Lecky's page.
+- API this run: $1.39 (batch round 5) plus round 4 collected last run; all time $20.01. Muse not used.
+- Linkcheck: 0 broken links.
+- ALL: 674/850 linked; 108 unlinked notes cite a work
+- Queue: Counter({'todo': 80, 'skip': 70, 'done': 46, 'hunted': 26})
+- Questions for the owner: (1) still open: should slips inside Lecky's quotations go on as-printed.md? (2) worker-prompt.md
+  still not installed. (3) This run was fired early at your request; the regular 14:43 run (Dublin) may follow straight after.
