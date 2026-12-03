@@ -659,7 +659,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^121]: The Feast of Fools and the Feast of Asses are said to have originated (though probably under other names) in the Greek Church about 990. (Malone's Hist. of English Stage, p. 9.) La Mère Sotte, in France, originated, or at least became popular, during the quarrel between the King of France and the Pope, at the beginning of the tenth century. (Monteil, Hist. des Français des Diverses États, tom. iii. p. 342, ed. 1853.) 
 
-[^122]: Bibliografia delle Antiche Rappresentazioni Italiane Sacre e Profane stampate nei SecoliXV. e XVI., dal Colomb de Batines (Firenze, 1852). One of these mysteries, the S. Giovanni e Paolo, was written by Lorenzo de' Medici himself (Roscoe, Lorenzo de' Medici, ch. v.).
+[^122]: <a class="popup-ref" href="../ref/colomb-de-batines-bibliografia-rappresentazioni.html#lorenzo">Bibliografia delle Antiche Rappresentazioni Italiane Sacre e Profane stampate nei Secoli XV. e XVI., dal Colomb de Batines (Firenze, 1852)</a>. One of these mysteries, the S. Giovanni e Paolo, was written by Lorenzo de' Medici himself (Roscoe, Lorenzo de' Medici, ch. v.).
 
 [^123]: <a class="popup-ref" href="../ref/riccoboni-histoire-du-theatre-italien.html#cecchini">Riccoboni, tom. i. p. 89</a>. One of the most famous of the early harlequins was Cecchino, who is also celebrated for having published at Venice, in 1621, perhaps the first defence of the theatre that had appeared. He was ennobled by the Emperor of Germany.
 
