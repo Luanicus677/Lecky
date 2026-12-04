@@ -1244,4 +1244,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="lavigerie-ecole-chretienne-dedesse.html">Lavigerie, <em>École chrétienne d’Édesse</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Lavigerie’s 1850 thesis: the Fathers rejected Aristotle; the heretics, said Irenaeus, worshipped him beside Christ.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="biographie-universelle.html"><em>Biographie universelle</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Michaud’s great dictionary of lives: St Fulgentius born “about 463 (others say 467)”.</div>
+</li>
 </ul>
