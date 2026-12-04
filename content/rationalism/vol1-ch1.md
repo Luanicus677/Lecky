@@ -659,7 +659,7 @@ It is impossible to leave the history of witchcraft without reflecting how vast 
 
 [^116]: The report of this trial is reprinted in <a class="popup-ref" href="../ref/collection-rare-curious-tracts-witchcraft.html#bury-1664">A Collection of Rare and Curious Tracts relating to Witchcraft (London, 1838)</a>.
 
-[^117]: Biographie Universelle — an article which is also in the Encyclopedia Britannica.
+[^117]: <a class="popup-ref" href="../ref/biographie-universelle.html#glanvill">Biographie Universelle</a> — an article which is also in the Encyclopedia Britannica.
 
 [^118]: There is a good review of this book in <a class="popup-ref" href="../ref/hallam-literature-and-constitutional-history.html#glanvil-scepsis">Hallam's Hist. of Lit.</a>, vol. iii. pp. 358-362. It is, I think, by far the best thing Glanvil wrote, and he evidently took extraordinary pains in bringing it to perfection. It first appeared as a short essay; it was then expanded into a regular treatise; and still later, recast and published anew under the title of 'Scepsis Scientifica.' This last edition is extremely rare, the greater part of the impression having, it is said (I do not know on what authority) been destroyed in the fire of London. It was answered by Thomas White, a once famous Roman Catholic controversialist. I cannot but think that Paley was acquainted with the works of Glanvil, for their mode of treating many subjects is strikingly similar. Paley's watch simile is fully developed by Glanvil, in chap. v.
 
