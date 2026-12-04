@@ -617,7 +617,7 @@ It is impossible to leave the history of witchcraft without reflecting how vast 
 
 [^95]: Ibid. p. 220.
 
-[^96]: Recherche de la Vérité, liv. ii. p. 3, c. 6.
+[^96]: <a class="popup-ref" href="../ref/malebranche-recherche-de-la-verite.html#sorciers">Recherche de la Vérité, liv. ii. p. 3, c. 6</a>.
 
 [^97]: He said: <span class="foreign" lang="fr">'Tous les pères de l'Eglise sans exception crurent au pouvoir de la magie. L'Eglise condamna toujours la magie, mais elle y crut toujours. Elle n'excommunia point les sorciers comme des fous, qui étaient trompés, mais comme des hommes qui étaient réellement en commerce avec les diables.'</span><span class="translation editorial" lang="en">[All the Fathers of the Church without exception believed in the power of magic. The Church always condemned magic, but it always believed in it. It excommunicated sorcerers not as madmen who were deceived, but as men who were really in league with devils.]</span> (Dict. Phil. art. Superstition.) This I believe to be quite true, but it was a striking sign of the times, that an opponent of magic could say so, without ruining his cause.
 
