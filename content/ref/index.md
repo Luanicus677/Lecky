@@ -1145,7 +1145,7 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-desc">The famous paradox: the law of Moses must be divine because it says nothing of rewards and punishments after death.</div>
 </li>
 <li>
-<div class="work-title"><a class="popup-ref" href="sabatier-legislation-femmes-publiques.html">Sabatier, <em>Histoire de la législation sur les femmes publiques</em></a><span class="work-status">1 passage</span></div>
+<div class="work-title"><a class="popup-ref" href="sabatier-legislation-femmes-publiques.html">Sabatier, <em>Histoire de la législation sur les femmes publiques</em></a><span class="work-status">2 passages</span></div>
 <div class="work-desc">Paris, 1828: how Venice’s Council of Ten banished the courtesans and had to bring them back.</div>
 </li>
 <li>
