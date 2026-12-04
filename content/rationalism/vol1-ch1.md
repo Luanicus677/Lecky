@@ -491,7 +491,7 @@ It is impossible to leave the history of witchcraft without reflecting how vast 
 
 [^33]: Maury, pp. 118, 119. <a class="popup-ref" href="../ref/maury-la-magie-et-lastrologie.html#valentinien-118">source page</a>
 
-[^34]: Ammianus Marcellinus, lib. xxix. c. 1, 2.
+[^34]: <a class="popup-ref" href="../ref/ammianus-marcellinus-roman-history.html#festus">Ammianus Marcellinus, lib. xxix. c. 1, 2</a>.
 
 [^35]: Many hundreds of these superstitions are examined by <a class="popup-ref" href="../ref/thiers-traite-des-superstitions.html">Thiers</a>. A great number also are given in <a class="popup-ref" href="../ref/scot-discovery-of-witchcraft.html">Scott's Discovery of Witchcraft</a>.
 

@@ -1232,4 +1232,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="malebranche-recherche-de-la-verite.html">Malebranche, <em>De la recherche de la vérité</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Witches multiply where they are burnt; “true sorcerers deserve death” all the same.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="ammianus-marcellinus-roman-history.html">Ammianus Marcellinus, <em>Roman History</em>, book XXIX</a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Trials for magic under Valens: an old woman executed for charming away fevers, a youth beheaded for reciting vowels.</div>
+</li>
 </ul>
