@@ -906,3 +906,11 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
   Playwright's auto-scroll otherwise fires just after the hover.
 - Wikipedia's API sometimes rate-limits this cloud machine (HTTP 429); that is not a site bug.
 - Commit to `main` and push (`git push -u origin main`). Pages redeploys in about a minute.
+
+### 4 Dec 2026 (scheduled run 14:43)
+- Chillingworth, Works 1742: printed p = image n − 21 (p. 355 = n376; pp. 369–370 = n390–n391).
+- Edwards, Original Sin in `greatchristiando00edwa`: p. 136 = n159.
+- Lavigerie, Essai historique sur l'école chrétienne d'Édesse (`essaihistoriques00laviuoft`): image = page + 13.
+- Biographie universelle (Michaud): vol. XVI `biographieuniver16michuoft` p. 162 = n173; vol. XXXV `biographieuniver35michuoft`
+  pp. 318–319 = n329–n330; vol. XVII `biographieuniam17mich` p. 490 = n501.
+- Berkeley, Querist 1735 Part I: query 291 = Popish Recusants; the Dublin-admission query (Lecky vol2-ch5 n21) not in Part I.

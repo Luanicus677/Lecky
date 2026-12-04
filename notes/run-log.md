@@ -428,3 +428,26 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
   The API hunt pipeline has run dry; runs now work from `coverage.py --todo` by hand. (2) Slips inside Lecky's quotations and
   figures go on as-printed.md: new section "Inside his quotations and figures" (Cosmas, Smollett, Milton, Montalembert,
   Babbage, Fromondus). (3) notes/worker-prompt.md (revised for 1 and 2) is now INSTALLED as the scheduled task's prompt.
+
+## 2026-12-04 14:43–15:01 UTC (scheduled run)
+- No batches to collect; no owner uploads. Queue `next` empty of usable items (pipeline dry), so worked from `coverage.py --todo`.
+- Pages added or extended:
+  - chillingworth-religion-of-protestants #unbaptised-infants (1742 Works pp. 369–370; vol1-ch4 n18). Lecky condenses
+    Chillingworth's wording.
+  - edwards-original-sin (1758 text in `greatchristiando00edwa` p. 136; n14).
+  - lavigerie-ecole-chretienne-dedesse (`essaihistoriques00laviuoft` pp. 101–102; n24).
+  - biographie-universelle #fulgence (vol. XVI p. 162), #pomponace (vol. XXXV pp. 318–319), #glanvill (vol. XVII p. 490):
+    notes n7, n15 and vol1-ch1 n117. Findings: Fulgentius born 463 (others 467; sources entry added); Pomponatius's death
+    date differs between sources (1524/1526); Lecky's Glanvill quotation is his rendering of the French article.
+  6 notes linked.
+- Looked at, not linked:
+  - vol1-ch4 n5, n6 Jerome: numbering of the cited letters uncertain; left.
+  - vol2-ch5 n21 Berkeley Querist "No. 291, 1735": in the 1735 Part I scan (`bim_eighteenth-century_the-querist-containing-_berkeley-george_1735`)
+    query 291 is about "Popish Recusants"; the college queries (186–191) do not contain the proposal to admit Catholics without
+    chapel or divinity lectures, nor the Paris Jesuits. Probably in Part II/III (1736–37) or the 1750 renumbered edition. Route:
+    find a 1750/1752 Querist scan.
+- API spend this run: $0 (build_hunts writes 0 jobs; 28 works exhausted, listed in owner-pdf-list).
+- Linkcheck: 0 broken links.
+- ALL: 695/850 linked; 87 unlinked notes cite a work
+- Queue: Counter({'todo': 74, 'skip': 67, 'done': 66, 'hunted': 15})
+- Questions for the owner: none new. Note: the API hunt pipeline is dry; each run now links ~5–7 notes by hand.
