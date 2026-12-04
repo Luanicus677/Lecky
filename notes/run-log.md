@@ -420,3 +420,11 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - Questions for the owner: (1) build_hunts re-picks the same unfound notes each round: should hunts stop for notes already
   hunted twice, or should I change the tool to skip them? (2) still open: slips inside Lecky's quotations on as-printed.md?
   (3) worker-prompt.md not installed.
+
+## 2026-12-04 (owner session, not a scheduled run)
+- Owner decisions: (1) hunts stop after two empty tries: tools/build_hunts.py now skips any work whose last two hunts found
+  nothing and prints it as "exhausted" (`--force`/`--ids` override). A dry run of round 7 now writes 0 jobs: every unlinked
+  note with an online scan is either exhausted (28 works, listed in notes/owner-pdf-list.md) or has no usable text (37).
+  The API hunt pipeline has run dry; runs now work from `coverage.py --todo` by hand. (2) Slips inside Lecky's quotations and
+  figures go on as-printed.md: new section "Inside his quotations and figures" (Cosmas, Smollett, Milton, Montalembert,
+  Babbage, Fromondus). (3) notes/worker-prompt.md (revised for 1 and 2) is now INSTALLED as the scheduled task's prompt.

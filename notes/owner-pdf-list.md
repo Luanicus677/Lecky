@@ -64,6 +64,39 @@ English Peasantry* (vol2-ch6 n8) · Warden, *On ... Consular Establishments* (vo
 Hopkinson, *A Display of Popish Practices, or Patched Pelagianism* (1578; vol1-ch4 n33) · Sessa, *Tractatus de
 Judaeis* (vol2-ch6 n67) · Augustine's letters in a pre-Maurist edition (vol1-ch4 n6).
 
+## Exhausted by API hunts (4 Dec 2026)
+
+Two hunts each found nothing in the scan on archive.org (wrong edition, wrong volume, or poor OCR). A better copy, or the right volume, would unlock them; otherwise they need a search by hand.
+
+- vol1-ch1#13 Johann Gottfried Herder, Ideen zur Philosophie der Geschichte der Menschheit
+- vol2-ch6#108 August Neander, General History of the Christian Religion and Church
+- vol2-ch6#121 Amans-Alexis Monteil, Histoire des Français des divers états
+- vol1-ch1#18 Tertullian, De cultu feminarum
+- vol1-ch1#90 Michel de Montaigne, Essais, livre III, chap. 11 (Des boiteux)
+- vol1-ch2#17 David Friedrich Strauss, Das Leben Jesu, kritisch bearbeitet
+- vol1-ch3#39 Natalis Alexander (Noël Alexandre), Historia ecclesiastica Veteris Novique Testamenti
+- vol1-ch3#54 Johann Joachim Winckelmann, Geschichte der Kunst des Alterthums
+- vol1-ch4#15 Jacques Matter, Histoire des doctrines morales et politiques des trois derni
+- vol1-ch4#15 Pierre Bayle, Réponse aux questions d'un provincial
+- vol1-ch4#15 Gottfried Wilhelm Leibniz, Discours de la conformité de la foi avec la raison (Essais d
+- vol1-ch4#15 Félicité de Lamennais, Essai sur l'indifférence en matière de religion
+- vol2-ch4#80 Henry Grattan, The Speeches of the Right Honourable Henry Grattan
+- vol2-ch5#1 Karl Otfried Müller, Manuel d'archéologie de l'art (tr. Nicard)
+- vol2-ch5#16 Julian the Emperor, Epistulae (Ep. 42, rescript on Christian teachers)
+- vol2-ch6#101 Johannes Meursius, De luxu Romanorum (in Graevius, Thesaurus Antiquitatum Roman
+- vol2-ch6#102 Arthur Murphy, The Life of David Garrick
+- vol2-ch6#12 George Grote, A History of Greece
+- vol2-ch6#138 Friedrich Bouterwek, History of Spanish and Portuguese Literature
+- vol2-ch6#166 William John Fitzpatrick, The Life, Times, and Correspondence of the Right Rev. Dr. Do
+- vol2-ch6#38 Jacques-Bénigne Bossuet, Seconde instruction sur les passages particuliers de la vers
+- vol2-ch6#99 Sharon Turner, The History of England during the Middle Ages
+- vol1-ch1#31 Gregory of Nazianzus, Oratio IV (Contra Julianum I)
+- vol1-ch1#62 Martin Luther, Colloquia mensalia (Tischreden)
+- vol1-ch1#95 ?, ? (same as preceding note 94; possibly Garinet, Histoire de
+- vol1-ch3#81 Adam Anderson, An Historical and Chronological Deduction of the Origin of C
+- vol2-ch4#36 René François Rohrbacher, Histoire universelle de l'Église catholique
+- vol2-ch6#181 Philo of Alexandria, De vita contemplativa
+
 ## Owner uploads
 
 (add archive.org addresses here)

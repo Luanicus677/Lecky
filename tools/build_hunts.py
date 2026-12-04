@@ -9,10 +9,12 @@ dollars for a whole book.
 
 Usage:
   python3 tools/build_hunts.py --books DIR --out jobs.jsonl [--context ctx.json] [--ids vol1-ch1#61,...]
-     [--max-chars 40000] [--round 1]
+     [--max-chars 40000] [--round 1] [--force]
 DIR holds <archive-id>.txt files (the _djvu.txt OCR); missing ones are downloaded into it (default cache/books,
 which is git-ignored). --context is a JSON map id -> {"before": text before the
 note marker, "note": note text}; by default it is read from the chapter files. Notes whose book file is missing are listed on stderr and skipped.
+A work whose last two hunts both found nothing ("no", or a failed request) is not hunted again: it is listed on
+stderr as "exhausted" for the owner's list. --force (or --ids) hunts it anyway, e.g. after a better scan is found.
 """
 import argparse
 import json
@@ -138,11 +140,12 @@ def main():
     ap.add_argument("--ids")
     ap.add_argument("--max-chars", type=int, default=40000)
     ap.add_argument("--round", type=int, default=1)
+    ap.add_argument("--force", action="store_true", help="also hunt works whose last two hunts found nothing")
     a = ap.parse_args()
     queue = json.loads((ROOT / "data" / "link-queue.json").read_text(encoding="utf-8"))["notes"]
     ctxs = json.loads(Path(a.context).read_text(encoding="utf-8")) if a.context else chapter_context()
     want = set(a.ids.split(",")) if a.ids else None
-    n = skipped = 0
+    n = skipped = exhausted = 0
     with open(a.out, "w", encoding="utf-8") as out:
         for note in queue:
             if note["state"] != "todo" or (want and note["id"] not in want):
@@ -150,6 +153,13 @@ def main():
             ctx = ctxs.get(note["id"], {})
             for k, w in enumerate(note["works"]):
                 if w.get("status") != "online" or not w.get("ids"):
+                    continue
+                last2 = (w.get("hunts") or [])[-2:]
+                if (len(last2) == 2 and not a.force and not want
+                        and all(h.get("found") not in ("yes", "partial") for h in last2)):
+                    exhausted += 1
+                    print(f"exhausted (two empty hunts): {note['id']} {w.get('author', '')}, {w.get('title', '')[:60]}",
+                          file=sys.stderr)
                     continue
                 book = fetch(w["ids"][0], a.books)
                 if not book:
@@ -173,7 +183,7 @@ def main():
                                       "meta": {"note": note["id"], "work": k, "archive_id": w["ids"][0],
                                                "round": a.round, "blocks": nb}}, ensure_ascii=False) + "\n")
                 n += 1
-    print(f"{n} jobs written to {a.out}; {skipped} skipped", file=sys.stderr)
+    print(f"{n} jobs written to {a.out}; {skipped} skipped; {exhausted} exhausted (not re-hunted)", file=sys.stderr)
 
 
 if __name__ == "__main__":

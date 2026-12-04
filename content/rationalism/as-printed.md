@@ -54,6 +54,20 @@ Some of these may be the spelling of the time, or Lecky’s own, and not mistake
 
 <figure class="facsimile"><a href="https://archive.org/details/rationalismineur02leckuoft/page/n66/mode/2up"><img src="../assets/img/rationalism/slips/so-so.jpg" alt="Printed lines reading “He assailed it not so so much by any train of arguments”" loading="lazy"></a><figcaption>“Not so so much”: a word set twice, vol. II, p. 51, on Castellio’s attack on predestination. <span class="credit">Scan: Internet Archive · public domain</span></figcaption></figure>
 
+
+## Inside his quotations and figures
+
+Where Lecky quotes or counts from a source and the 1865 page differs from that source, the text here keeps Lecky’s reading. Each was checked on Lecky’s page and on a scan of the source; the source page shows both readings side by side.
+
+- “id nos *quod* fatemur gnari, scilicet Scripturæ divinæ credendum” for Montfaucon’s “id nos *quoque* fatemur, gnari scilicet … credendum *esse*” (vol. I, ch. III, [note 98](vol1-ch3.html#fn98)). [Cosmas](../ref/cosmas-topographia-christiana.html#vault)
+- “that the external appearance of an old cathedral cannot *but be* displeasing” for Smollett’s “cannot *be but* displeasing” (vol. I, ch. III, [note 83](vol1-ch3.html#fn83)). [Smollett](../ref/smollett-humphry-clinker.html#york)
+- “Mortals! *who* would follow me” for Milton’s “Mortals *that* would follow me” (vol. II, ch. V, [note 122](vol2-ch5.html#fn122)). [Milton](../ref/milton-comus.html#closing-lines)
+- “No less than *184* monasteries … more than *two millions* of florins” for Montalembert’s 124 monasteries and “more than two hundred millions” (vol. II, ch. VI, [note 183](vol2-ch6.html#fn183)). [Montalembert](../ref/montalembert-moines-doccident.html#joseph-ii-cxcix)
+- “that of the great towns, *123* per cent.” for Babbage’s 132 per cent (vol. II, ch. VI, [note 176](vol2-ch6.html#fn176)). [Babbage](../ref/babbage-economy-of-machinery.html#table-p5)
+- “censuit dictos *hic* Copernicum” for Fromondus’s “dictos *Nic.* Copernicum” (vol. I, ch. III, [note 101](vol1-ch3.html#fn101)). [Fromondus](../ref/fromondus-ant-aristarchus.html#decretum-1616)
+
+Whether each is Lecky’s slip, his printer’s, or the reading of an edition he used is not known; the larger disagreements are discussed on [Lecky and his sources](lecky-and-his-sources.html).
+
 ## Others left as printed
 
 Not pictured: “Letters sur les Spectacles” for <i>Lettres</i> (vol. II, ch. VI, note 149; note 140 prints “Lettres”); “Littêrature du Midi” with a circumflex (ch. VI, note 130); in Rios’s French, as Lecky prints it, “cette horrible carnage” and “au merveilleux résultats” (note 74); “interpretetion” and “one the most common” (vol. I, ch. III); “it all difficult”, “Protestanism” (ch. II); “Voltarian”, “Lammenais”, “deepseated”; “his named erased from the list of advocates” (vol. II, p. 350); “Tertullian and other of the Fathers” (vol. II, ch. V); “the Marshes” in a list of Italian regions, where the Marches seem to be meant (vol. II, p. 121); “the Starchamber” (p. 129) and “a crime of the deepest die” (p. 181), probably spellings of the time; a quotation from “a great modern historian” that opens but never closes (vol. II, p. 50, at “that ever took place”); “the fable of the ancient” for the ancients (vol. II, p. 101); “presenting a cup to all who enter in which diffuses through every vein a poison” (p. 101); “upon which I may delay for a moment” (vol. I, p. 240); “ch, xv.” with a comma (vol. II, p. 243); “comme elle s’exercise” for <i>s’exerce</i>, in the Sorbonne’s decision on actors (vol. II, p. 347, note); a bracket that never closes after “tom. i. p. 113” and a quotation mark that never closes after “Curious Tracts on Witchcraft” (vol. I, ch. I, notes). In the decree of 1616, “censuit dictos hic Copernicum” for Fromondus’s “dictos <i>Nic.</i> Copernicum” (vol. I, p. 300, note; <a class="popup-ref" href="../ref/fromondus-ant-aristarchus.html#decretum-1616">Fromondus</a>).

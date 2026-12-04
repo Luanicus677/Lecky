@@ -20,6 +20,8 @@ offsets, findings, and the DEAD ENDS list; grep it for an author before searchin
 - Lecky's text is never corrected. OCR errors are fixed (check on Lecky's page image: `python3 tools/lecky_line.py 1|2 out.jpg
   "words"`); Lecky's own slips are left as printed and recorded on `content/rationalism/as-printed.md`; his errors of fact
   are discussed on source pages and, when substantive, on `content/rationalism/lecky-and-his-sources.md`.
+  Misquoted words and wrong figures inside his quotations (checked on his page and on the source scan) also go on
+  as-printed.md, section "Inside his quotations and figures" (owner, 4 Dec 2026), with a collation table on the source page.
 - NOT slips, never normalise: "develope" and "developement" (1865 house spelling); "development" occurs 3x in vol. II as printed.
 - Never invent a citation, page number, reading, date or biographical fact. Verify on a scan, or label it unverified/"from the OCR"/
   "our identification". Facts from memory must be checked or left out.
@@ -101,6 +103,9 @@ read Gallica, HathiTrust or Google Books page images: books only there go on the
   --max-usd N` / `status` / `collect`; log in notes/api-batches.tsv, results in data/batches/. Never send a whole book:
   `tools/build_hunts.py --out jobs.jsonl` cuts each book to its best-scoring ~40k characters (books
   cached in git-ignored cache/books/). Batches cannot use the refusal fallback: re-run refused items with claude_api.py.
+  build_hunts skips any work whose last two hunts both found nothing and lists it on stderr as "exhausted" (owner,
+  4 Dec 2026); `--force` or `--ids` hunts it anyway (e.g. after a new scan). Put exhausted works on notes/owner-pdf-list.md
+  or look for them by hand; never resubmit them unchanged.
 - Work queue: `data/link-queue.json` (built 1 Dec 2026: every unlinked note, the works it cites, archive.org ids with a
   text layer, priority 1 = easy .. 4 = nothing online). `tools/link_queue.py merge | next N | done ID | retry | summary`.
   Books only the owner can fetch are in `notes/owner-pdf-list.md`; check "Owner uploads" there at the start of a run.
@@ -109,7 +114,7 @@ read Gallica, HathiTrust or Google Books page images: books only there go on the
 
 ## Scheduled runs
 A scheduled task ("Lecky footnote run", `trig_01DBy6yKKdPpcSc7xVc9DzwV`, created 28 Nov 2026) wakes the worker session
-"Lecky scheduled worker" (`session_018ENGuFD2ki7nJ1NMGhj7gy`) twice a day (02:43 and 14:43 Europe/Dublin). Each run follows its stored prompt:
+"Lecky scheduled worker" (`session_018ENGuFD2ki7nJ1NMGhj7gy`) twice a day (02:43 and 14:43 Europe/Dublin). Each run follows its stored prompt (since 4 Dec 2026 the text of notes/worker-prompt.md):
 about 45 minutes, the next batch from `tools/coverage.py --todo`, verified source pages, commits to main, an entry in
 notes/run-log.md. Since 2 Dec 2026 runs collect API batches, write up notes from `link_queue.py next`, and submit the
 next hunt batch (at most $10 per run). Unattended runs must not create or change scheduled tasks, environments or network settings, must not
