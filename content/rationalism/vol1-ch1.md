@@ -545,7 +545,7 @@ It is impossible to leave the history of witchcraft without reflecting how vast 
 
 [^60]: <a class="popup-ref" href="../ref/hecker-epidemics.html#dancers">Hecker, p. 82.</a>
 
-[^61]: Ennemoser, Hist. of Magic, vol. ii. p. 150.
+[^61]: <a class="popup-ref" href="../ref/ennemoser-history-of-magic.html#heresy-and-witchcraft">Ennemoser, Hist. of Magic, vol. ii. p. 150</a>.
 
     I may here notice, by way of illustration, two facts in the history of art. The first is, that those ghastly pictures of the dance of death, which were afterwards so popular, and which represented an imaginative bias of such a wild and morbid power, began in the fourteenth century (Peignot sur les Danses des Morts, pp. 26-31). The second is, that in this same century the bas-reliefs on cathedrals frequently represent men kneeling down before the devil, and devoting themselves to him as his servants (Martonne, Piété du Moyen Age, p. 137).
 
