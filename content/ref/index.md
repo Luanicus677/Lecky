@@ -1220,4 +1220,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="saintes-histoire-du-rationalisme.html">Saintes, <em>Histoire critique du rationalisme en Allemagne</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">1841: a German court preacher, asked if his court was Lutheran or Reformed, answers “the Prussian religion”.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="schmidt-mysticisme-allemand.html">Schmidt, <em>Études sur le mysticisme allemand</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">1847: pantheist mysticism from Amaury de Bène and Ortlieb’s Brethren of the Free Spirit to the fourteenth century.</div>
+</li>
 </ul>
