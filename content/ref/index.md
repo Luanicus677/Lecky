@@ -1236,4 +1236,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="ammianus-marcellinus-roman-history.html">Ammianus Marcellinus, <em>Roman History</em>, book XXIX</a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Trials for magic under Valens: an old woman executed for charming away fevers, a youth beheaded for reciting vowels.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="edwards-original-sin.html">Edwards, <em>Original Sin</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">1758: the slaughtered infants of Sodom and Canaan as proof that infants deserve God’s wrath.</div>
+</li>
 </ul>
