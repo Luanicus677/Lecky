@@ -1240,4 +1240,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="edwards-original-sin.html">Edwards, <em>Original Sin</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">1758: the slaughtered infants of Sodom and Canaan as proof that infants deserve God’s wrath.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="lavigerie-ecole-chretienne-dedesse.html">Lavigerie, <em>École chrétienne d’Édesse</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Lavigerie’s 1850 thesis: the Fathers rejected Aristotle; the heretics, said Irenaeus, worshipped him beside Christ.</div>
+</li>
 </ul>

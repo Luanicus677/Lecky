@@ -230,7 +230,7 @@ It was thus that the great teachers of the seventeenth century, who were themsel
 
 [^23]: Plato.
 
-[^24]: It is remarkable that Aristotle, whom the schoolmen placed almost on a level with the Fathers, owes his position entirely to the early heretics; that the introduction of his philosophy was at first invariably accompanied by an increase of heresy; and that the Fathers, with scarcely an exception, unequivocally denounced it. See much curious evidence of this in Allemand-Lavigerie, *École Chrétienne d'Édesse*. (Thèse présentée à la Faculté des Lettres de Paris, 1850.)
+[^24]: It is remarkable that Aristotle, whom the schoolmen placed almost on a level with the Fathers, owes his position entirely to the early heretics; that the introduction of his philosophy was at first invariably accompanied by an increase of heresy; and that the Fathers, with scarcely an exception, unequivocally denounced it. See much curious evidence of this in <a class="popup-ref" href="../ref/lavigerie-ecole-chretienne-dedesse.html#aristote">Allemand-Lavigerie, *École Chrétienne d'Édesse*</a>. (Thèse présentée à la Faculté des Lettres de Paris, 1850.)
 
 [^25]: <a class="popup-ref" href="../ref/middleton-free-inquiry.html#ninety-heresies">Middleton's <em>Free Enquiry</em>, Introd. p. 86.</a>
 
