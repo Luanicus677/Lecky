@@ -784,6 +784,16 @@ Notes for continuing:
 - Pamphleteer vol. 5 (1815) `sim_pamphleteer-dedicated-to-both-houses-of-parliament_1815_5`: p. 247 = n252 (Compendious Examination).
 - Parnell, Penal Laws `historyofpenalla00parnuoft`: reprint paginated 434 ff.; p. 450 = n23, p. 434 = n7.
 
+## Scheduled run 4 Dec 2026 02:43 UTC: scan ids and offsets
+- Sabatier 1828 `b29301592`: p. 103 = n108, p. 105 = n110, p. 106 = n111 (image = page + 5).
+- Rio, De l'art chrétien 1874 tome I `bub_gb_RVkb8BE6VMgC`: Introd. p. 20 = n23.
+- Saintes, Hist. critique du rationalisme 1841 `bub_gb_GoFLFzpUc78C`: p. 426 = n443, p. 436 = n453.
+- Schmidt, Mysticisme allemand 1847 `tudessurlemysti00schmgoog`: p. 4 = n12, p. 5 = n13, p. 6 = n14.
+- Ennemoser, History of Magic (Howitt) 1854 vol. II `historyofmagic02enne`: p. 150 = n159, p. 155 = n164 (page_numbers.json off).
+- Malebranche, Recherche 1688 tome I `delarecherchedel01male`: p. 284 = n325, p. 285 = n326 (OCR reads "185").
+- Ammianus, tr. Yonge 1862 `romanhistoryofam00ammiiala`: p. 520 = n535, p. 521 = n536.
+- Dead end: Raoul-Rochette, Discours sur les types de l'art chrétien (not on archive.org).
+
 ## Engagement layer (24 Nov 2026; owner asked for a site that leads to long reading)
 
 - build.py builds, from the footnote links (`NOTE_REFS`: (chapter stem, note) -> source slugs) and `REFMETA` (title, plain-English

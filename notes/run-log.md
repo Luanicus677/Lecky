@@ -388,3 +388,35 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 682/850 linked; 100 unlinked notes cite a work
 - Queue: Counter({'todo': 80, 'skip': 70, 'done': 54, 'hunted': 18})
 - Questions for the owner: (1) still open: slips inside Lecky's quotations on as-printed.md? (2) worker-prompt.md not installed.
+
+## 2026-12-04 02:43–03:05 UTC (scheduled run)
+- API: NOT submitted. `build_hunts.py --round 7` produced 31 jobs for exactly the same 31 notes as round 6, 20 of them with
+  identical prompts. The tool keeps re-choosing notes whose earlier hunts came back "no"/"partial"; re-sending would waste
+  money. Question for the owner below. No API spend this run; all time $21.26. Muse not used.
+- New source pages / sections, every passage read on the page image:
+  - sabatier-legislation-femmes-publiques #avignon (pp. 103, 105–106: the 1347 statute, the Jew of Carpentras 1408; vol2-ch6 n67).
+  - rio-de-lart-chretien #praxitele (1874 tome I, Introd. p. 20; vol1-ch3 n74, Rio only; O. Müller not done: the 1841 Paris
+    translation `bub_gb_Q_94EKHinrIC` has the passage at p. 161, not Lecky's 156–157).
+  - saintes-histoire-du-rationalisme (1841 p. 436 note: "la religion prussienne"; vol1-ch3 n86). Curiosity added.
+  - schmidt-mysticisme-allemand (1847 pp. 4–5; vol1-ch3 n171). "Dianant" is Lecky's spelling (checked).
+  - ennemoser-history-of-magic (Howitt 1854 vol. II p. 150; vol1-ch1 n61).
+  - malebranche-recherche-de-la-verite (1688 tome I pp. 284–285; vol1-ch1 n96). Curiosity added.
+  - ammianus-marcellinus-roman-history (Yonge 1862 p. 520, XXIX.2.25–28; vol1-ch1 n34). Sources entry: the executions are
+    Festus's (proconsul of Asia), and the youth had "a pain in the stomach", not diarrhoea.
+  7 notes linked.
+- OCR fixes checked on Lecky's pages: vol2-ch6 n67 "(Euvres" -> "*Œuvres de St. Foix*", "Legislation" -> "Législation".
+- Looked at, not linked (routes for next time):
+  - vol1-ch3 n125 Locke: Two Treatises (1821 `twotreatisesofg00lockuoft`) has only First Treatise § 141 (nations deriving
+    their origin from "Jupiter and Saturn"); no Euhemerist passage found. Maybe another work of Locke.
+  - vol1-ch3 n184 Romilly: Memoirs 1840 vols 1–3 (`memoirsoflifeofs0[1-3]romi`) grep found no statistics page.
+  - vol1-ch3 n128 Saintes on Lessing (pp. 97–103 OCR): no "clear statement" of the kind Lecky describes.
+  - vol1-ch3 n29 Matter: 1843 tome I (`histoirecritique01matt`) does not fit Lecky's pp. 88–98; try the 1828 ed.
+    (`histoirecritiqu09mattgoog`, `bub_gb_8BtAAAAAYAAJ`).
+  - vol1-ch3 n19 Raoul-Rochette, Discours sur les types: not on archive.org under his name. Dead end.
+  - vol1-ch1 n97 Voltaire: the quoted sentence is not in art. "Superstition" of the 1822 ed. (`dictionnairephil08volt`).
+- Linkcheck: 0 broken links.
+- ALL: 689/850 linked; 93 unlinked notes cite a work
+- Queue: Counter({'todo': 76, 'skip': 70, 'done': 61, 'hunted': 15})
+- Questions for the owner: (1) build_hunts re-picks the same unfound notes each round: should hunts stop for notes already
+  hunted twice, or should I change the tool to skip them? (2) still open: slips inside Lecky's quotations on as-printed.md?
+  (3) worker-prompt.md not installed.
