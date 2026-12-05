@@ -97,6 +97,8 @@ Two hunts each found nothing in the scan on archive.org (wrong edition, wrong vo
 - vol2-ch4#36 René François Rohrbacher, Histoire universelle de l'Église catholique
 - vol2-ch6#181 Philo of Alexandria, De vita contemplativa
 
+- Libanius, Opera, ed. F. Morel, Paris 1627, vol. II (Greek-Latin; Lecky vol2-ch4 n19 "vol. ii. p. 11", De vita sua). Not on archive.org (5 Dec 2026).
+
 ## Owner uploads
 
 (add archive.org addresses here)

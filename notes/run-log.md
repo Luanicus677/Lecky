@@ -476,3 +476,27 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 700/850 linked; 84 unlinked notes cite a work
 - Queue: Counter({'todo': 74, 'done': 71, 'skip': 67, 'hunted': 10})
 - Questions for the owner: none.
+
+## 2026-12-05 14:43–14:56 UTC (scheduled run)
+- No batches to collect; no new owner uploads. Worked the `link_queue.py next` list, reading every passage on the image.
+- Pages added (3 notes linked):
+  - carpenter-principles-of-human-physiology (London: Churchill 1853, `b24756994`, p. 808 = n843; Lecky's edition, his
+    p. 808 matches): vol2-ch4 n100 (both Carpenter citations). Philadelphia 1853 has it at p. 782, London 1855 at p. 558 (OCR)
+    with the languages changed to "Latin, Greek, and Hebrew, chiefly of the Rabbinical dialect"; 1864 p. 808 is embryology.
+    Curiosity added. Hamilton, Laycock, Morell, Maury, Tissot, Saisset in the same note not covered.
+  - pitra-spicilegium-solesmense-melito-clavis (tome II 1852, Prolegomena p. I = n16): vol1-ch3 n88 (the Clavis). Pitra calls it
+    "the work of many centuries … under the name of one man"; Melito "apostolici viri" (perhaps the source of Lecky's early date,
+    labelled our guess). The catalogue chapters (De avibus etc., OCR lines 71178ff.) not read. Beausobre and Barbeyrac not covered.
+  - vitruvius-de-architectura (Teubner 1867, VII.5.3–4, pp. 172–173 = n190–n191): vol1-ch3 n73. Sources entry: Vitruvius
+    blames "new fashions", says nothing of Indian dresses or a Greek model.
+- Not done: vol2-ch4 n19 Libanius. The hunt's anchor (Foerster vol. II, Or. XIII §11, p. 67 = n77) was checked on the image and
+  is wrong: §§11–13 have no sentence about a law forbidding converse with the gods on pain of death. Lecky's Latin is from the
+  Morel edition of 1627 (vol. ii p. 11), not on archive.org; candidate for the owner's list. vol2-ch6 n55 (hunt hit is Pichler's
+  Decisiones, not the Jus canonicum) and vol1-ch3 n134 (Lanzi, no match) left.
+- Mistake fixed in-run: the Pitra page's YAML heading had an unquoted colon; one commit (8b…) was pushed with the build failing
+  for that page only; fixed in the next commit.
+- API spend this run: $0. build_hunts not re-run: no new scans or hunts since round 8 (this morning) wrote 0 jobs.
+- Linkcheck: 0 broken links.
+- ALL: 703/850 linked; 82 unlinked notes cite a work
+- Queue: Counter({'done': 74, 'todo': 74, 'skip': 67, 'hunted': 7})
+- Questions for the owner: none.

@@ -923,3 +923,11 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
 - Chartario, Praxis interrogandorum reorum 1618 `bub_gb_emFqmutVJB4C`: p. 201 = n208.
 - Colomb de Batines 1852 `bibliografiadell00colouoft`: p. 78 = n81, p. 80 = n83 (page + 3).
 - Whately, Bacon's Essays 1857 `baconsessayswith00bacouoft`: p. 490 = n517, p. 493 = n520 (page + 27; page_numbers.json says +30).
+
+### 5 Dec 2026 (scheduled run 14:43)
+- Carpenter, Principles of Human Physiology: London 1853 `b24756994` p. 808 = n843 (page_numbers.json says n844: wrong by 1);
+  Philadelphia 1853 `principlesofhuma00carprich` p. 782; London 1855 `b33764554` p. 558; London 1864 `b21965249` (not it).
+- Pitra, Spicilegium Solesmense II (1852) `spicilegiumsoles02pitr`: Prolegomena p. I = n16, p. II = n17.
+- Vitruvius, ed. Rose/Müller-Strübing 1867 `vitruviidearchi01strgoog`: p. 172 = n190, p. 173 = n191.
+- Libanius, Foerster vol. II `libaniiopera00libagoog`: p. 67 = n77 (Or. XIII §§11–13). DEAD END for vol2-ch4 n19 on archive.org:
+  Lecky's Latin is from Morel's 1627 Opera (vol. ii p. 11), not found online.
