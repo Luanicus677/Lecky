@@ -1272,4 +1272,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="pitra-spicilegium-solesmense-melito-clavis.html">Pitra, <em>Spicilegium Solesmense</em>: Melito’s <em>Clavis</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">A key to the symbols of Scripture, printed in 1852 as St Melito’s; its editor calls it “the work of many centuries … under the name of one man”.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="vitruvius-de-architectura.html">Vitruvius, <em>De architectura</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Painters now paint “monsters rather than definite images of real things”: reeds for columns, stalks sprouting half-human figures.</div>
+</li>
 </ul>
