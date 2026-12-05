@@ -451,3 +451,28 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 695/850 linked; 87 unlinked notes cite a work
 - Queue: Counter({'todo': 74, 'skip': 67, 'done': 66, 'hunted': 15})
 - Questions for the owner: none new. Note: the API hunt pipeline is dry; each run now links ~5–7 notes by hand.
+
+## 2026-12-05 02:43–03:00 UTC (scheduled run)
+- No batches to collect; no new owner uploads. Worked the `link_queue.py next` list (old partial hunts), reading every passage on the image.
+- Pages added or extended (5 notes linked):
+  - grotius-epistolae (new; 1687 `bub_gb_7cDeih1PbMkC` p. 129, letter 353 to Jean Cordes, 19 Sept 1634) and
+    hallam-literature-and-constitutional-history #bodin-old-testament (1847 vol. II p. 52 note): vol1-ch1 n164. Grotius blames
+    Bodin's friendships with learned Jews, not the Old Testament; the Old Testament point is Hallam's.
+  - webster-displaying-supposed-witchcraft (new; 1677 McGill scan, pp. 127, 154, 171): vol1-ch1 n128. Lecky right on Pharaoh's
+    magicians ("Juglers") and Endor ("a confederate knave"); "seven vices" is his gloss on "many devilish sinful courses", which
+    Webster quotes from Beza and Ady. Poisoner and lunatics passages not read. Curiosity added (rod-into-serpent trick).
+  - chartario-praxis-interrogandorum-reorum (new; 1618 p. 201, lib. IV c. I nn. 42–43, Lecky's edition): vol2-ch6 n35.
+    OCR fix in the note "Serum" -> "Rerum" (checked on Lecky's page); Lecky's "Interrogandarum Rerum" for "interrogandorum
+    reorum" added to as-printed.md (Others left as printed).
+  - colomb-de-batines-bibliografia-rappresentazioni #contrasti (pp. 78–80): vol2-ch6 n124. OCR fix in the note ("< contrast!
+    'in Italian, or' debats '" -> "‘contrasti’ in Italian, or ‘débats’ in French", checked on Lecky's page). Sources entry
+    (Stronger than the source): De Batines says only "a similar piece in French", not "translated"; no French life/death piece.
+  - whately-bacons-essays-annotations (new; 1857 p. 490, "Of Praise"; page_numbers.json 3 leaves off): vol1-ch3 n130. Partial
+    fit, labelled our identification: Whately ranks the virtues but does not tie the highest to civilisation.
+- Not done from the ready list: vol1-ch4 n5 (Jerome; hunt hit is lib. III, not Lecky's lib. ii ep. 18), vol2-ch5 n21 (Synge
+  hit does not contain Berkeley's proposal), vol1-ch3 n128 (Saintes, rejected earlier).
+- API spend this run: $0 (no jobs submitted; see build_hunts line below).
+- Linkcheck: 0 broken links.
+- ALL: 700/850 linked; 84 unlinked notes cite a work
+- Queue: Counter({'todo': 74, 'done': 71, 'skip': 67, 'hunted': 10})
+- Questions for the owner: none.

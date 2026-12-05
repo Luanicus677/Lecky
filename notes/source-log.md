@@ -914,3 +914,12 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
 - Biographie universelle (Michaud): vol. XVI `biographieuniver16michuoft` p. 162 = n173; vol. XXXV `biographieuniver35michuoft`
   pp. 318–319 = n329–n330; vol. XVII `biographieuniam17mich` p. 490 = n501.
 - Berkeley, Querist 1735 Part I: query 291 = Popish Recusants; the Dublin-admission query (Lecky vol2-ch5 n21) not in Part I.
+
+### 5 Dec 2026 (scheduled run 02:43)
+- Grotius, Epistolae 1687 `bub_gb_7cDeih1PbMkC`: p. 129 = n142 (letter 353, Cordes, on Bodin).
+- Hallam, Lit. of Europe 1847 vol. II `introductiontol40hallgoog`: p. 52 = n69 (page + 17).
+- Webster, Displaying of Supposed Witchcraft 1677 `McGillLibrary-osl_displaying-witchcraft_folioW3799d1677-22071`: image = page + 17
+  (p. 127 = n144, p. 154 = n171, p. 171 = n188).
+- Chartario, Praxis interrogandorum reorum 1618 `bub_gb_emFqmutVJB4C`: p. 201 = n208.
+- Colomb de Batines 1852 `bibliografiadell00colouoft`: p. 78 = n81, p. 80 = n83 (page + 3).
+- Whately, Bacon's Essays 1857 `baconsessayswith00bacouoft`: p. 490 = n517, p. 493 = n520 (page + 27; page_numbers.json says +30).
