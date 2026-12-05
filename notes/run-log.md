@@ -493,7 +493,7 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
   is wrong: §§11–13 have no sentence about a law forbidding converse with the gods on pain of death. Lecky's Latin is from the
   Morel edition of 1627 (vol. ii p. 11), not on archive.org; candidate for the owner's list. vol2-ch6 n55 (hunt hit is Pichler's
   Decisiones, not the Jus canonicum) and vol1-ch3 n134 (Lanzi, no match) left.
-- Mistake fixed in-run: the Pitra page's YAML heading had an unquoted colon; one commit (8b…) was pushed with the build failing
+- Mistake fixed in-run: the Pitra page's YAML heading had an unquoted colon; one commit (b49730d) was pushed with the build failing
   for that page only; fixed in the next commit.
 - API spend this run: $0. build_hunts not re-run: no new scans or hunts since round 8 (this morning) wrote 0 jobs.
 - Linkcheck: 0 broken links.
