@@ -1253,7 +1253,7 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-desc">Grotius reads a manuscript of Bodin in 1634: his friendships with learned Jews had “not a little shaken” his Christian faith.</div>
 </li>
 <li>
-<div class="work-title"><a class="popup-ref" href="webster-displaying-supposed-witchcraft.html">Webster, <em>The Displaying of Supposed Witchcraft</em></a><span class="work-status">2 passages</span></div>
-<div class="work-desc">A 1677 sceptic: the Witch of Endor had “a confederate knave” play Samuel; the Magdalene’s seven devils were “many devilish sinful courses”.</div>
+<div class="work-title"><a class="popup-ref" href="webster-displaying-supposed-witchcraft.html">Webster, <em>The Displaying of Supposed Witchcraft</em></a><span class="work-status">3 passages</span></div>
+<div class="work-desc">A 1677 sceptic: Pharaoh’s magicians were “Juglers”; the Witch of Endor had “a confederate knave” play Samuel; the Magdalene’s seven devils were “many devilish sinful courses”.</div>
 </li>
 </ul>
