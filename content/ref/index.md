@@ -1264,4 +1264,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="whately-bacons-essays-annotations.html">Whately, <em>Bacon’s Essays, with Annotations</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">“The lowest virtues draw praise from them … of the highest virtues they have no sense”: Whately ranks the virtues, from courtesy up to even-handed justice.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="carpenter-principles-of-human-physiology.html">Carpenter, <em>Principles of Human Physiology</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">A servant girl in a fever repeats Hebrew and Chaldaic she once overheard from a clergyman pacing his passage.</div>
+</li>
 </ul>
