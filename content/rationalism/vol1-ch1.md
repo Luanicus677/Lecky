@@ -681,7 +681,7 @@ It is impossible to leave the history of witchcraft without reflecting how vast 
 
 [^127]: 'As for wizards and magicians, persons who associate and confederate themselves with these evil spirits for the gratification of their own revenge, lust, ambition, and other passions; besides the Scriptures, there hath been so full an attestation given to them by persons unconcerned in all ages, that those our so confident exploders of them in this present age can hardly escape the suspicion of having some hankering towards atheism.' (<a class="popup-ref" href="../ref/cudworth-true-intellectual-system.html#hankering">Int. Syst., vol. ii. p. 650.</a>) See also vol. i. p. 116.
 
-[^128]: Webster, On Witches. The identification of the Scripture demoniacs with lunatics had been made by Hobbes also.
+[^128]: <a class="popup-ref" href="../ref/webster-displaying-supposed-witchcraft.html">Webster, On Witches</a>. The identification of the Scripture demoniacs with lunatics had been made by Hobbes also.
 
 [^129]: <a href="https://en.wikipedia.org/wiki/John_Wagstaffe">Wagstaafe</a> was a deformed, dwarfish scholar at Oxford, and was the special butt of the Oxonian wit (which in the seventeenth century does not appear to have been extremely brilliant). Poor Wagstaafe consoled himself by drinking whisky-punch; and having drunk too much, he died. (<a class="popup-ref" href="../ref/wood-athenae-oxonienses.html#wagstaffe">Wood's *Athenæ*</a>.)
 
