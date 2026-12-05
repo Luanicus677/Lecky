@@ -1,7 +1,7 @@
 ---
 title: Pitra, Spicilegium Solesmense (Melito, Clavis)
-description: "J.-B. Pitra’s Spicilegium Solesmense, tome II (Paris, 1852), opening of the Prolegomena, p. I: the Clavis, a key to the allegories of Scripture in thirteen chapters, printed under the name of St Melito, ‘apostolic man’, and called by Pitra himself ‘the work of many centuries of the Christian age, under the name of one man’."
-heading: Pitra, <em>Spicilegium Solesmense</em>: Melito’s <em>Clavis</em>
+description: "J.-B. Pitra’s Spicilegium Solesmense, tome II (1852), opening of the Prolegomena, p. I: the Clavis, a key to the allegories of Scripture in thirteen chapters, printed under the name of St Melito, ‘apostolic man’, and called by Pitra himself ‘the work of many centuries of the Christian age, under the name of one man’."
+heading: "Pitra, <em>Spicilegium Solesmense</em>: Melito’s <em>Clavis</em>"
 subtitle: "A key to the Bible’s symbols, and an editor who admits it is not one man’s work"
 back_link:
   url: index.html
