@@ -753,7 +753,7 @@ It is impossible to leave the history of witchcraft without reflecting how vast 
 
 [^163]: Sir Walter Scott seems to think that the first great outburst of persecution began when James VI. went to Denmark to fetch his bride. Before his departure he exhorted the clergy to assist the magistrates, which they did, and most especially in matters of witchcraft. The king was himself perfectly infatuated with the subject, and had this one bond of union with the ministers; and, as Sir W. S. says, 'during the halcyon period of union between kirk and king, their hearty agreement on the subject of witchcraft failed not to heat the fires against all persons suspected of such iniquity.' (<a class="popup-ref" href="../ref/scott-letters-on-demonology.html#halcyon">Demonology, Letter ix.</a>) See also Linton's Witch Stones, p. 5.
 
-[^164]: It is rather remarkable that Bodin had also formed his theology almost exclusively from the Old Testament, his reverence for which was so great that some (Grotius and Hallam among others) have questioned whether he believed the New.
+[^164]: It is rather remarkable that Bodin had also formed his theology almost exclusively from the Old Testament, his reverence for which was so great that some (<a class="popup-ref" href="../ref/grotius-epistolae.html#bodin">Grotius</a> and <a class="popup-ref" href="../ref/hallam-literature-and-constitutional-history.html#bodin-old-testament">Hallam</a> among others) have questioned whether he believed the New.
 
 [^165]: The silent unreasoning character of the decline of Scotch witchcraft has been noticed by Dugald Stewart, Dissert, p. 508.
 

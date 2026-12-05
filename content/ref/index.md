@@ -1248,4 +1248,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="biographie-universelle.html"><em>Biographie universelle</em></a><span class="work-status">3 passages</span></div>
 <div class="work-desc">Michaud’s great dictionary of lives: St Fulgentius born “about 463 (others say 467)”; Pomponatius protected by Leo X through Bembo.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="grotius-epistolae.html">Grotius, <em>Epistolae</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Grotius reads a manuscript of Bodin in 1634: his friendships with learned Jews had “not a little shaken” his Christian faith.</div>
+</li>
 </ul>
