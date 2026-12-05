@@ -1256,4 +1256,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="webster-displaying-supposed-witchcraft.html">Webster, <em>The Displaying of Supposed Witchcraft</em></a><span class="work-status">3 passages</span></div>
 <div class="work-desc">A 1677 sceptic: Pharaoh’s magicians were “Juglers”; the Witch of Endor had “a confederate knave” play Samuel; the Magdalene’s seven devils were “many devilish sinful courses”.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="chartario-praxis-interrogandorum-reorum.html">Chartario, <em>Praxis interrogandorum reorum</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">A 1618 handbook for criminal judges: “in a case of usury, because it has a crime attached, there is room for torture.”</div>
+</li>
 </ul>
