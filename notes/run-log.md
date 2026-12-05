@@ -471,7 +471,7 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
     fit, labelled our identification: Whately ranks the virtues but does not tie the highest to civilisation.
 - Not done from the ready list: vol1-ch4 n5 (Jerome; hunt hit is lib. III, not Lecky's lib. ii ep. 18), vol2-ch5 n21 (Synge
   hit does not contain Berkeley's proposal), vol1-ch3 n128 (Saintes, rejected earlier).
-- API spend this run: $0 (no jobs submitted; see build_hunts line below).
+- API spend this run: $0. build_hunts round 8 wrote 0 jobs (every online work exhausted or without text); nothing submitted. All-time API spend $21.26.
 - Linkcheck: 0 broken links.
 - ALL: 700/850 linked; 84 unlinked notes cite a work
 - Queue: Counter({'todo': 74, 'done': 71, 'skip': 67, 'hunted': 10})
