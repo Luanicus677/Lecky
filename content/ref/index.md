@@ -1260,4 +1260,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="chartario-praxis-interrogandorum-reorum.html">Chartario, <em>Praxis interrogandorum reorum</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">A 1618 handbook for criminal judges: “in a case of usury, because it has a crime attached, there is room for torture.”</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="whately-bacons-essays-annotations.html">Whately, <em>Bacon’s Essays, with Annotations</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">“The lowest virtues draw praise from them … of the highest virtues they have no sense”: Whately ranks the virtues, from courtesy up to even-handed justice.</div>
+</li>
 </ul>

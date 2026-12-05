@@ -815,7 +815,7 @@ It has been said that the tendency of religious thought in the present day 'is a
 
 [^129]: See his *Religion within the Limits of the Reason*.
 
-[^130]: This has been well noticed by Archbishop Whately—I think in his Annotations to Bacon.
+[^130]: This has been well noticed by Archbishop Whately—I think in his <a class="popup-ref" href="../ref/whately-bacons-essays-annotations.html#of-praise">Annotations to Bacon</a>.
 
 [^131]: For a full view of the extent to which these amusements were carried on and diversified in England, see <a class="popup-ref" href="../ref/strutt-sports-and-pastimes.html">Strutt's *Sports and Pastimes of the English People*</a>. <a class="popup-ref" href="../ref/strutt-sports-and-pastimes.html#throwing-at-cocks">Sir Thomas More was accustomed to boast of his skill in throwing the 'cock stele;'</a> and, to the very last, bull-baiting was defended warmly by Canning, and with an almost passionate earnestness by Windham.
 
