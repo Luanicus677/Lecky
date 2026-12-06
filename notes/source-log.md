@@ -937,3 +937,8 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
 - Cudworth, True Intellectual System, London 1845 (Lecky's edition): vol. I `trueintellectual01cudwuoft` p. 116 = n169 (page + 53);
   vol. II `trueintellectual02cudwuoft` p. 650 (OCR line 45275).
 - O. Müller, Nouveau manuel complet d'archéologie (Nicard, Roret 1841) vol. I `bub_gb_Q_94EKHinrIC`: p. 251 = n276 (page + 25).
+
+### 6 Dec 2026 (scheduled run 14:43)
+- Grote, History of Greece, 1846 vol. II `grotegreece02`: p. 123 = n144 (Lecky's edition).
+- Sharon Turner, Middle Ages vol. IV: not 3rd ed. 1830 nor the 1839 set vol. IV (see run log). Neander Church History vol. ii
+  p. 370: not Bohn/Clark nor Boston. Murphy, Garrick: Burke not found by grep.

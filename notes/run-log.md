@@ -518,3 +518,23 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 706/850 linked; 79 unlinked notes cite a work
 - Queue: Counter({'done': 77, 'todo': 71, 'skip': 67, 'hunted': 7})
 - Questions for the owner: none.
+
+## 2026-12-06 14:43–14:52 UTC (scheduled run)
+- No batches; no owner uploads; ready list holds only rejected items. Worked from `coverage.py --todo`.
+- Page added (1 note linked):
+  - grote-history-of-greece (London: Murray 1846, vol. II `grotegreece02`, ch. XX p. 123 = n144; Lecky's edition, page matches):
+    vol2-ch6 n12. Grote says "the law of Athens", contrasting historical Athens with the Iliad's orphan; Lecky widens it to Greek
+    legislation and sets it against Rome.
+- Looked at, not linked (routes for next time):
+  - vol2-ch6 n99 Sharon Turner vol. iv pp. 39–40 (Moorish learning, Roger Bacon): not in Middle Ages vol. IV 3rd ed. 1830
+    (`TurnerSTheHistoryOfEnglandDuringTheMiddleAgesVolIV3rdEd1830`, pp. 39–40 = Henry VII) nor in the 1839 12-vol. set vol. IV
+    (`historyofengland04turnuoft`, Spanish Moors at pp. 53–60). Try the 1814–23 first edition (quarto) or 1825 2nd ed. vol. IV.
+  - vol2-ch6 n108 Neander vol. ii p. 370 (actors): Bohn/Clark vols give stage players at vol. i p. 368 (Cyprian; index of
+    `a597562202neanuoft`); Boston vol. 2 p. 370 is the Arian controversy. Lecky's edition not identified.
+  - vol2-ch6 n102 Murphy, Life of Garrick (Burke on Garrick's acting): "Burke" occurs in none of four 1801 scans
+    (`lifedavidgarric00/01/02murpgoog`, `lifeofdavidgarri024505mbp`); OCR is poor, so not conclusive.
+- API spend: $0.
+- Linkcheck: 0 broken links.
+- ALL: 707/850 linked; 78 unlinked notes cite a work
+- Queue: Counter({'done': 78, 'todo': 70, 'skip': 67, 'hunted': 7})
+- Questions for the owner: none.
