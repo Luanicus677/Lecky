@@ -439,7 +439,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^11]: Eden, History of the Labouring Classes in England, vol. i. p. 50. <a class="popup-ref" href="../ref/eden-state-of-the-poor.html#becket-harvest">source page</a>
 
-[^12]: Grote, Hist. of Greece, vol. ii. p. 123.
+[^12]: <a class="popup-ref" href="../ref/grote-history-of-greece.html#orphans">Grote, Hist. of Greece, vol. ii. p. 123</a>.
 
 [^13]: Hume has very ingeniously suggested, and Malthus has adopted the suggestion, that the ancient permission of infanticide had on the whole a tendency to multiply rather than to diminish population, for, by removing the fear of a numerous family, it induced the poor to marry recklessly; while, once the children were born, natural affection would struggle to the last to sustain them. <a class="popup-ref" href="../ref/hume-populousness-of-ancient-nations.html#exposing-children">source page</a>
 
