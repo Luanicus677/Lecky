@@ -653,7 +653,7 @@ It is impossible to leave the history of witchcraft without reflecting how vast 
 
 [^113]: Baxter relates the whole story with evident pleasure. He says, 'Among the rest, an old reading parson named Lowis, not far from Framlingham, was one that was hanged, who confessed that he had two imps, and that one of them was always putting him on doing mischief, and (being near the sea) as he saw a ship under sail, it moved him to send him to sink the ship, and he consented, and saw the ship sink before him.' (World of Spirits, p. 53.) For the other view of the case, see <a class="popup-ref" href="../ref/hutchinson-historical-essay.html#lowes-90">Hutchinson, pp. 88-90</a>.
 
-[^114]: On the opinions of Hobbes on this subject, and on his great influence in discrediting these superstitions, see Cudworth's Intellectual System, vol. i. p. 116.
+[^114]: On the opinions of Hobbes on this subject, and on his great influence in discrediting these superstitions, see <a class="popup-ref" href="../ref/cudworth-true-intellectual-system.html#hobbes-ghosts">Cudworth's Intellectual System, vol. i. p. 116</a>.
 
 [^115]: The (indirect) influence of the Royal Society on this subject is noticed by <a class="popup-ref" href="../ref/hutchinson-historical-essay.html">Hutchinson</a>, and indeed most of the writers on witchcraft. See Casaubon On Credulity, p. 191.
 
