@@ -931,3 +931,9 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
 - Vitruvius, ed. Rose/Müller-Strübing 1867 `vitruviidearchi01strgoog`: p. 172 = n190, p. 173 = n191.
 - Libanius, Foerster vol. II `libaniiopera00libagoog`: p. 67 = n77 (Or. XIII §§11–13). DEAD END for vol2-ch4 n19 on archive.org:
   Lecky's Latin is from Morel's 1627 Opera (vol. ii p. 11), not found online.
+
+### 6 Dec 2026 (scheduled run 02:43)
+- Taylor, Liberty of Prophesying, 1st ed. 1647 `bub_gb_JcPqGLnoAyMC`: Epistle Dedicatory p. 25 = n28.
+- Cudworth, True Intellectual System, London 1845 (Lecky's edition): vol. I `trueintellectual01cudwuoft` p. 116 = n169 (page + 53);
+  vol. II `trueintellectual02cudwuoft` p. 650 (OCR line 45275).
+- O. Müller, Nouveau manuel complet d'archéologie (Nicard, Roret 1841) vol. I `bub_gb_Q_94EKHinrIC`: p. 251 = n276 (page + 25).

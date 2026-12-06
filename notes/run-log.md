@@ -500,3 +500,21 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 703/850 linked; 82 unlinked notes cite a work
 - Queue: Counter({'done': 74, 'todo': 74, 'skip': 67, 'hunted': 7})
 - Questions for the owner: none.
+
+## 2026-12-06 02:43–02:55 UTC (scheduled run)
+- No batches; no owner uploads. The `link_queue.py next` list holds only items already rejected (Jerome, Berkeley/Synge,
+  Saintes, Calvin, Lanzi, Libanius, Pichler), so worked from `coverage.py --todo`.
+- Pages added or extended (3 notes linked):
+  - taylor-liberty-of-prophesying #novatians (first edition 1647, `bub_gb_JcPqGLnoAyMC`, Epistle Dedicatory p. 25 = n28; the 1836
+    printing lacks the Epistle): vol2-ch4 n25. Taylor's own claim ("till the time of Iustinian the Emperour, A.D. 525"); in the
+    same sentence he dates a first persecution at Rome to Innocent I.
+  - cudworth-true-intellectual-system #hobbes-ghosts (London: Tegg 1845, vol. I p. 116 = n169): vol1-ch1 n114. Lecky's Cudworth
+    edition identified: 1845 three-volume edition with Mosheim's notes (vol. II p. 650 = the "hankering" passage, OCR). The page
+    gives the atheist's case; Hobbes is named only in the editor's note.
+  - muller-manuel-darcheologie (Nicard's French tr., Roret 1841, `bub_gb_Q_94EKHinrIC`, vol. I § 183, pp. 251–252 = n276–n277):
+    vol2-ch5 n1. Close to Lecky; Müller says "political ambition".
+- API spend: $0 (no new scans or hunts; build_hunts last wrote 0 jobs).
+- Linkcheck: 0 broken links.
+- ALL: 706/850 linked; 79 unlinked notes cite a work
+- Queue: Counter({'done': 77, 'todo': 71, 'skip': 67, 'hunted': 7})
+- Questions for the owner: none.
