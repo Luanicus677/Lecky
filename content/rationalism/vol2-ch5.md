@@ -407,7 +407,7 @@ Nor is it simply in the international aspect of democracy that we trace this inf
 
 It is thus that amid the transformation or dissolution of intellectual dogmas the great moral principles of Christianity continually reappear, acquiring new power in the lapse of ages, and influencing the type of each succeeding civilisation.
 
-[^1]: It is worthy of notice, that the first developement of sculpture, which in almost all other nations was religious, in Rome appears to have been patriotic — the objects of representation being not the gods, but the true national ideals — the heroes of Rome. (See O. Müller, Manuel d'Archéologie, vol. i. pp. 251-2.)
+[^1]: It is worthy of notice, that the first developement of sculpture, which in almost all other nations was religious, in Rome appears to have been patriotic — the objects of representation being not the gods, but the true national ideals — the heroes of Rome. (See <a class="popup-ref" href="../ref/muller-manuel-darcheologie.html#plastique-romaine">O. Müller, Manuel d'Archéologie, vol. i. pp. 251-2</a>.)
 
 [^2]: It was confirmed as part of the general law of the Church by Alexander III. in 1179. See <a class="popup-ref" href="../ref/ducellier-histoire-des-classes-laborieuses.html#alexander-1179">Ducellier, Hist. des Classes Laborieuses en France, pp. 87-89, 127, 128</a>.
 

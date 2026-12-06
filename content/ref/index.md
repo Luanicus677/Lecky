@@ -1276,4 +1276,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="vitruvius-de-architectura.html">Vitruvius, <em>De architectura</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Painters now paint “monsters rather than definite images of real things”: reeds for columns, stalks sprouting half-human figures.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="muller-manuel-darcheologie.html">Müller, <em>Manuel d’archéologie</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Roman sculpture grew from political ambition: bronze statues for men who had served their country, long before statues of the gods.</div>
+</li>
 </ul>
