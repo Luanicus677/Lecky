@@ -947,3 +947,7 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
 - Wier, De praestigiis, Basel 1583 (`per_witchcraft-in-europe-and-america_wier-johann_1583_1066`): Pseudomonarchia daemonum
   cols. 913–932 = n464–n473 (two columns numbered per page). Also Wier Opera omnia 1660 `ioanniswieriope00weyegoog` (OCR line 36403).
 - Scot, Discovery 1665: "a Legion is 6666" at OCR line 22136 (Book XV).
+
+### 7 Dec 2026 (scheduled run 14:43)
+- Casaubon, Of Credulity and Incredulity, 1668 `ofcredulityincre00casa` (Duke): p. 29 = n48, p. 30 = n49 (page + 19).
+- Scot, Discovery 1665 EEBO scan: Book XIII ch. XXII p. 181 = n202.

@@ -552,3 +552,17 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 708/850 linked; 77 unlinked notes cite a work
 - Queue: Counter({'done': 79, 'todo': 69, 'skip': 67, 'hunted': 7})
 - Questions for the owner: none.
+
+## 2026-12-07 14:43–14:50 UTC (scheduled run)
+- No batches; no owner uploads; ready list holds only rejected items. Worked from `coverage.py --todo`.
+- Pages added or extended (2 notes linked):
+  - casaubon-of-credulity-and-incredulity (new; London: Garthwait 1668, `ofcredulityincre00casa`, p. 29 = n48): vol1-ch1 n126.
+    "They that do not believe Witches … seldom believe that there be Devils, or Spirits"; "more charity" than to call them
+    atheists: fits Lecky's "more moderate language". Lecky's "Dean of Canterbury" not checked (OCR p. 57 area calls him one
+    of the Prebends; unverified).
+  - scot-discovery-of-witchcraft #juggling (1665, Book XIII ch. XXII, p. 181 = n202): vol1-ch1 n142 ("passim"; example chosen).
+- API spend: $0.
+- Linkcheck: 0 broken links.
+- ALL: 710/850 linked; 75 unlinked notes cite a work
+- Queue: Counter({'done': 81, 'todo': 67, 'skip': 67, 'hunted': 7})
+- Questions for the owner: none.
