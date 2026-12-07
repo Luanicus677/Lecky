@@ -9,7 +9,7 @@ back_link:
 meta_rows:
   - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Reginald_Scot\">Reginald Scot</a> (c. 1538–1599), English country gentleman whose <em>Discoverie of Witchcraft</em> (1584) attacked the belief in witchcraft. Lecky writes “Scott”."]
   - ["Edition used", "<em>The Discovery of Witchcraft</em>, London, 1665 (the printing Lecky names): <a href=\"https://archive.org/details/bim_early-english-books-1641-1700_the-discovery-of-witchcr_scot-reginald_1665\">archive.org</a>. <strong>Lecky’s page numbers fit this printing exactly</strong>: Book II ch. 1 is p. 11 (image <a href=\"https://archive.org/details/bim_early-english-books-1641-1700_the-discovery-of-witchcr_scot-reginald_1665/page/n28/mode/2up\">n28</a>) and ch. 2 continues onto p. 12 (<a href=\"https://archive.org/details/bim_early-english-books-1641-1700_the-discovery-of-witchcr_scot-reginald_1665/page/n29/mode/2up\">n29</a>). Spelling is modernised only in the long s; the orthography and italics are as printed."]
-  - ["Cited in", "<a href=\"../rationalism/vol1-ch1.html#fn66\">Rationalism, ch. I, note 66</a>. Compare <a href=\"dalyell-darker-superstitions.html#boxes-623\">Dalyell on the box in the church</a>."]
+  - ["Cited in", "<a href=\"../rationalism/vol1-ch1.html#fn142\">Rationalism, ch. I, note 142</a> (“passim”: jugglers’ tricks); <a href=\"../rationalism/vol1-ch1.html#fn66\">Rationalism, ch. I, note 66</a>. Compare <a href=\"dalyell-darker-superstitions.html#boxes-623\">Dalyell on the box in the church</a>."]
   - ["Status", "The two pages Lecky cites, transcribed from the page images (the prose in full; the marginal notes are given where they bear on the text). Scot’s English summary was not compared with the Malleus or Bodin here, apart from the Bodin passages in the margin."]
 abstract: |
   <p>Lecky calls pp. 11–12 a ‘frightful catalogue of the tortures’, but Scot mostly lists tricks and legal rules for examining witches, not physical torment. Scot says infamous witnesses and children may testify, the accused should be taken by surprise, promised impunity, frightened with feigned screams, watched by a planted spy, and told falsely that others have confessed. Only a few ‘Items’ are bodily, such as shaving all hair and thrusting a sharp instrument under the nails, and Scot is reporting what Bodin and the Malleus advise rather than what was done.</p>
@@ -62,6 +62,17 @@ abstract: |
 </div>
 
 <p>The page numbers line up with the 1665 printing because Scot’s book is short, and this is the only printing I have checked; the earlier editions (1584, 1651) probably paginate differently.</p>
+</section>
+
+<section id="juggling" class="passage">
+<h2>“The Art of Juggling discovered” (Book XIII, ch. XXII, p. 181)</h2>
+<p class="passage-source">English: London, 1665, Book XIII, ch. XXII, p. 181, <a href="https://archive.org/details/bim_early-english-books-1641-1700_the-discovery-of-witchcr_scot-reginald_1665/page/n202/mode/2up">scan n202</a>. Lecky’s note 142 says only “passim”; this chapter, which opens Scot’s exposure of conjurors’ tricks, is our choice of an example.</p>
+<figure class="facsimile"><a href="../assets/img/ref/scot-discovery-1665-p181-juggling.jpg"><img src="../assets/img/ref/scot-discovery-1665-p181-juggling.jpg" alt="Printed page, 1665: “Chap. XXII. The Art of Juggling discovered, and in what points it doth principally consist …”" loading="lazy"></a><figcaption>Scot, <em>The Discovery of Witchcraft</em>, 1665, p. 181. <span class="credit">Scan: Internet Archive (Early English Books) · public domain</span></figcaption></figure>
+<blockquote>
+<p>Now because such occasion is ministred, and the matter so pertinent to my purpose, and also the life of Witchcraft and cosenage so manifestly delivered in the Art of Juggling; I thought good to discover it, together with the rest of the other deceitful Arts; being sorry that it falleth out to my lot, to lay open the secrets of this mystery, to the hinderance of such poor men as live thereby: whose doings herein are not only tolerable, but greatly commendable, so they abuse not the Name of God, nor make the people attribute unto them his power …</p>
+<p>The true Art therefore of Juggling consisteth in legierdemain; to wit, the nimble conveyance of the hand, which is especially performed three wayes. The first and principal consisteth in hiding and conveying of Balls, the second in the alteration of Money, the third in the shuffling of the Cards. <span class="cited-passage">He that is expert in these may shew much pleasure, and many feats, and hath more cunning than all other Witches or Magicians.</span> … <span class="cited-passage">the endeavour and drift of Jugglers is only to abuse mens eyes and judgments.</span></p>
+</blockquote>
+<p>The chapters that follow give the tricks themselves; their marginal titles in this printing (read from the OCR) include juggling with cards, with a handkerchief, with boxes of corn, with a book, and with edged tools. Scot’s argument is Lecky’s: what passes for witchcraft is mostly sleight of hand and confederacy. Note that Scot apologises to the conjurors, whose trade he thinks “greatly commendable” so long as they claim no divine power.</p>
 </section>
 
 <details class="collapse editor-notes"><summary>Editor’s notes on this page</summary>
