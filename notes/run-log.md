@@ -558,8 +558,7 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - Pages added or extended (2 notes linked):
   - casaubon-of-credulity-and-incredulity (new; London: Garthwait 1668, `ofcredulityincre00casa`, p. 29 = n48): vol1-ch1 n126.
     "They that do not believe Witches … seldom believe that there be Devils, or Spirits"; "more charity" than to call them
-    atheists: fits Lecky's "more moderate language". Lecky's "Dean of Canterbury" not checked (OCR p. 57 area calls him one
-    of the Prebends; unverified).
+    atheists: fits Lecky's "more moderate language". Lecky's "Dean of Canterbury" not checked.
   - scot-discovery-of-witchcraft #juggling (1665, Book XIII ch. XXII, p. 181 = n202): vol1-ch1 n142 ("passim"; example chosen).
 - API spend: $0.
 - Linkcheck: 0 broken links.
