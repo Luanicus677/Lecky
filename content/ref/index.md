@@ -1284,4 +1284,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="grote-history-of-greece.html">Grote, <em>History of Greece</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">“The law of Athens was peculiarly watchful … of orphan minors”: Grote contrasts historical Athens with the orphan of the <em>Iliad</em>.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="casaubon-of-credulity-and-incredulity.html">Casaubon, <em>Of Credulity and Incredulity</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Those who deny witches “seldom believe that there be Devils, or Spirits”: the opinion “is very apt to promote Atheism” (1668).</div>
+</li>
 </ul>
