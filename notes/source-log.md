@@ -942,3 +942,8 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
 - Grote, History of Greece, 1846 vol. II `grotegreece02`: p. 123 = n144 (Lecky's edition).
 - Sharon Turner, Middle Ages vol. IV: not 3rd ed. 1830 nor the 1839 set vol. IV (see run log). Neander Church History vol. ii
   p. 370: not Bohn/Clark nor Boston. Murphy, Garrick: Burke not found by grep.
+
+### 7 Dec 2026 (scheduled run 02:43)
+- Wier, De praestigiis, Basel 1583 (`per_witchcraft-in-europe-and-america_wier-johann_1583_1066`): Pseudomonarchia daemonum
+  cols. 913–932 = n464–n473 (two columns numbered per page). Also Wier Opera omnia 1660 `ioanniswieriope00weyegoog` (OCR line 36403).
+- Scot, Discovery 1665: "a Legion is 6666" at OCR line 22136 (Book XV).

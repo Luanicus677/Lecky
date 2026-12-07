@@ -538,3 +538,17 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 707/850 linked; 78 unlinked notes cite a work
 - Queue: Counter({'done': 78, 'todo': 70, 'skip': 67, 'hunted': 7})
 - Questions for the owner: none.
+
+## 2026-12-07 02:43–02:50 UTC (scheduled run)
+- No batches; no owner uploads; ready list holds only rejected items. Worked from `coverage.py --todo`.
+- Section added (1 note linked):
+  - wier-de-praestigiis-daemonum #pseudomonarchia (Basel 1583, Cornell scan
+    `per_witchcraft-in-europe-and-america_wier-johann_1583_1066`, cols. 913–914 = n464, 931–932 = n473): vol1-ch1 n85.
+    Finding (sources entry, "Dates, figures and names"): no total of 7,405,926 devils is printed in this edition; the list ends
+    "Legio 6666". Scot 1665 (OCR) likewise leaves the counting to the reader. Number of spirits (Lecky: 72) not counted.
+- Skipped as known dead ends: Hotman Franco-Gallia (n109), Jurieu (vol2-ch4 n62–63).
+- API spend: $0.
+- Linkcheck: 0 broken links.
+- ALL: 708/850 linked; 77 unlinked notes cite a work
+- Queue: Counter({'done': 79, 'todo': 69, 'skip': 67, 'hunted': 7})
+- Questions for the owner: none.
