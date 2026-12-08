@@ -565,3 +565,20 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 710/850 linked; 75 unlinked notes cite a work
 - Queue: Counter({'done': 81, 'todo': 67, 'skip': 67, 'hunted': 7})
 - Questions for the owner: none.
+
+## 2026-12-08 02:43 UTC (scheduled run): NOT RUN
+- The trigger fired and was delivered, but the session ended without doing the run (no work, no commits). Noted at the 14:43 run.
+
+## 2026-12-08 14:43–14:50 UTC (scheduled run)
+- No batches; no owner uploads; ready list holds only rejected items. Worked from `coverage.py --todo`.
+- Links and sections (4 notes linked):
+  - vol1-ch1 n77 linked to the existing Malleus section #femina-65 (Pars I q. 6, "Cur foeminae superstitiosae").
+  - jerome-vita-pauli #centaur-faun (Migne PL 23 cols. 22–23 = n12–n13): vol1-ch1 n75. Sources entry: Jerome doubts only the
+    centaur (devil or desert beast); the faun calls itself "mortal" and asks Antony's prayers.
+  - spina-quaestio-de-strigibus #clement-188 (Lyon 1620 vol. II pt 1, end of cap. XI, p. 188 = n167): vol1-ch1 n72 and n73.
+    Spina: an angel stood in for Clement at Rome while he was carried bodily to Pisa (Lecky: "His body, or an angel").
+- API spend: $0.
+- Linkcheck: 0 broken links.
+- ALL: 714/850 linked; 71 unlinked notes cite a work
+- Queue: Counter({'done': 85, 'skip': 67, 'todo': 63, 'hunted': 7})
+- Questions for the owner: none.
