@@ -9,7 +9,7 @@ back_link:
 meta_rows:
   - ["Author", "Bartolomeo Spina (Spina is Lecky’s “Spina”), a Dominican theologian and Master of the Sacred Palace (<a href=\"https://en.wikipedia.org/wiki/Bartolomeo_Spina\">Wikipedia</a>; details not verified here). The running heads give “Fr. Barthol. de Spina in Ponz. de Lam.” for the <em>Apologia</em>."]
   - ["Work", "The <em>Quaestio de strigibus</em> (1523) and the <em>Apologia</em> replying to Giovanni Francesco Ponzinibio’s <em>De lamiis</em>, both printed in the <em>Malleus maleficarum</em> collection."]
-  - ["Edition used", "Lyon: Claude Landry, 1620, vol. II, part 1: p. 191 (<a href=\"https://archive.org/details/bub_gb_v1J2VHKuIVEC/page/n170/mode/2up\">scan</a>) and pp. 299–300 (<a href=\"https://archive.org/details/bub_gb_v1J2VHKuIVEC/page/n301/mode/2up\">scan</a>). See <a href=\"grillandi-de-sortilegiis.html#malleus-edition\">the edition note</a>."]
+  - ["Edition used", "Lyon: Claude Landry, 1620, vol. II, part 1: pp. 188 (<a href=\"https://archive.org/details/bub_gb_v1J2VHKuIVEC/page/n167/mode/2up\">scan</a>) and 191 (<a href=\"https://archive.org/details/bub_gb_v1J2VHKuIVEC/page/n170/mode/2up\">scan</a>) and pp. 299–300 (<a href=\"https://archive.org/details/bub_gb_v1J2VHKuIVEC/page/n301/mode/2up\">scan</a>). See <a href=\"grillandi-de-sortilegiis.html#malleus-edition\">the edition note</a>."]
   - ["Cited in", "<a href=\"../rationalism/vol1-ch1.html#fn84\">Rationalism in Europe, ch. I, note 84</a>; <a href=\"../rationalism/vol1-ch1.html#fn5\">note 5</a> and <a href=\"../rationalism/vol1-ch1.html#fn67\">note 67</a> (the Como figures and Peter Martyr)"]
   - ["Status", "Four passages transcribed and translated (pp. 191, 193, 278, 299–300). Translation is this edition’s own draft."]
 abstract: |
@@ -137,6 +137,26 @@ abstract: |
 </div>
 
 <p>Of the two works Lecky cites for the “absolute rebellion” (<em>Quaestio</em> cap. xii and <em>Apologia</em> cap. ix), the first gives the Como figures and the second the Peter Martyr aside, and neither describes a revolt. The other authorities in the same note have now been checked: <a href="madden-phantasmata.html#p305">Madden vol. i. p. 305</a> is Lecky’s source for both the “thousand” and the “rebellion” (a rising of the people of Venice in 1518, which <a href="madden-phantasmata.html#venice-1518">archival sources do not support</a>: it was the Council of Ten that intervened), and <a href="thiers-traite-des-superstitions.html#bulls">Thiers</a> lists only papal bulls.</p>
+</section>
+
+<section id="clement-188" class="passage">
+<h2>Quaestio, cap. XI, p. 188: St Clement at Rome and at Pisa</h2>
+<p class="passage-source">Latin: Lyon, 1620, vol. II, part 1, end of cap. XI, p. 188, <a href="https://archive.org/details/bub_gb_v1J2VHKuIVEC/page/n167/mode/2up">scan n167</a>. Margin: “S. Clementis gutta unde Pisis habeantur” (whence St Clement’s drops at Pisa). The page before (OCR only) tells the same of St Ambrose, at Milan and at St Martin’s funeral in Tours.</p>
+<figure class="facsimile"><a href="../assets/img/ref/spina-1620-p188-clement.jpg"><img src="../assets/img/ref/spina-1620-p188-clement.jpg" alt="Latin text: “Huic etiam non dissimile contigit beato Clementi, Petri successori. Cum enim Missam Romæ celebraret …”" loading="lazy"></a><figcaption>Spina, <em>Quaestio de strigibus</em>, Lyon, 1620, p. 188. <span class="credit">Scan: Internet Archive (Google Books) · public domain</span></figcaption></figure>
+<div class="parallel">
+<div class="original" lang="la">
+<p>Huic etiam non dissimile, contigit beato Clementi, Petri successori. Cùm enim Missam Romæ celebraret, statim obdormire visus est, &amp; post tres horas ad seipsum reversus, vt videbatur, excusationem populo attulit, quod iussu beati Petri sibi necessarium fuit illo temporis spacio Pisanam Ecclesiam, quæ diuo Petro dicata fuerat, consecrare. <span class="cited-passage">In cuius rei fidem indubiam, tres guttas proprij sanguinis Pisis in Ecclesia illa reliquerat super marmoreum lapidem: quæ in hanc vsque diem in summa veneratione habentur in Ecclesia cathedrali ciuitatis illius.</span></p>
+<p><span class="cited-passage">Ex quo patet, quòd Angelus in figura sancti Clementis Romæ fuit pro tempore, quo factus ipse corporaliter Pisis erat ab Angelo deportatus</span>, &amp; inde Romam itidem creditur fuisse reductus. Secus autem de vtroque fuisset æstimandum, si dixissent se somniasse.</p>
+<p>Pari modo igitur affirmantibus strigibus, quòd corporaliter vadant ad cursum, credendum est. Et si videantur interim alicubi dormire, æstimandum est esse Diabolum in illarum forma seu figura.</p>
+</div>
+<div class="rendering">
+<p>Not unlike this is what happened to blessed Clement, Peter’s successor. While he was celebrating Mass at Rome he was suddenly seen to fall asleep, and after three hours, coming to himself as it seemed, he excused himself to the people: by order of blessed Peter he had had to consecrate, in that space of time, the church at Pisa dedicated to St Peter. <span class="cited-passage">As undoubted proof of this he had left three drops of his own blood in that church at Pisa, on a marble stone; and they are held in the highest veneration to this day in the cathedral church of that city.</span></p>
+<p><span class="cited-passage">From which it is plain that an angel in the form of St Clement was at Rome for the time during which he himself had been carried bodily to Pisa by an angel</span>, and is believed to have been brought back to Rome the same way. It would have been judged otherwise of both [saints] if they had said they had dreamt it.</p>
+<p>In the same way, therefore, when the witches affirm that they go bodily to their meeting, they are to be believed. And if meanwhile they seem to be asleep somewhere, it is to be judged that it is the Devil in their form or likeness.</p>
+</div>
+</div>
+<p class="editorial-note">Translation: this edition’s draft.</p>
+<p>Lecky’s summary (ch. I, text at note 72) is close: “His body, or an angel who had assumed its form, remained at Rome; but the saint was at the same time present at Pisa, where he left some drops of blood upon the marble.” Spina has no “or”: it was an angel at Rome, the saint bodily at Pisa. The point of the story for Spina is the last paragraph: a witch seen asleep in bed while she claims to have been at the sabbath is not dreaming; the sleeper is the Devil in her shape.</p>
 </section>
 
 <details class="collapse editor-notes"><summary>Editor’s notes on this page</summary>
