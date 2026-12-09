@@ -879,7 +879,7 @@ It has been said that the tendency of religious thought in the present day 'is a
 
 [^161]: It is worthy of notice that St. Augustine perceived very clearly the evil of torture, and stated the case against it with his usual force and terseness: <span class="foreign" lang="la">'Cum quæritur utrum sit nocens cruciatur et innocens luit pro incerto scelere certissimas pœnas'</span><span class="translation editorial" lang="en">[When it is asked whether he is guilty, he is tortured, and, innocent, he pays for an uncertain crime the most certain penalties.]</span> (<a class="popup-ref" href="../ref/augustine-de-civitate-dei.html#torture-633"><em>De Civ. Dei</em>, lib. xix. cap. 6</a>); but he concluded that it was necessary.
 
-[^162]: The tendency of all penal systems constructed under the influence of the clergy to make the legal code coextensive with the moral code, and to make punishments as much as possible of the nature of expiation, is well known. As a modern instance of this, Sweden is perhaps the most remarkable. See the striking book of Mr. Laing, upon its present condition.
+[^162]: The tendency of all penal systems constructed under the influence of the clergy to make the legal code coextensive with the moral code, and to make punishments as much as possible of the nature of expiation, is well known. As a modern instance of this, Sweden is perhaps the most remarkable. See the <a class="popup-ref" href="../ref/laing-tour-in-sweden.html#atonement">striking book of Mr. Laing</a>, upon its present condition.
 
 [^163]: <a class="popup-ref" href="../ref/plato-phaedo.html#ghosts-81cd">This theory is developed in the *Phædon*.</a> The Greeks had an extreme fear of the dead, and consequently a strong predisposition to see ghosts.
 
