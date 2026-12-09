@@ -8,8 +8,8 @@ back_link:
   text: Sources
 meta_rows:
   - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Joseph_de_Maistre\">Joseph de Maistre</a> (1753–1821). Lecky: “(<em>Soirées de St. Pétersbourg</em>, 6me Entretien.)” (<a href=\"../rationalism/vol1-ch4.html#fn45\">Chapter IV, note 45</a>)."]
-  - ["Edition used", "The 1831 Paris edition, vol. 2: Internet Archive <a href=\"https://archive.org/details/lessoiresdesa01mais\">lessoiresdesa01mais</a>; p. 437 = image <a href=\"https://archive.org/details/lessoiresdesa01mais/page/n462/mode/2up\">n462</a> and p. 452 = image <a href=\"https://archive.org/details/lessoiresdesa01mais/page/n477/mode/2up\">n477</a> (image = page + 25). Lecky gives the conversation but no page. The translation is this edition’s own draft."]
-  - ["Cited in", "<a href=\"../rationalism/vol1-ch4.html#fn45\">Rationalism, ch. IV, note 45</a>."]
+  - ["Edition used", "The 1831 second edition (Lyon and Paris: Rusand; imprint from the OCR of the title pages), tome I (earlier labelled here “vol. 2” in error; the scan’s title page reads “Tome I”): Internet Archive <a href=\"https://archive.org/details/lessoiresdesa01mais\">lessoiresdesa01mais</a>; p. 437 = image <a href=\"https://archive.org/details/lessoiresdesa01mais/page/n462/mode/2up\">n462</a> and p. 452 = image <a href=\"https://archive.org/details/lessoiresdesa01mais/page/n477/mode/2up\">n477</a> (image = page + 25); p. 318 = image <a href=\"https://archive.org/details/lessoiresdesa01mais/page/n343/mode/2up\">n343</a>. Lecky gives the conversation but no page. The translation is this edition’s own draft."]
+  - ["Cited in", "<a href=\"../rationalism/vol1-ch4.html#fn45\">Rationalism, ch. IV, note 45</a>; <a href=\"../rationalism/vol1-ch3.html#fn110\">ch. III, note 110</a> (5me entretien: the ancients’ physics)."]
   - ["Status", "Both pages read on the images. The Bacon quotations in the same note are from De Maistre’s separate <em>Examen de la philosophie de Bacon</em>, which Lecky names; “parfaitement nul et méprisable” and the Novum Organum sentence are on p. 100 of vol. 2 and are transcribed below; “un charlatan” was not found."]
 abstract: |
   <p>Lecky quotes De Maistre exactly when De Maistre says that ‘contempt for Locke is the beginning of wisdom’ and calls the Essay on the Human Understanding the most crushingly dull thing an ‘absolute lack of genius and style’ can produce. The two passages sit 15 pages apart, as Lecky’s ‘and that’ suggests. His further claim that De Maistre called Bacon ‘un charlatan’ was not found on either page.</p>
@@ -53,6 +53,28 @@ abstract: |
 </div>
 </div>
 <p>Lecky (ch. IV, note 45): “‘Le livre <em>De la Dignité et de l’Accroissement des Sciences</em> est donc un ouvrage parfaitement nul et méprisable. . . . Quant au <em>Novum Organon</em>, il est bien plus condamnable encore, puisque, indépendamment des erreurs particulières dont il fourmille, le but général de l’ouvrage le rend digne d’un Bedlam.’ (<em>Examen de la Philosophie de Bacon.</em>)” Exact apart from his “Organon” for “Organum” and the omission of the three reasons (his ellipsis). The word “charlatan” is not on this page (Lecky’s “un charlatan” was searched for in the volume only by the OCR and not found; De Maistre’s “charlatanisme” occurs on another page, n103, in a different sense).</p>
+</section>
+
+<section id="physique-318" class="passage">
+<h2>Why the ancients had no experimental physics (5me entretien, tome I, p. 318)</h2>
+<p class="passage-source">French: 1831, tome I, fifth conversation, p. 318, <a href="https://archive.org/details/lessoiresdesa01mais/page/n343/mode/2up">scan n343</a>.</p>
+<figure class="facsimile"><a href="../assets/img/ref/de-maistre-soirees-1831-i-p318.jpg"><img src="../assets/img/ref/de-maistre-soirees-1831-i-p318.jpg" alt="Printed page: “Au contraire, leur physique est à peu près nulle; car non-seulement ils n’attachaient aucun prix aux expériences physiques …”" loading="lazy"></a><figcaption>De Maistre, <em>Les Soirées de Saint-Pétersbourg</em>, 1831, tome I, p. 318. <span class="credit">Scan: Internet Archive · public domain</span></figcaption></figure>
+<div class="parallel">
+<div class="original" lang="fr">
+<p>Observez une belle loi de la Providence : depuis les temps primitifs, dont je ne parle point dans ce moment, elle n’a donné la physique expérimentale qu’aux chrétiens. Les anciens nous surpassaient certainement en force d’esprit … Au contraire, <span class="cited-passage">leur physique est à peu près nulle ; car non-seulement ils n’attachaient aucun prix aux expériences physiques, mais ils les méprisaient, et même ils y attachaient je ne sais quelle légère idée d’impiété, et ce sentiment confus venait de bien haut.</span> Lorsque toute l’Europe fut chrétienne, lorsque les prêtres furent les instituteurs universels … les sciences naturelles lui furent données.</p>
+</div>
+<div class="rendering">
+<p>Observe a fine law of Providence: since primitive times, of which I am not speaking now, it has given experimental physics only to Christians. The ancients certainly surpassed us in strength of mind … On the other hand, <span class="cited-passage">their physics is next to nothing; for not only did they set no value on physical experiments, but they despised them, and even attached to them some faint notion of impiety, and this confused feeling came from very high.</span> When all Europe was Christian, when the priests were the universal teachers … the natural sciences were given to mankind.</p>
+</div>
+</div>
+<p class="editorial-note">Translation: this edition’s draft.</p>
+<table class="collation">
+<tr><th>De Maistre (1831, p. 318)</th><th>Lecky (ch. III, note 110)</th></tr>
+<tr><td>Au contraire, leur physique</td><td>Leur physique</td></tr>
+<tr><td>ils <em>y</em> attachaient</td><td>ils attachaient</td></tr>
+<tr><td>je ne sais <em>quelle</em> légère idée</td><td>je ne sais <em>quel</em> légère idée</td></tr>
+</table>
+<p>Lecky quotes the sentence as “the true spirit of superstition”. In context de Maistre is making a providential argument: the ancients’ distaste for experiment was a feeling that “came from very high”, because God reserved natural science for a Christian Europe taught by priests.</p>
 </section>
 
 <details class="collapse editor-notes"><summary>Editor’s notes on this page</summary>

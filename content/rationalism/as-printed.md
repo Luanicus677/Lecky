@@ -65,6 +65,7 @@ Where Lecky quotes or counts from a source and the 1865 page differs from that s
 - “No less than *184* monasteries … more than *two millions* of florins” for Montalembert’s 124 monasteries and “more than two hundred millions” (vol. II, ch. VI, [note 183](vol2-ch6.html#fn183)). [Montalembert](../ref/montalembert-moines-doccident.html#joseph-ii-cxcix)
 - “that of the great towns, *123* per cent.” for Babbage’s 132 per cent (vol. II, ch. VI, [note 176](vol2-ch6.html#fn176)). [Babbage](../ref/babbage-economy-of-machinery.html#table-p5)
 - “censuit dictos *hic* Copernicum” for Fromondus’s “dictos *Nic.* Copernicum” (vol. I, ch. III, [note 101](vol1-ch3.html#fn101)). [Fromondus](../ref/fromondus-ant-aristarchus.html#decretum-1616)
+- “et même ils attachaient je ne sais *quel* légère idée” for de Maistre’s “ils *y* attachaient je ne sais *quelle* légère idée” (vol. I, ch. III, [note 110](vol1-ch3.html#fn110)). [De Maistre](../ref/de-maistre-soirees-de-saint-petersbourg.html#physique-318)
 
 Whether each is Lecky’s slip, his printer’s, or the reading of an edition he used is not known; the larger disagreements are discussed on [Lecky and his sources](lecky-and-his-sources.html).
 
