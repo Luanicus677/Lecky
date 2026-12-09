@@ -599,3 +599,15 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 719/850 linked; 66 unlinked notes cite a work
 - Queue: Counter({'done': 90, 'skip': 67, 'todo': 58, 'hunted': 7})
 - Questions for the owner: none.
+
+## 2026-12-09 14:43–14:48 UTC (scheduled run)
+- No batches; no owner uploads.
+- Page added (1 note linked): laing-tour-in-sweden (London: Longman 1839, `tourinswedenin1800lainuoft`, pp. 324–325 =
+  n339–n340; p. 323 from the OCR): vol1-ch3 n162. Laing's "atonement … for the moral guilt" principle; 14 condemned to death
+  or chains for life for "contempt of God" and 242 to chains for "mockery of the public service of God", 1830–36. Curiosity added.
+- Left for later: vol2-ch6 n88 (Malthus and Senior, whole works, no passage named).
+- API spend: $0.
+- Linkcheck: 0 broken links.
+- ALL: 720/850 linked; 65 unlinked notes cite a work
+- Queue: Counter({'done': 91, 'skip': 67, 'todo': 57, 'hunted': 7})
+- Questions for the owner: none.

@@ -959,3 +959,6 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
 ### 9 Dec 2026 (scheduled run 02:43)
 - De Maistre, Soirées, 2nd ed. 1831 (Rusand): `lessoiresdesa01mais` = TOME I (entretiens 1–6; 5me entretien begins OCR line
   10482), p. 318 = n343 (page + 25); `lessoiresdesa02mais` = TOME II (from 7me entretien).
+
+### 9 Dec 2026 (scheduled run 14:43)
+- Laing, A Tour in Sweden in 1838 (1839) `tourinswedenin1800lainuoft`: p. 324 = n339, p. 325 = n340 (page + 15).
