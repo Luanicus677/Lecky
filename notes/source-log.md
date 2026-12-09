@@ -955,3 +955,7 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
 ### 8 Dec 2026 (scheduled run 14:43)
 - Migne PL 23: Vita Pauli cols. 22–23 = n12–n13 (centaur, faun).
 - Spina, Quaestio (Lyon 1620, vol. II pt 1 `bub_gb_v1J2VHKuIVEC`): p. 188 = n167 (end of cap. XI; cap. XII starts on it).
+
+### 9 Dec 2026 (scheduled run 02:43)
+- De Maistre, Soirées, 2nd ed. 1831 (Rusand): `lessoiresdesa01mais` = TOME I (entretiens 1–6; 5me entretien begins OCR line
+  10482), p. 318 = n343 (page + 25); `lessoiresdesa02mais` = TOME II (from 7me entretien).

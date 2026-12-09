@@ -582,3 +582,20 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 714/850 linked; 71 unlinked notes cite a work
 - Queue: Counter({'done': 85, 'skip': 67, 'todo': 63, 'hunted': 7})
 - Questions for the owner: none.
+
+## 2026-12-09 02:43–02:50 UTC (scheduled run)
+- No batches; no owner uploads. Matched unlinked notes against existing source pages (cheap links), then one new section.
+- Links to existing pages (5 notes): vol1-ch1 n18 (Augustine De civ. Dei XV.23 #incubi-467), vol2-ch5 n22 (Lecky's own
+  Leaders of Public Opinion), vol2-ch6 n118 (Jubinal, Jacob, Leroy; work-level), vol2-ch6 n138 (Bouterwek; work-level).
+- Section added: de-maistre-soirees-de-saint-petersbourg #physique-318 (1831 tome I p. 318 = n343): vol1-ch3 n110.
+  OCR fix in the note: "quelle" -> "quel" (Lecky prints "je ne sais quel légère idée", checked with lecky_line.py);
+  as-printed entry (Lecky also omits "y" before "attachaient"). Correction: the scan lessoiresdesa01mais is tome I, not
+  "vol. 2" as the page said.
+- Not linked: vol2-ch5 n136 "Thiers" is the historian (Revolution), not the Traité des superstitions; vol2-ch6 n76 Paramo
+  (Jewish miracles) not covered by the existing Paramo page; vol1-ch3 n162 Laing is his book on Sweden, not the Notes of a
+  Traveller page.
+- API spend: $0.
+- Linkcheck: 0 broken links.
+- ALL: 719/850 linked; 66 unlinked notes cite a work
+- Queue: Counter({'done': 90, 'skip': 67, 'todo': 58, 'hunted': 7})
+- Questions for the owner: none.
