@@ -585,7 +585,7 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 
 ## 2026-12-09 02:43–02:50 UTC (scheduled run)
 - No batches; no owner uploads. Matched unlinked notes against existing source pages (cheap links), then one new section.
-- Links to existing pages (5 notes): vol1-ch1 n18 (Augustine De civ. Dei XV.23 #incubi-467), vol2-ch5 n22 (Lecky's own
+- Links to existing pages (4 notes; 5 linked in all this run): vol1-ch1 n18 (Augustine De civ. Dei XV.23 #incubi-467), vol2-ch5 n22 (Lecky's own
   Leaders of Public Opinion), vol2-ch6 n118 (Jubinal, Jacob, Leroy; work-level), vol2-ch6 n138 (Bouterwek; work-level).
 - Section added: de-maistre-soirees-de-saint-petersbourg #physique-318 (1831 tome I p. 318 = n343): vol1-ch3 n110.
   OCR fix in the note: "quelle" -> "quel" (Lecky prints "je ne sais quel légère idée", checked with lecky_line.py);
