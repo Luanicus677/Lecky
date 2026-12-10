@@ -1296,4 +1296,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="gregory-nazianzen-invectives-against-julian.html">Gregory Nazianzen, <em>Invectives against Julian</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">At Julian’s sacrifices the entrails showed “the figure of the Cross enclosed within a garland”: a story Gregory tells while “wavering in my judgment”.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="libanius-pro-templis.html">Libanius, <em>Pro templis</em></a><span class="work-status">2 passages</span></div>
+<div class="work-desc">“The temples are the soul of the country”: a pagan plea for the peasants’ shrines, in Lardner’s English; Constantine “made no alteration in the legal worship”.</div>
+</li>
 </ul>
