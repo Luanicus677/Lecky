@@ -623,3 +623,16 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 721/850 linked; 64 unlinked notes cite a work
 - Queue: Counter({'done': 92, 'skip': 67, 'todo': 56, 'hunted': 7})
 - Questions for the owner: none.
+
+## 2026-12-10 14:43–14:48 UTC (scheduled run)
+- No batches; no owner uploads.
+- Page added (2 notes linked): libanius-pro-templis (Lardner's English translation, appendix to "Arguments of Celsus, Porphyry
+  and the Emperor Julian against the Christians", 1830, `argumentscelsus00libagoog`, pp. 75, 77–78 = n91, n93–n94; Greek not
+  read): vol2-ch4 n24 and the Pro Templis half of n19. Lardner: Constantine "made no alteration in the legal worship"; "the
+  temples are the soul of the country". Lecky's "very eye of nature … poetry of life" is his own colouring (on these pages).
+  n19's other half (De vita sua, Morel 1627 vol. ii p. 11) remains unverified and on the owner's list.
+- API spend: $0.
+- Linkcheck: 0 broken links.
+- ALL: 723/850 linked; 62 unlinked notes cite a work
+- Queue: Counter({'done': 94, 'skip': 67, 'todo': 55, 'hunted': 6})
+- Questions for the owner: none.

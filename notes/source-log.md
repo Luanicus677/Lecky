@@ -966,3 +966,6 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
 ### 10 Dec 2026 (scheduled run 02:43)
 - C. W. King, Julian the Emperor (1888) `julianemperor00king`: Gregory's First Invective p. 30 = n49 (page + 19). Also contains
   the Second Invective and Libanius' Monody (possible route for Libanius notes vol2-ch4 n19, n24 in English).
+
+### 10 Dec 2026 (scheduled run 14:43)
+- Libanius, Pro templis, tr. Lardner, appendix in `argumentscelsus00libagoog` (1830): p. 75 = n91, pp. 76–79 = n92–n95 (page + 16).
