@@ -611,3 +611,15 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 720/850 linked; 65 unlinked notes cite a work
 - Queue: Counter({'done': 91, 'skip': 67, 'todo': 57, 'hunted': 7})
 - Questions for the owner: none.
+
+## 2026-12-10 02:43–02:48 UTC (scheduled run)
+- No batches; no owner uploads.
+- Page added (1 note linked): gregory-nazianzen-invectives-against-julian (King's English tr., Bell 1888,
+  `julianemperor00king`, First Invective §§ 53–54, pp. 30–31 = n49–n50; not Lecky's edition; Greek not read): vol1-ch1 n31.
+  Gregory himself is "wavering in my judgment" about the story; the cross is "enclosed within a garland" (Lecky: "surmounted
+  by a crown"), which Julian's adviser read as the Christians "hemmed in". Lecky's "3rd Oration" numbering not verified.
+- API spend: $0.
+- Linkcheck: 0 broken links.
+- ALL: 721/850 linked; 64 unlinked notes cite a work
+- Queue: Counter({'done': 92, 'skip': 67, 'todo': 56, 'hunted': 7})
+- Questions for the owner: none.

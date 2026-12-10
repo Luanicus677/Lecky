@@ -962,3 +962,7 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
 
 ### 9 Dec 2026 (scheduled run 14:43)
 - Laing, A Tour in Sweden in 1838 (1839) `tourinswedenin1800lainuoft`: p. 324 = n339, p. 325 = n340 (page + 15).
+
+### 10 Dec 2026 (scheduled run 02:43)
+- C. W. King, Julian the Emperor (1888) `julianemperor00king`: Gregory's First Invective p. 30 = n49 (page + 19). Also contains
+  the Second Invective and Libanius' Monody (possible route for Libanius notes vol2-ch4 n19, n24 in English).
