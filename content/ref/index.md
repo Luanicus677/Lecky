@@ -1292,4 +1292,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="laing-tour-in-sweden.html">Laing, <em>A Tour in Sweden in 1838</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">“Who will say that the Inquisition was abolished by Luther’s Reformation?”: 14 Swedes condemned to death or chains for “contempt of God” in 1830–36.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="gregory-nazianzen-invectives-against-julian.html">Gregory Nazianzen, <em>Invectives against Julian</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">At Julian’s sacrifices the entrails showed “the figure of the Cross enclosed within a garland”: a story Gregory tells while “wavering in my judgment”.</div>
+</li>
 </ul>

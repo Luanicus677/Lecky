@@ -485,7 +485,7 @@ It is impossible to leave the history of witchcraft without reflecting how vast 
 
 [^30]: <a class="popup-ref" href="../ref/jerome-vita-hilarionis.html#chariot-race">Vita Sancti Hilarionis</a>. This miracle is related by Beugnot. The whole life of St. Hilarion is crowded with prodigies that illustrate the view taken in the text. Besides curing about two hundred persons in a little more than a month, driving away serpents, &c., we find the saint producing rain with the same facility as the later witches.
 
-[^31]: St. Gregory Nazianzen (3rd Oration against Julian).
+[^31]: St. Gregory Nazianzen (<a class="popup-ref" href="../ref/gregory-nazianzen-invectives-against-julian.html#cross-in-entrails">3rd Oration against Julian</a>).
 
 [^32]: <a class="popup-ref" href="../ref/codex-theodosianus-ix-16.html#law-7">Cod. Th. lib. ix. t. xvi. l. 7, &c.</a>
 
