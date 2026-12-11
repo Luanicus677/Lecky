@@ -972,3 +972,7 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
 
 ### 11 Dec 2026 (scheduled run 02:43)
 - `argumentscelsus00libagoog` (1830): pp. 66–69 = n84–n87 (page + 18); pp. 70–71 MISSING from the scan; p. 72 = n88 (page + 16).
+
+### 11 Dec 2026 (scheduled run 14:43)
+- Arguments of Celsus … (1830), second scan `bub_gb_3IAEAAAAQAAJ` (complete where `argumentscelsus00libagoog` lacks pp. 70–71):
+  p. 69 = n88, p. 70 = n89, p. 71 = n90 (page + 19).

@@ -650,3 +650,15 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 724/850 linked; 61 unlinked notes cite a work
 - Queue: Counter({'done': 95, 'skip': 67, 'todo': 54, 'hunted': 6})
 - Questions for the owner: none.
+
+## 2026-12-11 14:43–14:48 UTC (scheduled run)
+- No batches; no owner uploads.
+- Gap filled on an existing page (no new notes linked): julian-edict-on-teachers #schools, pp. 70–71 read from a second scan of
+  the 1830 book (`bub_gb_3IAEAAAAQAAJ`, n89–n90). The edict ends "let no youths be prevented from resorting to whatever schools
+  they please … it is requisite to instruct, and not to punish the ignorant": this confirms Lecky's claim that Julian barred
+  Christian teaching, not study.
+- API spend: $0.
+- Linkcheck: 0 broken links.
+- ALL: 724/850 linked; 61 unlinked notes cite a work
+- Queue: Counter({'done': 95, 'skip': 67, 'todo': 54, 'hunted': 6})
+- Questions for the owner: none.
