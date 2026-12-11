@@ -636,3 +636,17 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 723/850 linked; 62 unlinked notes cite a work
 - Queue: Counter({'done': 94, 'skip': 67, 'todo': 55, 'hunted': 6})
 - Questions for the owner: none.
+
+## 2026-12-11 02:43–02:49 UTC (scheduled run)
+- No batches; no owner uploads.
+- Page added (1 note linked): julian-edict-on-teachers (English, "An Edict, forbidding the Christians to teach the literature of
+  the Heathens", in `argumentscelsus00libagoog` 1830, pp. 68–69 = n86–n87; pp. 70–71 missing from the scan): vol2-ch5 n16.
+  Supports Lecky (teaching forbidden, on the ground that teachers must not "despise the gods whom they honoured"); the
+  translation gives no addressee, so Lecky's "Epistle to Jamblichus" is unconfirmed.
+- Correction: libanius-pro-templis now names Theodosius as the emperor addressed, from the translator's headnote (p. 72, read on
+  the image).
+- API spend: $0.
+- Linkcheck: 0 broken links.
+- ALL: 724/850 linked; 61 unlinked notes cite a work
+- Queue: Counter({'done': 95, 'skip': 67, 'todo': 54, 'hunted': 6})
+- Questions for the owner: none.

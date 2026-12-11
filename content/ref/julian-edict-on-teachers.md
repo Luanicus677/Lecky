@@ -7,7 +7,7 @@ back_link:
   url: index.html
   text: Sources
 meta_rows:
-  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Julian_(emperor)\">Julian</a>, the last pagan emperor."]
+  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Julian_(emperor)\">Julian</a>, Roman emperor."]
   - ["Edition used", "English only: “An Edict, forbidding the Christians to teach the literature of the Heathens”, in <em>Arguments of Celsus, Porphyry and the Emperor Julian against the Christians</em>, 1830 (date from the Internet Archive record). Internet Archive <a href=\"https://archive.org/details/argumentscelsus00libagoog\">argumentscelsus00libagoog</a> (Google Books scan): pp. 68–69 = <a href=\"https://archive.org/details/argumentscelsus00libagoog/page/n86/mode/2up\">n86</a>–<a href=\"https://archive.org/details/argumentscelsus00libagoog/page/n87/mode/2up\">n87</a>. The scan lacks pp. 70–71, so the end of the edict is missing. Not Lecky’s text; the Greek has not been read."]
   - ["Cited in", "<a href=\"../rationalism/vol2-ch5.html#fn16\">Rationalism, ch. V, note 16</a> (“See his Epistle to Jamblichus”)."]
   - ["Status", "Pp. 68–69 read on the page images and transcribed. That this edict is the letter Lecky means is our identification from its content; this translation gives it no addressee, and the heading “to Jamblichus” has not been found."]

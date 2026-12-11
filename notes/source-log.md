@@ -969,3 +969,6 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
 
 ### 10 Dec 2026 (scheduled run 14:43)
 - Libanius, Pro templis, tr. Lardner, appendix in `argumentscelsus00libagoog` (1830): p. 75 = n91, pp. 76–79 = n92–n95 (page + 16).
+
+### 11 Dec 2026 (scheduled run 02:43)
+- `argumentscelsus00libagoog` (1830): pp. 66–69 = n84–n87 (page + 18); pp. 70–71 MISSING from the scan; p. 72 = n88 (page + 16).
