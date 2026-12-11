@@ -1300,4 +1300,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="libanius-pro-templis.html">Libanius, <em>Pro templis</em></a><span class="work-status">2 passages</span></div>
 <div class="work-desc">“The temples are the soul of the country”: a pagan plea for the peasants’ shrines, in Lardner’s English; Constantine “made no alteration in the legal worship”.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="julian-edict-on-teachers.html">Julian, Edict on Christian teachers</a><span class="work-status">1 passage</span></div>
+<div class="work-desc">“Absurd for those who explain their works to despise the gods whom they honoured”: Julian bars Christians from teaching the classics.</div>
+</li>
 </ul>

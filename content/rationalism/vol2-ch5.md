@@ -437,7 +437,7 @@ It is thus that amid the transformation or dissolution of intellectual dogmas th
 
 [^15]: Sarpi, p. 80. <a class="popup-ref" href="../ref/llorente-histoire-de-linquisition.html">Llorente</a>, Hist. de l'Inquisition, tom. ii. p. 272. This tendency of the Italian mind accounts for the small amount of bloodshed at Rome by the Inquisition. I cannot, indeed, remember more than four instances of men having been burnt alive there — the pantheistic philosopher Bruno; a brother of Du Chesne, the historian of the persecutions in the Netherlands; a heretic who is spoken of by Scaliger; and the famous Arnauld of Brescia, who was burnt on the pretext of 'political heresies.'
 
-[^16]: Julian did not, as is sometimes said, forbid the Christians studying the classic writings, but he prohibited them from teaching them on the ground that it was absurd for those who despised and repudiated the ancient gods to expound the records of their acts. See his Epistle to Jamblichus.
+[^16]: Julian did not, as is sometimes said, forbid the Christians studying the classic writings, but he prohibited them from teaching them on the ground that it was absurd for those who despised and repudiated the ancient gods to expound the records of their acts. See his <a class="popup-ref" href="../ref/julian-edict-on-teachers.html#edict">Epistle to Jamblichus</a>.
 
 [^17]: <a class="popup-ref" href="../ref/sarpi-historia-dell-inquisizione.html#other-notes">Sarpi, pp. 192, 193</a>. Milton gives a slight sketch of the history of censorships in his Areopagitica.
 
