@@ -1308,4 +1308,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="malthus-essay-on-population.html">Malthus, <em>Essay on the Principle of Population</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">The poor-laws let a poor man marry without means, and so “create the poor which they maintain” (6th ed., 1826).</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="chevalier-cours-economie-politique-monnaie.html">Chevalier, <em>Cours d’économie politique</em>: <em>La Monnaie</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Value has “two different measures”, supply and demand and Ricardo’s cost of production, which usually “lead in the end to the same result”.</div>
+</li>
 </ul>
