@@ -979,3 +979,6 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
 
 ### 12 Dec 2026 (scheduled run 02:43)
 - Malthus, Essay on Population, 6th ed. 1826 vol. II `essayonprinciple02malt`: p. 81 = n88 (page + 7; page_numbers.json says +20).
+
+### 12 Dec 2026 (scheduled run 14:43)
+- Chevalier, Cours d'économie politique: La Monnaie (1850) `bub_gb_31aJgT4CDn8C`: sec. V opens at n156 (unnumbered page).

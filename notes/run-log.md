@@ -673,3 +673,14 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 725/850 linked; 60 unlinked notes cite a work
 - Queue: Counter({'done': 96, 'skip': 67, 'todo': 53, 'hunted': 6})
 - Questions for the owner: none.
+
+## 2026-12-12 14:43–14:49 UTC (scheduled run)
+- No batches; no owner uploads.
+- Page added (1 note linked): chevalier-cours-economie-politique-monnaie (La Monnaie, Meline 1850, `bub_gb_31aJgT4CDn8C`,
+  sec. V ch. I = n156): vol2-ch6 n24. Lecky's note closely paraphrases Chevalier's "deux mesures différentes" (supply and demand vs
+  Ricardo's cost of production). OCR fix in the note: "Che\-allier" -> "Chevallier, *Econ. Polit.*" (checked with lecky_line.py).
+- API spend: $0.
+- Linkcheck: 0 broken links.
+- ALL: 726/850 linked; 59 unlinked notes cite a work
+- Queue: Counter({'done': 97, 'skip': 67, 'todo': 52, 'hunted': 6})
+- Questions for the owner: none.
