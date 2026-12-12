@@ -1304,4 +1304,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="julian-edict-on-teachers.html">Julian, Edict on Christian teachers</a><span class="work-status">1 passage</span></div>
 <div class="work-desc">“Absurd for those who explain their works to despise the gods whom they honoured”: Julian bars Christians from teaching the classics.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="malthus-essay-on-population.html">Malthus, <em>Essay on the Principle of Population</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The poor-laws let a poor man marry without means, and so “create the poor which they maintain” (6th ed., 1826).</div>
+</li>
 </ul>

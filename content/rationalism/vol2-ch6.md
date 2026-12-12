@@ -591,7 +591,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^87]: <a class="popup-ref" href="../ref/wade-middle-and-working-classes.html#pestilence-1349">Wade, History of the Middle and Working Classes</a>.
 
-[^88]: Besides the great work of Malthus, there is an admirable exposition of this doctrine in Senior's Political Economy. Perhaps the most enthusiastic champion of luxury is Filangieri.
+[^88]: Besides the <a class="popup-ref" href="../ref/malthus-essay-on-population.html#poor-laws">great work of Malthus</a>, there is an admirable exposition of this doctrine in Senior's Political Economy. Perhaps the most enthusiastic champion of luxury is Filangieri.
 
 [^89]: This has been noticed in a very forcible but, of course, one sided manner by <a class="popup-ref" href="../ref/de-maistre-du-pape.html#malthus-celibacy">De Maistre, who recurs to the subject again and again in his works</a>; also by Villeneuve Bargemont, Economie Politique Chrétienne.
 
