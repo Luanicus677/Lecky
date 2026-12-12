@@ -662,3 +662,14 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 724/850 linked; 61 unlinked notes cite a work
 - Queue: Counter({'done': 95, 'skip': 67, 'todo': 54, 'hunted': 6})
 - Questions for the owner: none.
+
+## 2026-12-12 02:43–02:47 UTC (scheduled run)
+- No batches; no owner uploads.
+- Page added (1 note linked): malthus-essay-on-population (6th ed., Murray 1826, vol. II `essayonprinciple02malt`, bk III ch. VI,
+  pp. 81–82 = n88–n89; page_numbers.json is 13 off): vol2-ch6 n88 ("the great work of Malthus"; passage our choice). Senior and
+  Filangieri in the same note not covered.
+- API spend: $0.
+- Linkcheck: 0 broken links.
+- ALL: 725/850 linked; 60 unlinked notes cite a work
+- Queue: Counter({'done': 96, 'skip': 67, 'todo': 53, 'hunted': 6})
+- Questions for the owner: none.

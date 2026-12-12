@@ -976,3 +976,6 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
 ### 11 Dec 2026 (scheduled run 14:43)
 - Arguments of Celsus … (1830), second scan `bub_gb_3IAEAAAAQAAJ` (complete where `argumentscelsus00libagoog` lacks pp. 70–71):
   p. 69 = n88, p. 70 = n89, p. 71 = n90 (page + 19).
+
+### 12 Dec 2026 (scheduled run 02:43)
+- Malthus, Essay on Population, 6th ed. 1826 vol. II `essayonprinciple02malt`: p. 81 = n88 (page + 7; page_numbers.json says +20).
