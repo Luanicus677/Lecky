@@ -986,3 +986,8 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
 ### 13 Dec 2026 (scheduled run 02:43)
 - Anderson 1764 vol. I `historicalchrono01ande`: p. 17 = n76, p. 18 = n77 (page + 59 here; djvu object numbers off by one).
 - Eymericus, Directorium inquisitorum, Rome 1578 `bub_gb_flCg6iBRV6EC` (Lecky's edition): pp. 59–60 = n89–n90 (page + 30).
+
+### 13 Dec 2026 (scheduled run 14:43)
+- Malone, English Stage 1800 `10747532bsb`: p. 9 = n14.
+- Monteil, Histoire des Français des divers états, 1853 tome III `histoiredesfran03montuoft`: p. 342 = n353, p. 343 = n354 (page + 11;
+  page_numbers.json gives 312/313 for n324/n325, which are really pp. 313 etc. of another numbering: do not trust it).

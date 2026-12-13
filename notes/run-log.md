@@ -698,3 +698,18 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 728/850 linked; 57 unlinked notes cite a work
 - Queue: Counter({'done': 99, 'skip': 67, 'todo': 50, 'hunted': 6})
 - Questions for the owner: none.
+
+## 2026-12-13 14:43–14:50 UTC (scheduled run)
+- No batches; no owner uploads.
+- vol2-ch6 n121 linked, both halves:
+  - malone-historical-account-english-stage #feast-of-fools (1800, p. 9 = n14; Lecky's page): Feasts of Fools and of the Ass
+    "instituted, although perhaps under other names, in the Greek Church, about the year 990" (inside a quotation).
+  - monteil-histoire-des-francais (new; Paris: Lecou 1853, tome III, p. 342 = n353; Lecky's edition; page_numbers.json wrong):
+    the Mère Sotte in the king's comic war with the pope "au commencement de ce siècle", in the XVIe-siècle section.
+    FINDING (sources entry, "Dates, figures and names"): Lecky says "beginning of the tenth century" (checked on his page);
+    Monteil means the sixteenth.
+- API spend: $0.
+- Linkcheck: 0 broken links.
+- ALL: 729/850 linked; 56 unlinked notes cite a work
+- Queue: Counter({'done': 100, 'skip': 67, 'todo': 49, 'hunted': 6})
+- Questions for the owner: none.
