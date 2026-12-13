@@ -1312,4 +1312,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="chevalier-cours-economie-politique-monnaie.html">Chevalier, <em>Cours d’économie politique</em>: <em>La Monnaie</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Value has “two different measures”, supply and demand and Ricardo’s cost of production, which usually “lead in the end to the same result”.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="monteil-histoire-des-francais.html">Monteil, <em>Histoire des Français des divers états</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The king of France fights the pope “with the sword of comedy”: Gringore’s Mère Sotte at the Halles, in the sixteenth century.</div>
+</li>
 </ul>
