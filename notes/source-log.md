@@ -982,3 +982,7 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
 
 ### 12 Dec 2026 (scheduled run 14:43)
 - Chevalier, Cours d'économie politique: La Monnaie (1850) `bub_gb_31aJgT4CDn8C`: sec. V opens at n156 (unnumbered page).
+
+### 13 Dec 2026 (scheduled run 02:43)
+- Anderson 1764 vol. I `historicalchrono01ande`: p. 17 = n76, p. 18 = n77 (page + 59 here; djvu object numbers off by one).
+- Eymericus, Directorium inquisitorum, Rome 1578 `bub_gb_flCg6iBRV6EC` (Lecky's edition): pp. 59–60 = n89–n90 (page + 30).

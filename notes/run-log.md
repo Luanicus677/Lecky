@@ -684,3 +684,17 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 726/850 linked; 59 unlinked notes cite a work
 - Queue: Counter({'done': 97, 'skip': 67, 'todo': 52, 'hunted': 6})
 - Questions for the owner: none.
+
+## 2026-12-13 02:43–02:51 UTC (scheduled run)
+- No batches; no owner uploads.
+- Sections added (2 notes linked):
+  - anderson-origin-of-commerce #bells (1764 vol. I p. 17 = n76): vol1-ch3 n81 (bells invented by Paulinus of Nola, after
+    Pancirollus). Lecky's "vol. ii. p. 36" does not fit the 1764 edition; passage our identification.
+  - eymericus-directorium-inquisitorum #lateran-60 (Rome 1578, `bub_gb_flCg6iBRV6EC`, p. 60 = n90; Lecky's edition, page
+    matches): vol2-ch4 n36. Eymericus gives it as Innocent III "in concilio generali" (a council canon), Lecky "the bull".
+    OCR fixes in the note: "Hist, de VEglise … torn." -> "Hist. de l'Eglise … tom.", "Romas" -> "Romæ" (checked).
+- API spend: $0.
+- Linkcheck: 0 broken links.
+- ALL: 728/850 linked; 57 unlinked notes cite a work
+- Queue: Counter({'done': 99, 'skip': 67, 'todo': 50, 'hunted': 6})
+- Questions for the owner: none.
