@@ -62,3 +62,13 @@ abstract: |
 </blockquote>
 <p class="editorial-note">Margin on p. 193: “Sumptuary Laws in King Edward III’s Reign in Food and Apparel.”</p>
 </section>
+
+<section id="bells" class="passage">
+<h2>Bells invented by Paulinus of Nola (vol. I, p. 17)</h2>
+<p class="passage-source">English: 1764, vol. I, p. 17, under A.D. 400, <a href="https://archive.org/details/historicalchrono01ande/page/n76/mode/2up">scan n76</a>; margin: “Bells invented.” Lecky cites “vol. ii. p. 36”, which does not match this edition; the passage is our identification.</p>
+<figure class="facsimile"><a href="../assets/img/ref/anderson-commerce-1764-i-p17-bells.jpg"><img src="../assets/img/ref/anderson-commerce-1764-i-p17-bells.jpg" alt="Printed page: “400 Pancirollus says, that about the Year 400, Bells were invented by Paulinus Bishop of Nola in Campania, and thence named Campanæ.”" loading="lazy"></a><figcaption>Anderson, 1764, vol. I, p. 17. <span class="credit">Scan: Internet Archive · public domain</span></figcaption></figure>
+<blockquote>
+<p><span class="cited-passage"><em>Pancirollus</em> says, that about the Year 400, Bells were invented by <em>Paulinus</em> Bishop of <em>Nola</em> in <em>Campania</em>, and thence named <em>Campanæ</em>.</span></p>
+</blockquote>
+<p>Lecky (ch. III, text at note 81): the church bell “is said to have been invented by Paulinus, a bishop of Nola in Campania, about the year 400.” Anderson gives it as hearsay from Pancirollus, as Lecky’s “is said” does. Under A.D. 550–560 (p. 23, OCR) Anderson adds that bells were first mentioned in France about then, “although Paulinus, Bishop of Nola, had, before this Time, introduced them into Churches in Italy”, and that the Greeks did not know them until the Venetians sent some in the ninth century.</p>
+</section>

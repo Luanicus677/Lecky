@@ -712,7 +712,7 @@ It has been said that the tendency of religious thought in the present day 'is a
 
 [^80]: Better known as Fra Bartolomeo.
 
-[^81]: Anderson, *Hist. of Commerce*, vol. ii. p. 36. There is a very curious collection of passages from the Acts of the Saints, in which bells are alluded to (but none of them apparently earlier than the beginning of the seventh century) in an out-of-the-way quarter. (Suarez, *De Fide*, lib. ii. c. 16.) See, too, Colgan's *Acta Sanctorum Hiberniæ*, tom. i. p. 149.
+[^81]: <a class="popup-ref" href="../ref/anderson-origin-of-commerce.html#bells">Anderson, *Hist. of Commerce*, vol. ii. p. 36</a>. There is a very curious collection of passages from the Acts of the Saints, in which bells are alluded to (but none of them apparently earlier than the beginning of the seventh century) in an out-of-the-way quarter. (Suarez, *De Fide*, lib. ii. c. 16.) See, too, Colgan's *Acta Sanctorum Hiberniæ*, tom. i. p. 149.
 
 [^82]: Anderson, vol. i. p. 30. There had before been known a water organ, called an hydraulicon. There was also a wind instrument which some have placed among the antecedents of the organ, but which seems to have been almost exactly the same as a Scotch bagpipe. I am sorry to say Julian had the bad taste to praise it in one of his epigrams. (See <a class="popup-ref" href="../ref/burney-general-history-of-music.html#julian-organ">Burney</a>, *Hist. of Music*, vol. ii. pp. 65–67.) There is a curious series of papers on the musical instruments in the middle ages, by Coussemaker, in the *Annales Archéologiques* (edited by Didron), tom. iv. They have since, I believe, been published separately.
 
