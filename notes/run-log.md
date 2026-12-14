@@ -726,3 +726,13 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 729/850 linked; 56 unlinked notes cite a work
 - Queue: Counter({'done': 100, 'skip': 67, 'todo': 49, 'hunted': 6})
 - Questions for the owner: none.
+
+## 2026-12-14 14:43–14:48 UTC (scheduled run)
+- No batches; no owner uploads.
+- Page added (1 note linked): warden-consular-establishments (French tr., Paris: Dentu 1815, `deloriginedelan00wardgoog`,
+  ch. III p. 22 = n58; English original not found online): vol2-ch6 n93. Passage our choice (Lecky cites the whole work).
+- API spend: $0.
+- Linkcheck: 0 broken links.
+- ALL: 730/850 linked; 55 unlinked notes cite a work
+- Queue: Counter({'done': 101, 'skip': 66, 'todo': 49, 'hunted': 6})
+- Questions for the owner: none.

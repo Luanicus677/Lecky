@@ -996,3 +996,6 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
 - Rohrbacher, Histoire universelle de l'Église catholique, Gaume 1850, tome XVII `histoireunivers17rohr`: p. 220 = n229 (page + 9).
 - DEAD END: Matter, Hist. critique du gnosticisme, tom. i pp. 88–98 (vol1-ch3 n29): neither 1828 tome I (`histoirecritiqu05mattgoog`;
   tome II is `histoirecritiqu09mattgoog`) nor 1843 tome I fits (Isis / Virgin not there).
+
+### 14 Dec 2026 (scheduled run 14:43)
+- Warden, De l'origine … des établissemens consulaires (Paris 1815) `deloriginedelan00wardgoog`: p. 22 = n58, p. 23 = n59 (page + 36).
