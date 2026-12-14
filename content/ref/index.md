@@ -1316,4 +1316,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="monteil-histoire-des-francais.html">Monteil, <em>Histoire des Français des divers états</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">The king of France fights the pope “with the sword of comedy”: Gringore’s Mère Sotte at the Halles, in the sixteenth century.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="rohrbacher-histoire-eglise-catholique.html">Rohrbacher, <em>Histoire universelle de l’Église catholique</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The Council of Avignon (1209) made knights swear “to devote themselves to the extermination of the heretics”: told by a Catholic historian quoting a Protestant one.</div>
+</li>
 </ul>
