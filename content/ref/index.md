@@ -1320,4 +1320,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="rohrbacher-histoire-eglise-catholique.html">Rohrbacher, <em>Histoire universelle de l’Église catholique</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">The Council of Avignon (1209) made knights swear “to devote themselves to the extermination of the heretics”: told by a Catholic historian quoting a Protestant one.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="warden-consular-establishments.html">Warden, <em>On Consular Establishments</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">How the Roman title of consul passed to Marseilles’ agents in the Levant, sent “to protect their fellow citizens and their commerce”.</div>
+</li>
 </ul>

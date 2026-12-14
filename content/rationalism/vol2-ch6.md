@@ -601,7 +601,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^92]: <a class="popup-ref" href="../ref/van-bruyssel-histoire-du-commerce.html#thirty-kingdoms">Van Bruyssel, Hist. du Commerce Belge, tom. i. p. 234.</a>
 
-[^93]: See the stages of its developement in Warden, On Consular Establishments.
+[^93]: See the stages of its developement in <a class="popup-ref" href="../ref/warden-consular-establishments.html#marseille">Warden, On Consular Establishments</a>.
 
 [^94]: The earliest notice Macpherson has been able to find of an English consul is in 1346 (Annals of Commerce, vol. i. p. 536). <a class="popup-ref" href="../ref/macpherson-annals-of-commerce.html#consul-1346">source page</a>
 
