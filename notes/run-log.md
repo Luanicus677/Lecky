@@ -713,3 +713,16 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 729/850 linked; 56 unlinked notes cite a work
 - Queue: Counter({'done': 100, 'skip': 67, 'todo': 49, 'hunted': 6})
 - Questions for the owner: none.
+
+## 2026-12-14 02:43–02:50 UTC (scheduled run)
+- No batches; no owner uploads.
+- Page added (completes an already-linked note): rohrbacher-histoire-eglise-catholique (Paris: Gaume 1850, tome XVII,
+  `histoireunivers17rohr`, p. 220 = n229; Lecky's edition): vol2-ch4 n36, Council of Avignon 1209. Rohrbacher is quoting the
+  Protestant Hurter approvingly to show Innocent III used force only after gentleness failed.
+- Dead end: vol1-ch3 n29 Matter. 1828 tome I (`histoirecritiqu05mattgoog`) pp. 88–98 = Persian/Chaldean influence on Judaism,
+  nothing on Isis or the Virgin; 1843 ed. also checked earlier. Lecky's passage not found; marking dead end.
+- API spend: $0.
+- Linkcheck: 0 broken links.
+- ALL: 729/850 linked; 56 unlinked notes cite a work
+- Queue: Counter({'done': 100, 'skip': 67, 'todo': 49, 'hunted': 6})
+- Questions for the owner: none.
