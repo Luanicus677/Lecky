@@ -758,7 +758,8 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
     linked to codex-theodosianus-ix-16 (work level). Lecky's Latin differs from Krüger ("disci", "interest", adds "est et …
     omnino"); probably an older printed text, not checked, so NOT put on as-printed.
 - Not done: vol2-ch5 n136 "Thiers" (the saying about the English and French revolutions; no source located).
-- API spend: $0. Muse: $0.
+- API spend: $0. Muse: $0. build_hunts round 7: 0 jobs (20 skipped, 15 exhausted, incl. Luther Tischreden n62, vol1-ch1 n95,
+  Philo De vita contemplativa); nothing submitted.
 - Linkcheck: 0 broken links.
 - ALL: 736/850 linked; 49 unlinked notes cite a work
 - Queue: Counter({'done': 107, 'skip': 66, 'todo': 43, 'hunted': 6})
