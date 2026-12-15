@@ -1344,4 +1344,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="codex-justinianus-ix-18.html"><em>Codex Justinianus</em>, IX.18.2</a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Diocletian’s rescript of 294: geometry is in the public interest, astrology (“ars mathematica”) damnable (ch. I, note 43). Krüger 1906 scan; Lecky’s Latin differs from the critical text and adds “omnino”.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="stael-de-lallemagne.html">Madame de Staël, <em>De l’Allemagne</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The ethics of self-interest bound up with the philosophy of sensation (ch. VI, note 188). Paris 1853 scan, Part III ch. III, p. 402; Lecky prints “des” for Staël’s “nos”.</div>
+</li>
 </ul>
