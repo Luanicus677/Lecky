@@ -99,6 +99,8 @@ Two hunts each found nothing in the scan on archive.org (wrong edition, wrong vo
 
 - Libanius, Opera, ed. F. Morel, Paris 1627, vol. II (Greek-Latin; Lecky vol2-ch4 n19 "vol. ii. p. 11", De vita sua). Not on archive.org (5 Dec 2026).
 
+- Thomas Wright, A Letter on the Political Condition of the English Peasantry during the Middle Ages (London, 1843) (Lecky vol2-ch6 n8; the theows passage). Not on archive.org (15 Dec 2026).
+
 ## Owner uploads
 
 (add archive.org addresses here)

@@ -764,3 +764,30 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 736/850 linked; 49 unlinked notes cite a work
 - Queue: Counter({'done': 107, 'skip': 66, 'todo': 43, 'hunted': 6})
 - Questions for the owner: none.
+
+## 2026-12-15 14:44–15:15 UTC (scheduled run)
+- No batches; no owner uploads. Worked from coverage.py --todo.
+- 8 notes linked (6 new pages, 2 new sections):
+  - vol2-ch6 n188 Mme de Staël: stael-de-lallemagne (Paris: Didot 1853 `delallesta00sta`, III.3 p. 402 = n409). Lecky prints
+    "à des sensations" for Staël's "à nos sensations" → as-printed.md ("Inside his quotations").
+  - vol2-ch6 n137 Vitet: new section vitet-etudes-sur-lhistoire-de-lart #orange-stage (vol. I 1864, p. 186 = n218).
+    FINDING (sources, "Dates, figures and names"): Vitet's stage of Orange is 66 METRES wide by 12; Lecky says 66 yards.
+  - vol2-ch6 n166 Fitzpatrick: fitzpatrick-life-of-doyle (vol. II 1861 `lifetimescorresp02fitzuoft`, pp. 176–178 = n183–n185):
+    Doyle v. Cloncurry on holydays, 1829 ("Saint Monday"; curiosity added). Lecky's note prints "fasts" for holidays (left as is).
+  - vol2-ch6 n38 Bossuet: bossuet-instruction-version-trevoux (Vivès 1862 t. III `uvrescompletesde0003boss`, p. 530 = n549).
+    Lecky inserts "Mutuum date nihil inde sperantes" into Bossuet's sentence → as-printed.md; also "celle" for 1862 "celles".
+  - vol1-ch3 n129 Kant: kant-religion-within-limits-of-reason (Vorländer, Meiner 1922 `diereligioninner00kantuoft`, III § VI,
+    p. 126 = n223). Our identification.
+  - vol1-ch1 n13 Herder: herder-outlines-philosophy-history-man (Churchill tr., London 1800 `b22010282`, VIII.2 pp. 198–199 =
+    n219–n220; running head "Philosophy of History" = Lecky's title). Maury in the same note linked at work level.
+  - vol2-ch6 n145 Desprez de Boissy: new section #te-deum (tom. I 1777, p. 124 = n165). FINDING (sources, "Stronger than the
+    source"): Desprez tells of the Italian actors only, who got permission under a false name and were stopped by Harlay.
+  - vol2-ch4 n80 Grattan: grattan-speeches (Speeches 1822 vol. IV `speechesofrighth04grat`, 13 May 1805, p. 67 = n80).
+    Lecky's "restrains every other vice, becomes the prompter" vs "restrains other vices, becomes a prompter" → as-printed.md.
+- Dead end: vol2-ch6 n8 Wright, Letter on the … English Peasantry (London 1843): not on archive.org by title (added to owner list).
+- Not attempted: vol1-ch3 n170 "Schelling" (the 'sleeps in the stone' saying; no specific source).
+- API spend: $0. Muse: $0.
+- Linkcheck: 0 broken links.
+- ALL: 744/850 linked; 41 unlinked notes cite a work
+- Queue: Counter({'done': 115, 'skip': 65, 'todo': 36, 'hunted': 6})
+- Questions for the owner: none.

@@ -1366,6 +1366,6 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 </li>
 <li>
 <div class="work-title"><a class="popup-ref" href="grattan-speeches.html">Grattan, speech on the Roman Catholic petition (1805)</a><span class="work-status">1 passage</span></div>
-<div class="work-desc">Religious animosity “privileges every other vice … and conscience, which restrains other vices, becomes a prompter here” (vol. II, ch. IV, note 80, our identification). 1822 <em>Speeches</em>, vol. IV, p. 67; Lecky quotes from memory.</div>
+<div class="work-desc">Religious animosity “privileges every other vice … and conscience, which restrains other vices, becomes a prompter here” (vol. II, ch. IV, note 80, our identification). 1822 <em>Speeches</em>, vol. IV, p. 67; Lecky runs two clauses together.</div>
 </li>
 </ul>

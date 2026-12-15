@@ -1010,3 +1010,15 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
   two columns); tome VII `bub_gb_F3m7b1MKFPMC`, tome VIII `bub_gb_a9kZERS3NB4C`. 1751 tome VI `bub_gb_-NFtuATQ2xIC`.
 - Codex Iustinianus, Krüger 1906 (Corpus iuris civilis vol. II) `BRes010806`: p. 379 = n408 (page + 29). OCR text layer good.
   `bub_gb_TagFVKvD5ewC` and `codexiustinianu00kruegoog` (Krüger 1877) have no text layer.
+
+### 15 Dec 2026 (scheduled run 14:43)
+- Staël De l'Allemagne, Didot 1853 `delallesta00sta`: p. 402 = n409, p. 407 = n414 (page + 7). Also 1832 2 vols `delallemagne01sta/02sta`.
+- Vitet Études vol. I `etudessurlhisto00vitegoog`: Orange essay pp. 157–190; p. 186 = n218 (page + 32, as before).
+- Fitzpatrick Life of Doyle 1861 vol. II `lifetimescorresp02fitzuoft`: p. 176 = n183 (page + 7). Vol. I `lifetimesandcor01fitzgoog`.
+- Bossuet Œuvres complètes, Vivès 1862, t. III `uvrescompletesde0003boss` (Trévoux instructions): p. 530 = n549 (page + 19).
+- Kant Religion, ed. Vorländer 1922 `diereligioninner00kantuoft`: p. 126 = n223 (page + 97). 1793/1794 eds on archive as bsb ids.
+- Herder Outlines, Churchill 1800 (Wellcome) `b22010282`: p. 198 = n219 (page + 21).
+- Desprez de Boissy tom. I `lettressurlesspe01desp`: p. 123 = n164, p. 124 = n165 (page + 41, as before).
+- Grattan Speeches 1822 vol. IV `speechesofrighth04grat`: p. 67 = n80 (page + 13); page_numbers.json correct here.
+  `speechesinirishi01/04gratuoft` have no text layer.
+- DEAD END: Thomas Wright, Letter on the Political Condition of the English Peasantry (1843), vol2-ch6 n8: no archive.org hit.

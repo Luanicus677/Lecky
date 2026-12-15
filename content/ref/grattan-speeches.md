@@ -13,7 +13,7 @@ meta_rows:
   - ["Status", "Read on the page image; Lecky’s quotation checked on his page."]
 abstract: |
   <p>Lecky borrows Grattan’s phrase for the special evil of intolerance: it twines itself round the sense of duty, so that conscience, the usual check on vice, becomes its prompter. Grattan said it in the Commons in 1805, speaking for the Catholic petition. Religious animosity was, he argued, the chief thing delaying the civilization of Ireland, a demon like no other.</p>
-  <p>Lecky’s wording is a memory of the sentence rather than a copy. Grattan says religious animosity “privileges every other vice”, and then that “conscience, which restrains other vices, becomes a prompter here”. Lecky runs the two together: “Conscience, which restrains every other vice, becomes the prompter here.”</p>
+  <p>Lecky’s wording is not an exact copy. Grattan says religious animosity “privileges every other vice”, and then that “conscience, which restrains other vices, becomes a prompter here”. Lecky runs the two together: “Conscience, which restrains every other vice, becomes the prompter here.”</p>
 ---
 <section id="prompter" class="passage">
 <h2>Religious animosity in Ireland (13 May 1805)</h2>

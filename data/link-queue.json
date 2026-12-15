@@ -373,7 +373,7 @@
      "match_note": "cited passim"
     }
    ],
-   "state": "todo"
+   "state": "done"
   },
   {
    "id": "vol1-ch1#136",
@@ -1935,7 +1935,7 @@
      "match_note": "Covered by existing slug"
     }
    ],
-   "state": "todo"
+   "state": "done"
   },
   {
    "id": "vol2-ch6#165",
@@ -3668,7 +3668,7 @@
      "match_note": "1793/1794 editions"
     }
    ],
-   "state": "todo"
+   "state": "done"
   },
   {
    "id": "vol1-ch3#130",
@@ -6084,7 +6084,7 @@
      ]
     }
    ],
-   "state": "todo"
+   "state": "done"
   },
   {
    "id": "vol2-ch5#1",
@@ -7485,7 +7485,7 @@
      ]
     }
    ],
-   "state": "todo"
+   "state": "done"
   },
   {
    "id": "vol2-ch6#186",
@@ -7553,7 +7553,7 @@
      "match_note": "Only a 1968 edition; no pre-1865 scan"
     }
    ],
-   "state": "todo"
+   "state": "done"
   },
   {
    "id": "vol2-ch6#24",
@@ -7791,7 +7791,7 @@
      ]
     }
    ],
-   "state": "todo"
+   "state": "done"
   },
   {
    "id": "vol2-ch6#76",
@@ -10828,7 +10828,7 @@
      "match_note": "Work from preceding note not identified"
     }
    ],
-   "state": "skip"
+   "state": "done"
   },
   {
    "id": "vol2-ch6#29",
