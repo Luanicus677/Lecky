@@ -1356,4 +1356,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="bossuet-instruction-version-trevoux.html">Bossuet, <em>Seconde Instruction sur la version de Trévoux</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Against Richard Simon: “the constant tradition” reads Luke vi. 35 as banning interest, “the only passage of the New Testament where the crime of usury is forbidden” (ch. VI, note 38). Vivès 1862 scan, tome III, p. 530; Lecky inserts the Latin verse.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="kant-religion-within-limits-of-reason.html">Kant, <em>Die Religion innerhalb der Grenzen der bloßen Vernunft</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Scripture must be read throughout in a moral sense, even where the reading is “forced” (Third Part, § VI; ch. III, note 129, our identification). Vorländer 1922 scan, p. 126; draft translation.</div>
+</li>
 </ul>

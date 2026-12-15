@@ -813,7 +813,7 @@ It has been said that the tendency of religious thought in the present day 'is a
 
 [^128]: See, on Lessing's views, a clear statement in Armand Sainte's *Hist. Critique du Rationalisme en Allemagne*. Strauss, in the Introduction to his *Life of Jesus*, gives a vivid sketch of the progress of German Rationalism, and the manner in which he there treats the subject of miracles illustrates very clearly the wide use made of the term 'reason' in German criticism.
 
-[^129]: See his *Religion within the Limits of the Reason*.
+[^129]: See his <a class="popup-ref" href="../ref/kant-religion-within-limits-of-reason.html#auslegung">*Religion within the Limits of the Reason*</a>.
 
 [^130]: This has been well noticed by Archbishop Whately—I think in his <a class="popup-ref" href="../ref/whately-bacons-essays-annotations.html#of-praise">Annotations to Bacon</a>.
 
