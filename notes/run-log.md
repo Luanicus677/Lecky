@@ -736,3 +736,30 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 730/850 linked; 55 unlinked notes cite a work
 - Queue: Counter({'done': 101, 'skip': 66, 'todo': 49, 'hunted': 6})
 - Questions for the owner: none.
+
+## 2026-12-15 02:44–03:10 UTC (scheduled run)
+- No batches; no owner uploads. link_queue `next` had only the 6 old hunted notes (all tried before); worked from coverage.py --todo.
+- 6 notes linked (4 new pages, 2 new sections/links):
+  - vol1-ch3 n125 Locke: new section locke-two-treatises #first-treatise-euhemerus (1821 `twotreatisesofg00lockuoft`, First
+    Treatise ch. XI § 141, pp. 156–157 = n175–n176; our identification, the only passage found). FINDING (sources entry,
+    "Stronger than the source"): Locke merely lists Jupiter and Saturn among nations' famous ancestors; "adopts very fully" overstates.
+  - vol1-ch1 n97 Voltaire: voltaire-dictionnaire-philosophique-superstition (Paris 1822 tome VIII `dictionnairephil08volt`,
+    "Superstition" section V, p. 208 = n211). Words exact; punctuation differs (collation table; not on as-printed). Curiosity added.
+  - vol2-ch4 n99 "Cebes.": cebes-tablet (Parsons, Boston 1904 `cebestabletwithi00cebeiala`, ch. V–VI p. 24 = n27; ch. XIV
+    p. 30 = n33). FINDING (sources entry): Lecky's poison that clings "for ever"; in Cebes the draught of Deceit stays only until
+    True Education purges it.
+  - vol1-ch3 n184 Romilly: romilly-memoirs (1840 vol. I `memoirsoflifeofs01romi`, pp. 88–89 = n121–n122: Madan's book,
+    London executions 51 in 1783 → 97 in 1785). Lecky cites the whole work; passage our choice. Lecky's "230 capital offences"
+    not found in the OCR of vols. I–III.
+  - vol1-ch3 n39 Natalis Alexander: natalis-alexander-historia-ecclesiastica (1734 tome VI `bub_gb_GeVS7tqvfPIC`, saec. VIII
+    Diss. VI §§ V–VI, p. 144 = n157 left column): Daillé's objection from the Libri Carolini, and Natalis concedes Charlemagne
+    wrote them. Our identification.
+  - vol1-ch1 n43 Diocletian: codex-justinianus-ix-18 (Krüger 1906 `BRes010806`, p. 379 = n408); "the Roman code I have reviewed"
+    linked to codex-theodosianus-ix-16 (work level). Lecky's Latin differs from Krüger ("disci", "interest", adds "est et …
+    omnino"); probably an older printed text, not checked, so NOT put on as-printed.
+- Not done: vol2-ch5 n136 "Thiers" (the saying about the English and French revolutions; no source located).
+- API spend: $0. Muse: $0.
+- Linkcheck: 0 broken links.
+- ALL: 736/850 linked; 49 unlinked notes cite a work
+- Queue: Counter({'done': 107, 'skip': 66, 'todo': 43, 'hunted': 6})
+- Questions for the owner: none.

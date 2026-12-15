@@ -999,3 +999,14 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
 
 ### 14 Dec 2026 (scheduled run 14:43)
 - Warden, De l'origine … des établissemens consulaires (Paris 1815) `deloriginedelan00wardgoog`: p. 22 = n58, p. 23 = n59 (page + 36).
+
+### 15 Dec 2026 (scheduled run 02:43)
+- Locke Two Treatises 1821 `twotreatisesofg00lockuoft`: First Treatise § 141 p. 156 = n175, p. 157 = n176 (page + 19).
+  Gutenberg 7370 has only the Second Treatise.
+- Voltaire Dict. phil. Paris 1822 (8 vols, `dictionnairephil01volt` … `08volt`): tome VIII "Superstition" p. 208 = n211 (page + 3).
+- Cebes' Tablet, ed. Parsons 1904 `cebestabletwithi00cebeiala`: p. 24 = n27, p. 30 = n33 (page + 3; djvu object = image + 1).
+- Romilly Memoirs 1840 vol. I `memoirsoflifeofs01romi`: p. 88 = n121, p. 89 = n122 (page + 33). "230" not in vols. I–III OCR.
+- Natalis Alexander Hist. eccl., Venturini 1734: tome VI (saec. VIII–X) `bub_gb_GeVS7tqvfPIC`, p. 144 = n157 (one page per image,
+  two columns); tome VII `bub_gb_F3m7b1MKFPMC`, tome VIII `bub_gb_a9kZERS3NB4C`. 1751 tome VI `bub_gb_-NFtuATQ2xIC`.
+- Codex Iustinianus, Krüger 1906 (Corpus iuris civilis vol. II) `BRes010806`: p. 379 = n408 (page + 29). OCR text layer good.
+  `bub_gb_TagFVKvD5ewC` and `codexiustinianu00kruegoog` (Krüger 1877) have no text layer.
