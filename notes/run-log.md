@@ -786,7 +786,7 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
     Lecky's "restrains every other vice, becomes the prompter" vs "restrains other vices, becomes a prompter" → as-printed.md.
 - Dead end: vol2-ch6 n8 Wright, Letter on the … English Peasantry (London 1843): not on archive.org by title (added to owner list).
 - Not attempted: vol1-ch3 n170 "Schelling" (the 'sleeps in the stone' saying; no specific source).
-- API spend: $0. Muse: $0.
+- API spend: $0. Muse: $0. build_hunts round 7: 0 jobs (17 skipped, 14 exhausted); nothing submitted.
 - Linkcheck: 0 broken links.
 - ALL: 744/850 linked; 41 unlinked notes cite a work
 - Queue: Counter({'done': 115, 'skip': 65, 'todo': 36, 'hunted': 6})
