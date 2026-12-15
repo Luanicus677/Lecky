@@ -341,8 +341,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-desc">“To promote a woman to beare rule … is repugnant to nature” (1558; Arber reprint p. 11), cited in ch. V, note 110.</div>
 </li>
 <li>
-<div class="work-title"><a class="popup-ref" href="locke-two-treatises.html">Locke, <em>Two Treatises of Government</em></a><span class="work-status">3 passages</span></div>
-<div class="work-desc">Taxes without consent (§ 140), the end of government (§ 163) and why Filmer needed answering (Preface), cited in ch. V, notes 97–100. From the Gutenberg text, not a scan.</div>
+<div class="work-title"><a class="popup-ref" href="locke-two-treatises.html">Locke, <em>Two Treatises of Government</em></a><span class="work-status">5 passages</span></div>
+<div class="work-desc">Taxes without consent (§ 140), the end of government (§ 163) and why Filmer needed answering (Preface), cited in ch. V, notes 97–102; and First Treatise § 141, where Jupiter and Saturn stand among nations’ famous ancestors (ch. III, note 125, our identification; 1821 scan).</div>
 </li>
 <li>
 <div class="work-title"><a class="popup-ref" href="hooker-ecclesiastical-polity.html">Hooker, <em>Of the Laws of Ecclesiastical Polity</em></a><span class="work-status">1 passage</span></div>

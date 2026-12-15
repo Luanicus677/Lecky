@@ -805,7 +805,7 @@ It has been said that the tendency of religious thought in the present day 'is a
 
 [^124]: See <a class="popup-ref" href="../ref/denis-idees-morales.html">Denis's *Hist. des Idées Morales dans l'Antiquité*.</a>
 
-[^125]: Locke, in his *Treatise on Government*, adopts very fully the theory of Euhemerus about the origin of the pagan divinities.
+[^125]: <a class="popup-ref" href="../ref/locke-two-treatises.html#first-treatise-euhemerus">Locke, in his *Treatise on Government*</a>, adopts very fully the theory of Euhemerus about the origin of the pagan divinities.
 
 [^126]: The first Christian writer who maintained that the pagan oracles were simply impositions, unconnected with dæmons, seems to have been a Dutch Anabaptist physician named Van Dale, in a very curious and learned work, called *De Origine et Progressu Idolotriæ*. Fontenelle afterwards made this work the basis of his *Histoire des Oracles*, which was answered by a Jesuit named Baltus. (<a class="popup-ref" href="../ref/durand-vie-de-vanini.html#oracles">Durand, *Vie de Vanini*, pp. 170–172.</a>)
 
