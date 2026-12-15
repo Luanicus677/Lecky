@@ -1328,4 +1328,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="voltaire-dictionnaire-philosophique-superstition.html">Voltaire, <em>Dictionnaire philosophique</em>, “Superstition”</a><span class="work-status">1 passage</span></div>
 <div class="work-desc">“All the Fathers of the Church, without exception, believed in the power of magic”: Voltaire concedes the Church’s case for the reality of sorcery, quoted in ch. I, note 97. Paris 1822 scan, tome VIII, p. 208; words exact, punctuation differs.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="cebes-tablet.html">The <em>Tablet of Cebes</em></a><span class="work-status">2 passages</span></div>
+<div class="work-desc">Deceit at the gate of Life gives everyone a cup of Error and Ignorance: Lecky’s “fable of the ancient” (vol. II, ch. IV, note 99). Greek from Parsons’s 1904 edition, with a draft translation; in Cebes the draught can be purged.</div>
+</li>
 </ul>
