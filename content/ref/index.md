@@ -1348,4 +1348,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="stael-de-lallemagne.html">Madame de Staël, <em>De l’Allemagne</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">The ethics of self-interest bound up with the philosophy of sensation (ch. VI, note 188). Paris 1853 scan, Part III ch. III, p. 402; Lecky prints “des” for Staël’s “nos”.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="fitzpatrick-life-of-doyle.html">Fitzpatrick, <em>Life, Times, and Correspondence of Dr. Doyle</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Bishop Doyle answers Lord Cloncurry (1829): Ireland’s holydays are few, drunkards make their own “Saint Monday”, and the holidays kept the peasantry healthy (ch. VI, note 166). 1861 scan, vol. II, pp. 176–178.</div>
+</li>
 </ul>
