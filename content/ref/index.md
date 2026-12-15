@@ -1336,4 +1336,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="romilly-memoirs.html"><em>Memoirs of the Life of Sir Samuel Romilly</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Lecky’s source “for many statistics” on the capital code (ch. III, note 184). Sample: after Madan’s plea for hanging without pardons, London executions rose from 51 (1783) to 97 (1785). 1840 scan, vol. I, pp. 88–89.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="natalis-alexander-historia-ecclesiastica.html">Natalis Alexander, <em>Historia ecclesiastica</em>, eighth century</a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The Libri Carolini on the image council’s “utterly mad” anathema, Daillé’s Protestant conclusion, and a Dominican’s admission that Charlemagne wrote the books (ch. III, note 39). 1734 scan, tome VI, p. 144; draft translation.</div>
+</li>
 </ul>

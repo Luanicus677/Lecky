@@ -628,7 +628,7 @@ It has been said that the tendency of religious thought in the present day 'is a
 
 [^38]: Probably because there is no reason to believe that pictures had ever been employed as idols by the ancient Greeks or Romans.
 
-[^39]: On the discussions connected with this Council, see Natalis Alexander, *Historia Eccl. Sæculi*, viii.
+[^39]: On the discussions connected with this Council, see <a class="popup-ref" href="../ref/natalis-alexander-historia-ecclesiastica.html#libri-carolini">Natalis Alexander, *Historia Eccl. Sæculi*, viii.</a>
 
 [^40]: The most celebrated being Hinckmar, Archbishop of Rheims. Baronius inveighed violently against this prelate for terming the sacred images 'dolls;' but Maimbourg contends (<a class="popup-ref" href="../ref/maimbourg-histoire-des-iconoclastes.html#pouppees">Introduction to the *Hist. des Iconocl.*</a>) that the expression is not to be found in any of the works of Hinckmar.
 
