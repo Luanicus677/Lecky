@@ -1364,4 +1364,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="herder-outlines-philosophy-history-man.html">Herder, <em>Outlines of a Philosophy of the History of Man</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Shamans and magicians across “more than three fourths of the Globe”: Lecky’s authority for the universal belief in witchcraft (ch. I, note 13). Churchill’s translation, London 1800, Book VIII ch. II, pp. 198–199.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="grattan-speeches.html">Grattan, speech on the Roman Catholic petition (1805)</a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Religious animosity “privileges every other vice … and conscience, which restrains other vices, becomes a prompter here” (vol. II, ch. IV, note 80, our identification). 1822 <em>Speeches</em>, vol. IV, p. 67; Lecky quotes from memory.</div>
+</li>
 </ul>

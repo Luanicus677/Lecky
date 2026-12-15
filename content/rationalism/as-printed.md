@@ -68,6 +68,7 @@ Where Lecky quotes or counts from a source and the 1865 page differs from that s
 - “et même ils attachaient je ne sais *quel* légère idée” for de Maistre’s “ils *y* attachaient je ne sais *quelle* légère idée” (vol. I, ch. III, [note 110](vol1-ch3.html#fn110)). [De Maistre](../ref/de-maistre-soirees-de-saint-petersbourg.html#physique-318)
 - “avec la métaphysique, qui attribue toutes nos idées à *des* sensations” for Madame de Staël’s “à *nos* sensations” (1853 edition; vol. II, ch. VI, [note 188](vol2-ch6.html#fn188)). [Staël](../ref/stael-de-lallemagne.html#morale-interet)
 - “d’interpréter ce verset, *“Mutuum date nihil inde sperantes,”* comme prohibitif” for Bossuet’s “d’interpréter ce verset comme prohibitif” (1862 edition; the Latin is not in Bossuet’s sentence; vol. II, ch. VI, [note 38](vol2-ch6.html#fn38)). [Bossuet](../ref/bossuet-instruction-version-trevoux.html#luke-vi-35)
+- “Conscience, which restrains *every other vice*, becomes *the* prompter here” for Grattan’s “conscience, which restrains *other vices*, becomes *a* prompter here” (vol. II, ch. IV, [note 80](vol2-ch4.html#fn80)). [Grattan](../ref/grattan-speeches.html#prompter)
 
 Whether each is Lecky’s slip, his printer’s, or the reading of an edition he used is not known; the larger disagreements are discussed on [Lecky and his sources](lecky-and-his-sources.html).
 
