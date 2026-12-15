@@ -705,7 +705,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^144]: This marvellous production is given in full by <a class="popup-ref" href="../ref/desprez-de-boissy-lettres-sur-les-spectacles.html">Desprez de Boissy</a>, tom. i. pp. 510-512. Its author was named Tronchon.
 
-[^145]: Ibid. p. 124.
+[^145]: <a class="popup-ref" href="../ref/desprez-de-boissy-lettres-sur-les-spectacles.html#te-deum">Ibid. p. 124.</a>
 
 [^146]: The Archbishop of Paris. This refusal was of course comprised in the general rule, that actors as excommunicated persons should be excluded from the sacraments (<a class="popup-ref" href="../ref/desprez-de-boissy-lettres-sur-les-spectacles.html">Desprez de Boissy</a>, tom i. p. 447). And yet these priests had the audacity to reproach actors with their immorality! The Council of Illiberis, perhaps the oldest on record, prohibited any Christian woman from marrying an actor. (<a class="popup-ref" href="../ref/lebrun-discours-sur-la-comedie.html">Lebrun</a>, Discours, p. 157.)
 

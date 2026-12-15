@@ -213,7 +213,7 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-desc">Why the Inquisition tried dead heretics (1598, p. 588), compared with Lecky’s Latin in ch. IV (continued), note 43. Farinacius, cited in the same note, is not found.</div>
 </li>
 <li>
-<div class="work-title"><a class="popup-ref" href="desprez-de-boissy-lettres-sur-les-spectacles.html">Desprez de Boissy, <em>Lettres sur les spectacles</em></a><span class="work-status">1 passage</span></div>
+<div class="work-title"><a class="popup-ref" href="desprez-de-boissy-lettres-sur-les-spectacles.html">Desprez de Boissy, <em>Lettres sur les spectacles</em></a><span class="work-status">2 passages</span></div>
 <div class="work-desc">The 1761 decree burning Huerne de la Motte’s defence of actors (vol. 1, p. 481), cited in ch. VI, note 147. Confirms Lecky.</div>
 </li>
 <li>
