@@ -1360,4 +1360,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="kant-religion-within-limits-of-reason.html">Kant, <em>Die Religion innerhalb der Grenzen der bloßen Vernunft</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Scripture must be read throughout in a moral sense, even where the reading is “forced” (Third Part, § VI; ch. III, note 129, our identification). Vorländer 1922 scan, p. 126; draft translation.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="herder-outlines-philosophy-history-man.html">Herder, <em>Outlines of a Philosophy of the History of Man</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Shamans and magicians across “more than three fourths of the Globe”: Lecky’s authority for the universal belief in witchcraft (ch. I, note 13). Churchill’s translation, London 1800, Book VIII ch. II, pp. 198–199.</div>
+</li>
 </ul>

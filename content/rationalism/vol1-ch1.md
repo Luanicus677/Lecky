@@ -449,7 +449,7 @@ It is impossible to leave the history of witchcraft without reflecting how vast 
 
 [^12]: This was first, I believe, asserted by <a href="https://en.wikipedia.org/wiki/Johann_Weyer">Wier</a>. In England it was much maintained during the reign of Charles II. The other side of the question was supported on the Continent by <a href="https://en.wikipedia.org/wiki/Jean_Bodin">Bodin</a>, and in England by <a href="https://en.wikipedia.org/wiki/Joseph_Glanvill">Glanvil</a>, <a href="https://en.wikipedia.org/wiki/Henry_More">More</a>, <a href="https://en.wikipedia.org/wiki/Meric_Casaubon">Casaubon</a>, &c.
 
-[^13]: On the universality of the belief, see <a href="https://en.wikipedia.org/wiki/Johann_Gottfried_Herder">Herder</a>, Philosophy of History, b. viii. c. 2; <a href="https://en.wikipedia.org/wiki/Alfred_Maury">Maury</a>, Histoire de Magie, passim.
+[^13]: On the universality of the belief, see <a href="https://en.wikipedia.org/wiki/Johann_Gottfried_Herder">Herder</a>, <a class="popup-ref" href="../ref/herder-outlines-philosophy-history-man.html#shamans">Philosophy of History, b. viii. c. 2</a>; <a href="https://en.wikipedia.org/wiki/Alfred_Maury">Maury</a>, <a class="popup-ref" href="../ref/maury-la-magie-et-lastrologie.html">Histoire de Magie</a>, passim.
 
 [^14]: <a class="popup-ref" href="../ref/garinet-histoire-de-la-magie.html#discours-xiii">Garinet, pp. 13, 14.</a>
 
