@@ -1340,4 +1340,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="natalis-alexander-historia-ecclesiastica.html">Natalis Alexander, <em>Historia ecclesiastica</em>, eighth century</a><span class="work-status">1 passage</span></div>
 <div class="work-desc">The Libri Carolini on the image council’s “utterly mad” anathema, Daillé’s Protestant conclusion, and a Dominican’s admission that Charlemagne wrote the books (ch. III, note 39). 1734 scan, tome VI, p. 144; draft translation.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="codex-justinianus-ix-18.html"><em>Codex Justinianus</em>, IX.18.2</a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Diocletian’s rescript of 294: geometry is in the public interest, astrology (“ars mathematica”) damnable (ch. I, note 43). Krüger 1906 scan; Lecky’s Latin differs from the critical text and adds “omnino”.</div>
+</li>
 </ul>

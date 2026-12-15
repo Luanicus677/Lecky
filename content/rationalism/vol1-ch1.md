@@ -509,7 +509,7 @@ It is impossible to leave the history of witchcraft without reflecting how vast 
 
 [^42]: <a class="popup-ref" href="../ref/garinet-histoire-de-la-magie.html#fredegonde-14">Garinet</a>, pp. 14, 15.
 
-[^43]: This was the title of the Roman code I have reviewed. Mathematicus was the name given to astrologers: as a law of Diocletian put it, <span class="foreign" lang="la">'artem geometriæ disci atque exerceri publice interest. Ars autem mathematica damnabilis est et interdicta omnino.'</span><span class="translation editorial" lang="en">[it is in the public interest that the art of geometry be learned and practised. But the mathematical art [astrology] is damnable and wholly forbidden.]</span>
+[^43]: This was the title of <a class="popup-ref" href="../ref/codex-theodosianus-ix-16.html">the Roman code I have reviewed</a>. Mathematicus was the name given to astrologers: as <a class="popup-ref" href="../ref/codex-justinianus-ix-18.html#law-2">a law of Diocletian</a> put it, <span class="foreign" lang="la">'artem geometriæ disci atque exerceri publice interest. Ars autem mathematica damnabilis est et interdicta omnino.'</span><span class="translation editorial" lang="en">[it is in the public interest that the art of geometry be learned and practised. But the mathematical art [astrology] is damnable and wholly forbidden.]</span>
 
 [^44]: <a class="popup-ref" href="../ref/garinet-histoire-de-la-magie.html#charlemagne-39">Garinet</a>, p. 39.
 
