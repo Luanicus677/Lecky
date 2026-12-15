@@ -1332,4 +1332,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="cebes-tablet.html">The <em>Tablet of Cebes</em></a><span class="work-status">2 passages</span></div>
 <div class="work-desc">Deceit at the gate of Life gives everyone a cup of Error and Ignorance: Lecky’s “fable of the ancient” (vol. II, ch. IV, note 99). Greek from Parsons’s 1904 edition, with a draft translation; in Cebes the draught can be purged.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="romilly-memoirs.html"><em>Memoirs of the Life of Sir Samuel Romilly</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Lecky’s source “for many statistics” on the capital code (ch. III, note 184). Sample: after Madan’s plea for hanging without pardons, London executions rose from 51 (1783) to 97 (1785). 1840 scan, vol. I, pp. 88–89.</div>
+</li>
 </ul>
