@@ -794,7 +794,7 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 
 ## 2026-12-16 02:44–03:10 UTC (scheduled run)
 - No batches; no owner uploads. Worked from coverage.py --todo.
-- 5 notes linked, 6 new pages:
+- 5 notes linked, 5 new pages:
   - vol1-ch3 n117 Bayle: bayle-pensees-diverses-comete (Amsterdam 1749 t. I `pensesdiverse01bayl`, § CXXXIII p. 261 = n296:
     "L'Atheïsme ne conduit pas necessairement à la corruption des mœurs"; our choice). Dictionary and Commentaire linked at work level.
   - vol1-ch3 n127 Spinoza: spinoza-tractatus-theologico-politicus (Elwes tr., Routledge "Lubbock's Hundred Books" reprint
