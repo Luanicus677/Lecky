@@ -567,7 +567,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^75]: Twelve, however, who were captured at Malaga during the siege in 1485 were impaled by Ferdinand.
 
-[^76]: They are detailed by Paramo.
+[^76]: They are detailed by <a class="popup-ref" href="../ref/paramo-de-origine-inquisitionis.html#la-guardia">Paramo</a>.
 
 [^77]: Picus Mirandola.
 

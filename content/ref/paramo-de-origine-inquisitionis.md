@@ -9,7 +9,7 @@ back_link:
 meta_rows:
   - ["Author", "Luis de Páramo (c. 1545–1608), inquisitor in Sicily (Lecky calls him “a Sicilian Inquisitor”). Lecky uses him in <a href=\"../rationalism/vol2-ch4.html\">Chapter IV, Part II</a> as the Inquisition’s own apologist."]
   - ["Edition used", "<em>De origine et progressu officii sanctae inquisitionis, eiusque dignitate et utilitate</em>, a 1598 printing: <a href=\"https://archive.org/details/bub_gb_mOToVY5wvVYC\">archive.org/details/bub_gb_mOToVY5wvVYC</a>. Printed p. 588 (Book III, “De ordin. iudiciar. S. Officii”) is image <a href=\"https://archive.org/details/bub_gb_mOToVY5wvVYC/page/n706/mode/2up\">n706</a> (p + 118). Lecky cites “[Madrid, 1598], p. 588”, which matches. A second 1598 copy is <code>bub_gb_867nf0ato7UC</code>. The translation is this edition’s own draft."]
-  - ["Cited in", "<a href=\"../rationalism/vol2-ch4.html#fn43\">Rationalism, ch. IV (continued), note 43</a>."]
+  - ["Cited in", "<a href=\"../rationalism/vol2-ch4.html#fn43\">Rationalism, ch. IV (continued), note 43</a>; <a href=\"../rationalism/vol2-ch6.html#fn76\">ch. VI, note 76</a> (the La Guardia “miracles”, from a second copy of the same printing, <a href=\"https://archive.org/details/bub_gb_867nf0ato7UC\">bub_gb_867nf0ato7UC</a>, because p. 166 is missing from the first)."]
   - ["Status", "One passage transcribed from the page image, translated and compared. Paramo’s “God the first of the inquisitors”, who stripped Adam and his descendants of Paradise, is <a href=\"#inquisitorum-primus\">transcribed from p. 45</a> (found in October 2026 by a full-text search of the OCR by Meta’s Muse Spark model, which turned up the book’s index entries). <strong>Not found:</strong> Lecky’s statement that the heretic’s impurity “falls upon all related to him”. Lecky’s second Latin quotation in that note (Farinacius, <em>De delictis et poenis</em>) is not on a source page: I found Farinacius scans but could not locate the passage in their poor OCR."]
 abstract: |
   <p>Luis de Páramo, a Spanish inquisitor, wrote the official history of the Inquisition in 1598, and began it in the Garden of Eden: God was “the first of the inquisitors”, who tried Adam and Eve and confiscated their goods. That is his justification for seizing the property of heretics and their children. He is equally frank about why the Inquisition tried dead men: so that their goods could still be taken from their heirs.</p>
@@ -53,6 +53,25 @@ abstract: |
 </table>
 </div>
 <p>Lecky’s “damnatur” (indicative) for Paramo’s subjunctive “damnetur” is a small slip or a variant reading; I could not tell which. The omitted third reason does not weaken his point: the same page (marginal notes 83–88) says the action can be brought at any time, however long after death, that the heirs are notified, and that the dead man’s statue is paraded and handed to the secular court. The confiscation is plainly a main purpose.</p>
+</section>
+
+<section id="la-guardia" class="passage">
+<h2>The two “miracles” of La Guardia (Book II, tit. 2, cap. 6, § 10)</h2>
+<p class="passage-source">Latin: Book II, title 2, chapter 6 (“Quo tempore Sarraceni, Iudaeique ab Hispania expulsi sint”), § 10, p. 166 (printed in error as “167”), right-hand column, in the second copy: <a href="https://archive.org/details/bub_gb_867nf0ato7UC/page/n289/mode/2up">bub_gb_867nf0ato7UC, n289</a>. The chapter summary calls this section “Iudaeorum de la Guardia duo nefanda flagitia eorum expulsioni occasionem dederunt”. Lecky (vol. II, ch. VI, note 76) says that before the expulsion of the Jews “all the old calumnies were revived, and two or three miracles invented. They are detailed by Paramo.” <span class="cited-passage">Highlighted</span>: the two miracles.</p>
+<figure class="facsimile">
+<img src="../assets/img/ref/paramo-la-guardia.jpg" alt="Páramo, De origine officii sanctae Inquisitionis (1598), p. 166: the Host and the child of La Guardia" loading="lazy">
+<figcaption>Páramo (1598), p. 166 (misnumbered 167), right-hand column. <span class="credit">Scan: Internet Archive · public domain</span></figcaption>
+</figure>
+<div class="parallel">
+<div class="original" lang="la">
+<p>Huic igitur edicto constituendo inter plura alia occasionem non parvam dedisse potuit illud, quod non multo ante acciderat, non vulgare miraculum. <span class="cited-passage">Cum Iudaei cuiusdam Pagi (quod vulgo de la Guardia appellatur) Sanctissimum Eucharistiae sacramentum pretio comparasset, cum illud impii illi enixe conati essent labefactare, tamen nullatenus potuerunt</span>, quod adhuc in Abulen. atque in regali coenobio S. Thomae asservatur: <span class="cited-passage">aliudque accidit fama non obscurum de innocente, quem eius Pagi perditissimi perfidique Iudaei Cruci in contemptum Iesu Christi Redemptoris nostri fixerunt</span>; quae quidem duo miracula illis temporibus recentia incredibilem Catholicorum Regum pietatem movere potuerunt, &amp; debuerunt, ut quam citissime de expulsione Iudaeorum deliberarent.</p>
+</div>
+<div class="rendering">
+<p>Among many other things, one thing that had happened not long before may have given no small occasion for making this edict: a miracle out of the ordinary. <span class="cited-passage">When the Jews of a certain village (commonly called La Guardia) had bought the most holy sacrament of the Eucharist for money, those impious men, though they strove hard to damage it, could in no way do so</span>; it is still kept at Ávila, in the royal monastery of St Thomas. <span class="cited-passage">And another thing happened, of no obscure fame, concerning an innocent child whom the utterly wicked and faithless Jews of that village fixed to a cross in contempt of Jesus Christ our Redeemer.</span> These two miracles, then recent, could and should move the incredible piety of the Catholic Kings to deliberate as quickly as possible on the expulsion of the Jews.</p>
+</div>
+</div>
+<p class="editorial-note">Translation: this edition’s draft. The first words (“Huic igitur edicto constituendo in-”) end the left-hand column of the same page.</p>
+<p>Páramo gives two miracles, not three, and presents both as true. Lecky’s “invented” is his own verdict. Páramo’s list of the inquisitors of Valencia (Tit. 2, cap. 9; read in the OCR only) also says that “Ioannes Lupus a Cigales” left a record of “the death of the glorious martyr Christopher (whom we commonly call the Holy Child of La Guardia)”.</p>
 </section>
 
 <details class="collapse editor-notes"><summary>Editor’s notes on this page</summary>
