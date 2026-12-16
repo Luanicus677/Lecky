@@ -809,7 +809,7 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
   … nu. 10, 116" (Lib. II tit. 2 cap. 6), but the OCR of the passage itself is too poor to find quickly; next run could fetch
   the images round p. 163–166 (image = page + 118) and read § 10 there.
 - Not attempted: vol1-ch3 n170 Schelling; vol2-ch5 n136 Thiers (no specific source).
-- API spend: $0. Muse: $0.
+- API spend: $0. Muse: $0. build_hunts round 7: 0 jobs; nothing submitted.
 - Linkcheck: 0 broken links.
 - ALL: 749/850 linked; 36 unlinked notes cite a work
 - Queue: Counter({'done': 120, 'skip': 65, 'todo': 31, 'hunted': 6})
