@@ -814,3 +814,29 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 749/850 linked; 36 unlinked notes cite a work
 - Queue: Counter({'done': 120, 'skip': 65, 'todo': 31, 'hunted': 6})
 - Questions for the owner: none.
+
+## 2026-12-16 14:44–15:10 UTC (scheduled run)
+- No batches; no owner uploads. Worked from coverage.py --todo, including several "[dead end?]" notes with new routes.
+- 6 notes linked (3 new pages, 3 new sections):
+  - vol2-ch6 n76 Páramo: new section paramo-de-origine-inquisitionis #la-guardia. P. 166 is MISSING from `bub_gb_mOToVY5wvVYC`;
+    read in the second copy `bub_gb_867nf0ato7UC` (p. 166, misprinted "167", = n289): the Host and the crucified child of La Guardia,
+    two "miracles" that moved the Catholic Kings to expel the Jews. Páramo gives two, as true; Lecky's "invented" is his own verdict.
+  - vol2-ch4 n44 Mariana: mariana-historia-de-rebus-hispaniae (Spanish Historia general, Madrid 1819 t. XII `A276460`, lib. XXIV
+    cap. XVII p. 343 = n384). FINDING (sources, "Stronger than the source"): the same sentence that gives 17,000 reconciled adds
+    "dos mil personas fuéron quemadas"; Lecky quotes only the 17,000.
+  - vol2-ch5 n21 Berkeley: new section berkeley-querist #catholics-in-college (1750 ed., query 191, p. 21 = n26). Lecky's
+    "No. 291, published in 1735" does not match: 1735 Part I q. 291 is on popish recusants; 1750 numbers it 191.
+  - vol2-ch5 n32, n4, n106 Avis aux réfugiez (previously "not online"): avis-aux-refugiez, from Bayle's Œuvres diverses t. II
+    (1737) `BayleOeuvDiv1737t2`: pp. 568 (n595, Julian's invectives), 571 (n598, Mars Gallicus bishopric), 572 (n599, the
+    "contract" of kings and subjects). All our identifications (Lecky's 1692 page numbers cannot be checked).
+- OCR fix: vol2-ch6 n29 "Conferences sur T Usure" → "Conférences sur l'Usure" (checked on Lecky's page). The book is not on
+  archive.org (title search).
+- Dead ends this run: Rios, Estudios sobre los judíos (Spanish 1848 `estudioshistoric00amad`): the 1391 Seville riot (pp. 70–72)
+  gives no number of victims; Lecky's p. 77 is the French translation. Melanchthon De anima (vol1-ch3 n173): Corpus Reformatorum
+  XIII (`philippimelantho0013mela`) does not contain "Mares nascuntur … dextrâ parte" (the revised text; Lecky's earlier
+  edition not online). Jurieu Droits des deux souverains: still not on archive.org.
+- API spend: $0. Muse: $0.
+- Linkcheck: 0 broken links.
+- ALL: 755/850 linked; 30 unlinked notes cite a work
+- Queue: Counter({'done': 126, 'skip': 62, 'todo': 29, 'hunted': 5})
+- Questions for the owner: none.

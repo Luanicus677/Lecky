@@ -1034,3 +1034,14 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
   no length, use 59460140). t. I/III/IV = `BayleOeuvDiv1737t1/3/4`.
 - Páramo 1598 `bub_gb_mOToVY5wvVYC`: La Guardia passage is Lib. II tit. 2 cap. 6 § 10, p. 116? (index "nu. 10. 116" — the
   116 may be a page or folio); not located on the images yet.
+
+### 16 Dec 2026 (scheduled run 14:43)
+- Páramo 1598: copy 1 `bub_gb_mOToVY5wvVYC` lacks p. 166 (p. 165 = n287, p. 167 = n288; around here page + 122). Copy 2
+  `bub_gb_867nf0ato7UC`: p. 165 = n288, p. 166 (printed "167") = n289.
+- Mariana Historia general de España (Madrid 1817–22, Universidad de Sevilla): t. XII `A276460` = libros XXII–XXIV;
+  p. 343 = n384 (page + 41). t. XIII `A276461` = lib. XXV; t. XIV `A276462` = lib. XXVII.
+- Berkeley Querist 1750 `bim_eighteenth-century_the-querist-containing-_berkeley-george_1750`: p. 21 = n26 (page + 5); image 4904px.
+- Bayle Œuvres diverses t. II `BayleOeuvDiv1737t2` contains the Avis aux refugiez (from ~p. 560): p. 568 = n595, p. 571 = n598,
+  p. 572 = n599 (page + 27). djvu.xml size 59460140 (HEAD gives none).
+- Amador de los Ríos, Estudios … sobre los judíos (Madrid 1848) `estudioshistoric00amad`: 1391 riot pp. 70–72.
+- Melanchthon Opera (Corpus Reformatorum) on archive: `philippimelantho00NN mela` volumes; vol. XIII = De anima (revised text).

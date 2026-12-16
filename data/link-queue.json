@@ -1490,7 +1490,7 @@
      ]
     }
    ],
-   "state": "hunted"
+   "state": "done"
   },
   {
    "id": "vol2-ch5#22",
@@ -7816,7 +7816,7 @@
      "match_note": "No locator"
     }
    ],
-   "state": "todo"
+   "state": "done"
   },
   {
    "id": "vol2-ch6#77",
@@ -9633,7 +9633,7 @@
      "match_note": ""
     }
    ],
-   "state": "todo"
+   "state": "done"
   },
   {
    "id": "vol2-ch6#116",
@@ -10618,7 +10618,7 @@
      "match_note": "no candidates"
     }
    ],
-   "state": "skip"
+   "state": "done"
   },
   {
    "id": "vol2-ch4#63",
@@ -10668,7 +10668,7 @@
      "match_note": "1692 edition not found"
     }
    ],
-   "state": "skip"
+   "state": "done"
   },
   {
    "id": "vol2-ch5#109",
@@ -10753,7 +10753,7 @@
      "match_note": "no candidates"
     }
    ],
-   "state": "skip"
+   "state": "done"
   },
   {
    "id": "vol2-ch5#69",
