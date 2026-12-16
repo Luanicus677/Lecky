@@ -1022,3 +1022,15 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
 - Grattan Speeches 1822 vol. IV `speechesofrighth04grat`: p. 67 = n80 (page + 13); page_numbers.json correct here.
   `speechesinirishi01/04gratuoft` have no text layer.
 - DEAD END: Thomas Wright, Letter on the Political Condition of the English Peasantry (1843), vol2-ch6 n8: no archive.org hit.
+
+### 16 Dec 2026 (scheduled run 02:43)
+- Bayle Pensées diverses, Amsterdam 1749: t. I `pensesdiverse01bayl` p. 261 = n296 (page + 35; page_numbers.json correct);
+  t. II `pensesdiverse02bayl`, t. III `pensesdiverses03bayl`. Prat 1911 critical ed. vol. I `pensesdiverses01bayluoft` (ends ~§ CXXXII).
+- Spinoza TTP, Elwes tr. (Routledge reprint) `tractatustheolog00elweuoft`: p. 15 = n58 (page_numbers.json says 59: off by one).
+- Calmeil De la folie 1845: vol. I `b21523745_0001` p. 167 = n182 (page + 15; json off by one); vol. II `b21523745_0002`.
+- Graevius Thesaurus Antiq. Rom., Venice 1732: t. VIII `gri_33125016335768` (Meursius De luxu col. 1215, Kobierzycki col. 1251;
+  col. 1341–1342 = n747; two columns per image). Other tomes `gri_331250163357xx`/`...36xxx` (see advancedsearch).
+- Bayle Œuvres diverses 1737: t. II `BayleOeuvDiv1737t2` p. 311 = n338 (page + 27; big folio images 4267px; djvu.xml HEAD gives
+  no length, use 59460140). t. I/III/IV = `BayleOeuvDiv1737t1/3/4`.
+- Páramo 1598 `bub_gb_mOToVY5wvVYC`: La Guardia passage is Lib. II tit. 2 cap. 6 § 10, p. 116? (index "nu. 10. 116" — the
+  116 may be a page or folio); not located on the images yet.

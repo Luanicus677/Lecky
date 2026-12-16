@@ -791,3 +791,26 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 744/850 linked; 41 unlinked notes cite a work
 - Queue: Counter({'done': 115, 'skip': 65, 'todo': 36, 'hunted': 6})
 - Questions for the owner: none.
+
+## 2026-12-16 02:44–03:10 UTC (scheduled run)
+- No batches; no owner uploads. Worked from coverage.py --todo.
+- 5 notes linked, 6 new pages:
+  - vol1-ch3 n117 Bayle: bayle-pensees-diverses-comete (Amsterdam 1749 t. I `pensesdiverse01bayl`, § CXXXIII p. 261 = n296:
+    "L'Atheïsme ne conduit pas necessairement à la corruption des mœurs"; our choice). Dictionary and Commentaire linked at work level.
+  - vol1-ch3 n127 Spinoza: spinoza-tractatus-theologico-politicus (Elwes tr., Routledge "Lubbock's Hundred Books" reprint
+    `tractatustheolog00elweuoft`, ch. I p. 15 = n58; archive record wrongly says Willis 1862). Wall's Hebrew Interpolations not found.
+  - vol1-ch1 n65 Calmeil: calmeil-de-la-folie (1845 vol. I `b21523745_0001`, Book III ch. I pp. 167–168 = n182–n183).
+  - vol2-ch6 n101 Grævius: graevius-thesaurus-de-luxu-romanorum (Venice 1732 t. VIII `gri_33125016335768`, Kobierzycki's
+    De luxu Romanorum, col. 1342 = n747; Bathyllus "Nilo debet suos lepores"). OCR fix in the note: "Grsevius" → "Grævius"
+    (checked on Lecky's page).
+  - vol2-ch6 n181 Bayle: bayle-nouvelles-lettres-critiques (Œuvres diverses 1737 t. II `BayleOeuvDiv1737t2`, letter XXI,
+    p. 311 = n338): Siamese monks and hens, Syrian Christians. Curiosity added. Philo in the same note not linked.
+- Tried, not done: vol2-ch6 n76 Páramo (1598 `bub_gb_mOToVY5wvVYC`): index entry "Judæorum de la Guardia duo flagitia nefanda
+  … nu. 10, 116" (Lib. II tit. 2 cap. 6), but the OCR of the passage itself is too poor to find quickly; next run could fetch
+  the images round p. 163–166 (image = page + 118) and read § 10 there.
+- Not attempted: vol1-ch3 n170 Schelling; vol2-ch5 n136 Thiers (no specific source).
+- API spend: $0. Muse: $0.
+- Linkcheck: 0 broken links.
+- ALL: 749/850 linked; 36 unlinked notes cite a work
+- Queue: Counter({'done': 120, 'skip': 65, 'todo': 31, 'hunted': 6})
+- Questions for the owner: none.
