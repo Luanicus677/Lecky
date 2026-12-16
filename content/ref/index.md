@@ -1380,4 +1380,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="calmeil-de-la-folie.html">Calmeil, <em>De la folie</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">An asylum doctor’s history of madness: in the sixteenth century “the number of the insane who perish at the stake is considerable” (ch. I, note 65). 1845 scan, vol. I, pp. 167–168.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="graevius-thesaurus-de-luxu-romanorum.html">Kobierzycki, <em>De luxu Romanorum</em> (Graevius, <em>Thesaurus</em>, tom. VIII)</a><span class="work-status">1 passage</span></div>
+<div class="work-desc">The pantomime Bathyllus “owes his charms to the Nile”, and Egypt sent Rome its lewder arts (ch. VI, note 101, our identification). 1732 Venice reprint, col. 1342.</div>
+</li>
 </ul>

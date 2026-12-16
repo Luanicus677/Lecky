@@ -617,7 +617,7 @@ This is the shadow resting upon the otherwise brilliant picture the history of R
 
 [^100]: See the <a class="popup-ref" href="../ref/demosthenes-olynthiacs.html#third-olynthiac">Olynthiacs</a>.
 
-[^101]: Roscius even wrote a book on this subject, but it has unfortunately not come down to us. He kept a school of declamation, which was attended by the ablest orators of his time. The passion for the theatre is said to have come to Rome from Egypt, and Batyllus, the greatest actor of the Augustan period, was from Alexandria. See on this subject a curious dissertation, 'De luxu Romanorum,' in Grsevius, Thesaurus Antiq. Rom., tom. viii.
+[^101]: Roscius even wrote a book on this subject, but it has unfortunately not come down to us. He kept a school of declamation, which was attended by the ablest orators of his time. The passion for the theatre is said to have come to Rome from Egypt, and Batyllus, the greatest actor of the Augustan period, was from Alexandria. See on this subject <a class="popup-ref" href="../ref/graevius-thesaurus-de-luxu-romanorum.html#bathyllus">a curious dissertation, 'De luxu Romanorum,' in Grævius, Thesaurus Antiq. Rom., tom. viii.</a>
 
 [^102]: Murphy's Life of Garrick.
 
