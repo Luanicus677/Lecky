@@ -71,7 +71,7 @@ abstract: |
 </div>
 </div>
 <p class="editorial-note">Translation: this edition’s draft. The first words (“Huic igitur edicto constituendo in-”) end the left-hand column of the same page.</p>
-<p>Páramo gives two miracles, not three, and presents both as true. Lecky’s “invented” is his own verdict. Páramo’s list of the inquisitors of Valencia (Tit. 2, cap. 9; read in the OCR only) also says that “Ioannes Lupus a Cigales” left a record of “the death of the glorious martyr Christopher (whom we commonly call the Holy Child of La Guardia)”.</p>
+<p>Páramo gives two miracles, not three, and presents both as true. Lecky’s “invented” is his own verdict. Páramo’s list of inquisitors in Tit. 2, cap. 9 ( read in the OCR only) also says that “Ioannes Lupus a Cigales” left a record of “the death of the glorious martyr Christopher (whom we commonly call the Holy Child of La Guardia)”.</p>
 </section>
 
 <details class="collapse editor-notes"><summary>Editor’s notes on this page</summary>
