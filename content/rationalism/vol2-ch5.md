@@ -413,7 +413,7 @@ It is thus that amid the transformation or dissolution of intellectual dogmas th
 
 [^3]: <a class="popup-ref" href="../ref/mably-observations-sur-lhistoire-de-france.html#schism">Mably, Observations sur l’Histoire de France, liv. iv. c. v.</a>
 
-[^4]: Avis aux Réfugiez, p. 56 (ed. 1692).
+[^4]: <a class="popup-ref" href="../ref/avis-aux-refugiez.html#mars-gallicus">Avis aux Réfugiez, p. 56 (ed. 1692).</a>
 
 [^5]: E.g. the recent invasion of Morocco by the Spaniards. On the religious character Louis XIV. tried to give the invasion of Holland, see <a class="popup-ref" href="../ref/michelet-louis-xiv.html#crusade">Michelet, Louis XIV.</a>
 

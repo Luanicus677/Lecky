@@ -9,7 +9,7 @@ back_link:
 meta_rows:
   - ["Work", "<em>Avis important aux réfugiez sur leur prochain retour en France</em>, an anonymous pamphlet written as from a Catholic to the Huguenot refugees; it is printed among the works of <a href=\"https://en.wikipedia.org/wiki/Pierre_Bayle\">Pierre Bayle</a> (its authorship is not discussed here). Lecky cites it as “<em>Avis aux Réfugiez sur leur prochain Retour en France</em>, p. 43” (<a href=\"../rationalism/vol2-ch5.html#fn32\">vol. II, ch. V, note 32</a>), and elsewhere as “ed. 1692”."]
   - ["Edition used", "<em>Œuvres diverses de M. Pierre Bayle</em>, tome II (1737, per the archive.org record), <a href=\"https://archive.org/details/BayleOeuvDiv1737t2\">BayleOeuvDiv1737t2</a>: “Avis au refugié”, p. 568, right-hand column = <a href=\"https://archive.org/details/BayleOeuvDiv1737t2/page/n595/mode/2up\">n595</a>. Not Lecky’s 1692 edition, so his p. 43 cannot be checked; the passage is our identification from his summary."]
-  - ["Cited in", "<a href=\"../rationalism/vol2-ch5.html#fn32\">Rationalism, vol. II, ch. V, note 32</a>. Lecky’s other citations of the <em>Avis</em> (notes 4 and 106, pp. 56 and 64–65 of the 1692 edition) are not yet identified in this text."]
+  - ["Cited in", "<a href=\"../rationalism/vol2-ch5.html#fn32\">Rationalism, vol. II, ch. V, note 32</a>; <a href=\"../rationalism/vol2-ch5.html#fn4\">note 4</a> (<em>Mars Gallicus</em>, below). Note 106 (pp. 64–65 of the 1692 edition) is not yet identified in this text."]
   - ["Status", "Read on the page image."]
 abstract: |
   <p>Lecky mocks the Protestant attempt to base “a system of liberal politics on the invectives of Cyril and Gregory Nazianzen against the memory of Julian”, and cites the <em>Avis</em> both for that argument and for the reply: “Julian was dead when the invectives were delivered.” The <em>Avis</em> is in fact the reply. Writing as a Catholic, its author tells the refugees that, finding no satire of the early Church against its rulers, they are “forced to come down to the reign of Julian”. One of their professors (the margin names Cunaeus) blamed the bishops for imprudence in attacking Julian. That supposes, says the <em>Avis</em>, that Gregory and Cyril published their invectives in the emperor’s lifetime, “which is a quite visible falsehood”: Gregory wrote after Julian’s death, and Cyril lived long after him.</p>
@@ -32,3 +32,23 @@ abstract: |
 <p class="editorial-note">Translation: this edition’s draft. Footnote (c), at the foot of the page, quotes Cunaeus in Latin (“… Iuliani Cæsaris”); not transcribed here.</p>
 <p>On the timing, see also this edition’s page on <a href="gregory-nazianzen-invectives-against-julian.html">Gregory Nazianzen’s invectives against Julian</a>.</p>
 </section>
+
+<section id="mars-gallicus" class="passage">
+<h2>The bishopric for <em>Mars Gallicus</em> (p. 571)</h2>
+<p class="passage-source">French: “Avis aux refugiez”, tome II, p. 571, left-hand column = <a href="https://archive.org/details/BayleOeuvDiv1737t2/page/n598/mode/2up">n598</a>. Lecky (vol. II, ch. V, note 4, “Avis aux Réfugiez, p. 56 (ed. 1692)”) says that <em>Mars Gallicus</em>, written by Jansenius against alliances with heretics, won him the bishopric of Ypres. Our identification. <span class="cited-passage">Highlighted</span>: what Lecky reports.</p>
+<figure class="facsimile">
+<img src="../assets/img/ref/avis-refugiez-mars-gallicus.jpg" alt="Page 571 of Bayle’s Œuvres diverses, tome II: Philip IV gave a good bishopric to the author of Mars Gallicus" loading="lazy">
+<figcaption><em>Œuvres diverses</em>, tome II (1737), p. 571. <span class="credit">Scan: Internet Archive · public domain</span></figcaption>
+</figure>
+<div class="parallel">
+<div class="original" lang="fr">
+<p>Ils se sont réfutez eux-mêmes d’une maniere invincible; &amp; ils ne sçauroient le nier sans flétrir la mémoire de Philippe IV. qui comme on l’a déja dit, <span class="cited-passage">donna un bon Evêché à l’Auteur du <i>Mars Gallicus</i>, pour avoir bien déclamé contre nos alliances avec les Princes hérétiques</span>, &amp; avoir détruit toutes nos excuses, quoiqu’elles fussent pour le moins aussi valables que celles dont on se sert aujourd’hui. Il est même à remarquer que Jansénius, faisant une seconde Edition de son Livre, y ajoûta deux (a) Chapitres, qui sont …</p>
+</div>
+<div class="rendering">
+<p>They [the Spaniards] have refuted themselves invincibly, and cannot deny it without dishonouring the memory of Philip IV, who, as has already been said, <span class="cited-passage">gave a good bishopric to the author of <i>Mars Gallicus</i> for having declaimed well against our alliances with heretic princes</span> and demolished all our excuses, though they were at least as valid as those now used. It is even worth noting that Jansenius, making a second edition of his book, added two (a) chapters, which are …</p>
+</div>
+</div>
+<p class="editorial-note">Translation: this edition’s draft. The sentence continues on p. 572, not read. Footnote (a) gives the added chapters as book III, chs. 15 and 16 (read on the image of the footnote).</p>
+<p>The <em>Avis</em> uses the story against the Spanish, who now allied with Protestant powers against France; the bishopric is not named here. Lecky’s “bishopric of Ypres” is not in this passage.</p>
+</section>
+
