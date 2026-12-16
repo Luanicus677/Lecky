@@ -1384,4 +1384,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="graevius-thesaurus-de-luxu-romanorum.html">Kobierzycki, <em>De luxu Romanorum</em> (Graevius, <em>Thesaurus</em>, tom. VIII)</a><span class="work-status">1 passage</span></div>
 <div class="work-desc">The pantomime Bathyllus “owes his charms to the Nile”, and Egypt sent Rome its lewder arts (ch. VI, note 101, our identification). 1732 Venice reprint, col. 1342.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="bayle-nouvelles-lettres-critiques.html">Bayle, <em>Nouvelles lettres critiques</em>, letter XXI</a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Siamese monks who would not keep hens because they are female, and Syrian Christians who ate no female animal (ch. VI, note 181). <em>Œuvres diverses</em>, tome II (1737), p. 311.</div>
+</li>
 </ul>
