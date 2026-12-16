@@ -835,7 +835,7 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
   gives no number of victims; Lecky's p. 77 is the French translation. Melanchthon De anima (vol1-ch3 n173): Corpus Reformatorum
   XIII (`philippimelantho0013mela`) does not contain "Mares nascuntur … dextrâ parte" (the revised text; Lecky's earlier
   edition not online). Jurieu Droits des deux souverains: still not on archive.org.
-- API spend: $0. Muse: $0.
+- API spend: $0. Muse: $0. build_hunts round 7: 0 jobs; nothing submitted.
 - Linkcheck: 0 broken links.
 - ALL: 755/850 linked; 30 unlinked notes cite a work
 - Queue: Counter({'done': 126, 'skip': 62, 'todo': 29, 'hunted': 5})
