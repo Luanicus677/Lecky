@@ -555,7 +555,7 @@ It is impossible to leave the history of witchcraft without reflecting how vast 
 
 [^64]: Buckle's Hist., vol. i. p. 424, note. <a class="popup-ref" href="../ref/buckle-history-of-civilization.html#revolutions-insanity">source page</a>
 
-[^65]: Calmeil.
+[^65]: <a class="popup-ref" href="../ref/calmeil-de-la-folie.html#seizieme-siecle">Calmeil.</a>
 
 [^66]: For a frightful catalogue of the tortures that were employed in these cases, see <a class="popup-ref" href="../ref/scot-discovery-of-witchcraft.html#scot-11-12">Scott's Discovery of Witchcraft (London, 1665), pp. 11, 12.</a> All the old treatises are full of the subject. Sprenger recommends the tortures to be continued two or three days, till the prisoner was, as he expresses it, 'decenter quæstionatus' (Pars iii. Quæst. 14, 15). The tortures were all the more horrible, because it was generally believed that the witches had charms to deaden their effect.
 
