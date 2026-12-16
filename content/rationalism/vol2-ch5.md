@@ -617,7 +617,7 @@ It is thus that amid the transformation or dissolution of intellectual dogmas th
 
 [^105]: Many instances of this are collected by <a class="popup-ref" href="../ref/bianchi-puissance-ecclesiastique.html">Bianchi (tom. i. pp. 46-84)</a>, but the fullest account I have met with is in a very clever anonymous book (written from a strong Catholic point of view, and ascribed by some to an author named Pellison, and by others to Bayle), called Avis aux Réfugiez sur leur prochain retour en France, par M. C. L. A. A. P. D. P. The condemnation of the book of Suarez was by a Synod of Tonneins, in 1614. On the other hand, on the extremely liberal views of Jurieu, who preceded both Sydney and Locke, see Michelet, Hist. de Louis XIV. pp. 431-436. The book in which Jurieu especially expressed them is his Soupirs de la France Esclave.
 
-[^106]: Avis aux Réfugiez, pp. 64, 65 (ed. 1692).
+[^106]: <a class="popup-ref" href="../ref/avis-aux-refugiez.html#contrat">Avis aux Réfugiez, pp. 64, 65 (ed. 1692).</a>
 
 [^107]: <a class="popup-ref" href="../ref/michelet-louis-xiv.html#saurin-basnage">Michelet, Hist. de Louis XIV. (1860), p. 432.</a>
 
