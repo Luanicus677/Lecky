@@ -1368,4 +1368,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="grattan-speeches.html">Grattan, speech on the Roman Catholic petition (1805)</a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Religious animosity “privileges every other vice … and conscience, which restrains other vices, becomes a prompter here” (vol. II, ch. IV, note 80, our identification). 1822 <em>Speeches</em>, vol. IV, p. 67; Lecky runs two clauses together.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="bayle-pensees-diverses-comete.html">Bayle, <em>Pensées diverses sur la comète</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">“Atheism does not necessarily lead to the corruption of morals” (§ CXXXIII): the digression Lecky calls one of the best dissertations on religion and morals (ch. III, note 117). Amsterdam 1749 scan, tome I, p. 261.</div>
+</li>
 </ul>
