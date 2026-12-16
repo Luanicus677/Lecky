@@ -1372,4 +1372,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="bayle-pensees-diverses-comete.html">Bayle, <em>Pensées diverses sur la comète</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">“Atheism does not necessarily lead to the corruption of morals” (§ CXXXIII): the digression Lecky calls one of the best dissertations on religion and morals (ch. III, note 117). Amsterdam 1749 scan, tome I, p. 261.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="spinoza-tractatus-theologico-politicus.html">Spinoza, <em>Tractatus Theologico-Politicus</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">“If they think anything, they say God told them”: the Hebrews never speak of secondary causes (ch. I; ch. III, note 127, our identification). Elwes’s translation, p. 15.</div>
+</li>
 </ul>
