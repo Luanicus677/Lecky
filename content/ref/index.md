@@ -1396,4 +1396,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="avis-aux-refugiez.html"><em>Avis important aux réfugiez</em></a><span class="work-status">3 passages</span></div>
 <div class="work-desc">The Huguenots, finding no satire by the early Fathers against their rulers, fall back on the invectives against Julian, which Gregory wrote after Julian’s death; Jansenius rewarded with a bishopric; the Protestant “contract” of kings and subjects (vol. II, ch. V, notes 4, 32, 106; our identifications). Bayle, <em>Œuvres diverses</em>, tome II (1737), p. 568.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="calvin-institutes-iii-23.html">Calvin, <em>Institutes</em>, III.23.7</a><span class="work-status">1 passage</span></div>
+<div class="work-desc">Adam’s fall involved “so many nations with their infant children in eternal death … because such was the will of God. … It is an awful decree, I confess” (ch. IV, note 33). Allen’s translation, Philadelphia 1844, vol. II, p. 170.</div>
+</li>
 </ul>
