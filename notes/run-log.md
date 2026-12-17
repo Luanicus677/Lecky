@@ -860,3 +860,20 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - Questions for the owner: the remaining 27 unlinked notes are almost all books not on archive.org (list in
   notes/owner-pdf-list.md) or citations with no traceable passage. Further unattended runs will find little; would you like
   the scheduled runs reduced (e.g. once a day), or pointed at another task (e.g. checking existing pages, or the next volume)?
+
+## 2026-12-17 14:44–15:00 UTC (scheduled run)
+- No batches; no owner uploads.
+- 2 notes linked, 2 new pages:
+  - vol1-ch1 n62 (Luther + Stewart): luther-table-talk (Hazlitt tr., Bohn 1857 `tabletalkofmarti00luth`, no. DLXXXI,
+    pp. 251–252 = n360–n361: "I would burn all of them"; our identification) and stewart-dissertation #erasmus (p. 57).
+  - vol1-ch1 n165 Stewart: stewart-dissertation #scotch-witchcraft (Collected Works vol. I, Edinburgh: Constable 1854,
+    `collectedworks01stewuoft`, p. 508 = n523: "the silent and slow influence of moral causes"). FINDING: both of Lecky's
+    Stewart page numbers (57, 508) match this 1854 edition; the earlier dead end was from the 1824 printing.
+- Dead ends confirmed: Murphy's Life of Garrick 1801 (vols. 1–2: `lifedavidgarric00murpgoog`, `10063391bsb`) has no Burke
+  tribute (vol2-ch6 n102); Neander vol. ii p. 370 (earlier); Charron "p. iii" not identifiable (1836 ed. `delasagessetrois00charuoft`
+  has the chapters on obedience but no edition matches Lecky's page).
+- API spend: $0. Muse: $0.
+- Linkcheck: 0 broken links.
+- ALL: 760/850 linked; 25 unlinked notes cite a work
+- Queue: Counter({'done': 131, 'skip': 61, 'todo': 27, 'hunted': 3})
+- Questions for the owner: as last run (whether to reduce the schedule or give the runs another task).

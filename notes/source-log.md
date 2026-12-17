@@ -1051,3 +1051,9 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
   page_numbers.json off by one). `ioanniscalviniin02calv` (catalogued as Tholuck's Latin 1834) has an English OCR text.
 - Hotman Francogallia 1586 `bub_gb_U7lMre-TEfwC`: chapter index (ch. 6 hereditary/elective; ch. 9 domain and apanage).
 - DEAD END: Concina, Usura contractus trini (vol2-ch6 n48, n55): only the 1746 Adversus usuram and the 1760 Theologia online.
+
+### 17 Dec 2026 (scheduled run 14:43)
+- Luther Table Talk, Hazlitt tr., Bohn 1857 `tabletalkofmarti00luth`: p. 251 = n360 (page + 109; page_numbers.json off by one).
+- Dugald Stewart Collected Works vol. I (Dissertation), Edinburgh 1854 `collectedworks01stewuoft`: p. 57 = n72, p. 508 = n523
+  (page + 15; json off by one). Lecky's pages match this edition (not the 1824 printing).
+- Murphy Life of Garrick 1801: vol. 1 `lifedavidgarric00murpgoog` / `lifedavidgarric01murpgoog`, vol. 2 `10063391bsb`; no Burke.
