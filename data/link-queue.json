@@ -3639,7 +3639,7 @@
      "match_note": "1837 German vol. 1; 1860 Eliot translation"
     }
    ],
-   "state": "hunted"
+   "state": "done"
   },
   {
    "id": "vol1-ch3#129",
@@ -5677,7 +5677,7 @@
      "match_note": ""
     }
    ],
-   "state": "hunted"
+   "state": "done"
   },
   {
    "id": "vol2-ch4#100",
@@ -9444,7 +9444,7 @@
      "match_note": ""
     }
    ],
-   "state": "todo"
+   "state": "done"
   },
   {
    "id": "vol2-ch5#108",

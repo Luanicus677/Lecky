@@ -840,3 +840,23 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 755/850 linked; 30 unlinked notes cite a work
 - Queue: Counter({'done': 126, 'skip': 62, 'todo': 29, 'hunted': 5})
 - Questions for the owner: none.
+
+## 2026-12-17 02:44–03:00 UTC (scheduled run)
+- No batches; no owner uploads. Worked through the remaining coverage list, most of it dead ends.
+- 3 notes linked:
+  - vol1-ch4 n33 Calvin: calvin-institutes-iii-23 (Allen tr., Philadelphia 1844, vol. II `institutesofchri02calv`, III.23.7,
+    p. 170 = n173; "It is an awful decree, I confess"). Section our choice within Lecky's chs. 21–23. Edwards's Freedom of Will
+    in the same note linked at work level. (Tholuck's Latin 1834 `ioanniscalviniin02calv` turned out to hold an English text.)
+  - vol2-ch4 n62: Bayle's Contrains-les d'entrer linked at work level (bayle-commentaire-philosophique); Jurieu's
+    Droits des deux souverains still not on archive.org.
+  - vol1-ch3 n128: Saintes linked at work level; the Lessing passage is still not identified (pp. 97–103 have nothing like it).
+- Dead ends confirmed: Hotman Franco-Gallia 1586 `bub_gb_U7lMre-TEfwC` ch. 9 = "De Regis domanio … apanagio", not Lecky's subject
+  (n109; Lecky's edition numbers chapters differently); Concina Usura contractus trini not on archive.org (n48, n55); Jerome
+  "Epist. lib. ii. ep. 18" / "Epist. 28" (vol1-ch4 n5–6) not attempted.
+- API spend: $0. Muse: $0.
+- Linkcheck: 0 broken links.
+- ALL: 758/850 linked; 27 unlinked notes cite a work
+- Queue: Counter({'done': 129, 'skip': 62, 'todo': 28, 'hunted': 3})
+- Questions for the owner: the remaining 27 unlinked notes are almost all books not on archive.org (list in
+  notes/owner-pdf-list.md) or citations with no traceable passage. Further unattended runs will find little; would you like
+  the scheduled runs reduced (e.g. once a day), or pointed at another task (e.g. checking existing pages, or the next volume)?

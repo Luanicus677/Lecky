@@ -1045,3 +1045,9 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
   p. 572 = n599 (page + 27). djvu.xml size 59460140 (HEAD gives none).
 - Amador de los Ríos, Estudios … sobre los judíos (Madrid 1848) `estudioshistoric00amad`: 1391 riot pp. 70–72.
 - Melanchthon Opera (Corpus Reformatorum) on archive: `philippimelantho00NN mela` volumes; vol. XIII = De anima (revised text).
+
+### 17 Dec 2026 (scheduled run 02:43)
+- Calvin Institutes, Allen tr., Philadelphia 1844 (5th American ed.), vol. II `institutesofchri02calv`: p. 170 = n173 (page + 3;
+  page_numbers.json off by one). `ioanniscalviniin02calv` (catalogued as Tholuck's Latin 1834) has an English OCR text.
+- Hotman Francogallia 1586 `bub_gb_U7lMre-TEfwC`: chapter index (ch. 6 hereditary/elective; ch. 9 domain and apanage).
+- DEAD END: Concina, Usura contractus trini (vol2-ch6 n48, n55): only the 1746 Adversus usuram and the 1760 Theologia online.
