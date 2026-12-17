@@ -853,7 +853,7 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - Dead ends confirmed: Hotman Franco-Gallia 1586 `bub_gb_U7lMre-TEfwC` ch. 9 = "De Regis domanio … apanagio", not Lecky's subject
   (n109; Lecky's edition numbers chapters differently); Concina Usura contractus trini not on archive.org (n48, n55); Jerome
   "Epist. lib. ii. ep. 18" / "Epist. 28" (vol1-ch4 n5–6) not attempted.
-- API spend: $0. Muse: $0.
+- API spend: $0. Muse: $0. build_hunts round 7: 0 jobs; nothing submitted.
 - Linkcheck: 0 broken links.
 - ALL: 758/850 linked; 27 unlinked notes cite a work
 - Queue: Counter({'done': 129, 'skip': 62, 'todo': 28, 'hunted': 3})
