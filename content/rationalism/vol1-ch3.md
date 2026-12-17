@@ -811,7 +811,7 @@ It has been said that the tendency of religious thought in the present day 'is a
 
 [^127]: Spinoza was, as far as I know, the first writer who dwelt much on the possible or probable falsification of some portions of the Old Testament by the insertion of wrong vowel-points, a subject which was a few years since investigated in a work on *Hebrew Interpolations*, by Dr. Wall, of Dublin University. Some of the <a class="popup-ref" href="../ref/spinoza-tractatus-theologico-politicus.html#secondary-causes">remarks of Spinoza about the Jewish habit of speaking of the suggestions of their own minds as inspiration</a> are still worth reading, but with these exceptions the value of the *Tractatus Theologico-Politicus* seems to me to be chiefly historical.
 
-[^128]: See, on Lessing's views, a clear statement in Armand Sainte's *Hist. Critique du Rationalisme en Allemagne*. Strauss, in the Introduction to his *Life of Jesus*, gives a vivid sketch of the progress of German Rationalism, and the manner in which he there treats the subject of miracles illustrates very clearly the wide use made of the term 'reason' in German criticism.
+[^128]: See, on Lessing's views, a clear statement in <a class="popup-ref" href="../ref/saintes-histoire-du-rationalisme.html">Armand Sainte's *Hist. Critique du Rationalisme en Allemagne*</a>. Strauss, in the Introduction to his *Life of Jesus*, gives a vivid sketch of the progress of German Rationalism, and the manner in which he there treats the subject of miracles illustrates very clearly the wide use made of the term 'reason' in German criticism.
 
 [^129]: See his <a class="popup-ref" href="../ref/kant-religion-within-limits-of-reason.html#auslegung">*Religion within the Limits of the Reason*</a>.
 
