@@ -549,7 +549,7 @@ It is impossible to leave the history of witchcraft without reflecting how vast 
 
     I may here notice, by way of illustration, two facts in the history of art. The first is, that those ghastly pictures of the dance of death, which were afterwards so popular, and which represented an imaginative bias of such a wild and morbid power, began in the fourteenth century (Peignot sur les Danses des Morts, pp. 26-31). The second is, that in this same century the bas-reliefs on cathedrals frequently represent men kneeling down before the devil, and devoting themselves to him as his servants (Martonne, Piété du Moyen Age, p. 137).
 
-[^62]: Colloquia Mensalia. Erasmus was an equally firm believer in witchcraft. (Stewart's Dissertation, p. 57.)
+[^62]: <a class="popup-ref" href="../ref/luther-table-talk.html#burn-witches">Colloquia Mensalia.</a> Erasmus was an equally firm believer in witchcraft. (Stewart's Dissertation, p. 57.)
 
 [^63]: This coexistence has been noticed by many writers; and Naudé (<a class="popup-ref" href="../ref/naude-apologie.html#heresies">Apologie, pp. 110, 111</a>) observes, that nearly all the heresies previous to the Reformation had been also accompanied by an outburst of sorcery.
 

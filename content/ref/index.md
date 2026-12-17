@@ -1400,4 +1400,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="calvin-institutes-iii-23.html">Calvin, <em>Institutes</em>, III.23.7</a><span class="work-status">1 passage</span></div>
 <div class="work-desc">Adam’s fall involved “so many nations with their infant children in eternal death … because such was the will of God. … It is an awful decree, I confess” (ch. IV, note 33). Allen’s translation, Philadelphia 1844, vol. II, p. 170.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="luther-table-talk.html">Luther, <em>Table Talk</em></a><span class="work-status">1 passage</span></div>
+<div class="work-desc">“I should have no compassion on these witches; I would burn all of them”: witchcraft as high treason against God (ch. I, note 62). Hazlitt’s translation, 1857, pp. 251–252.</div>
+</li>
 </ul>
