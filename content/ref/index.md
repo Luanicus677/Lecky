@@ -1404,4 +1404,8 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 <div class="work-title"><a class="popup-ref" href="luther-table-talk.html">Luther, <em>Table Talk</em></a><span class="work-status">1 passage</span></div>
 <div class="work-desc">“I should have no compassion on these witches; I would burn all of them”: witchcraft as high treason against God (ch. I, note 62). Hazlitt’s translation, 1857, pp. 251–252.</div>
 </li>
+<li>
+<div class="work-title"><a class="popup-ref" href="stewart-dissertation.html">Dugald Stewart, <em>Dissertation</em></a><span class="work-status">2 passages</span></div>
+<div class="work-desc">Erasmus “believed firmly in witchcraft” (p. 57), and Scotch witchcraft vanished “by the silent and slow influence of moral causes” (p. 508): ch. I, notes 62 and 165. <em>Collected Works</em>, vol. I (1854); Lecky’s pages match.</div>
+</li>
 </ul>

@@ -549,7 +549,7 @@ It is impossible to leave the history of witchcraft without reflecting how vast 
 
     I may here notice, by way of illustration, two facts in the history of art. The first is, that those ghastly pictures of the dance of death, which were afterwards so popular, and which represented an imaginative bias of such a wild and morbid power, began in the fourteenth century (Peignot sur les Danses des Morts, pp. 26-31). The second is, that in this same century the bas-reliefs on cathedrals frequently represent men kneeling down before the devil, and devoting themselves to him as his servants (Martonne, Piété du Moyen Age, p. 137).
 
-[^62]: <a class="popup-ref" href="../ref/luther-table-talk.html#burn-witches">Colloquia Mensalia.</a> Erasmus was an equally firm believer in witchcraft. (Stewart's Dissertation, p. 57.)
+[^62]: <a class="popup-ref" href="../ref/luther-table-talk.html#burn-witches">Colloquia Mensalia.</a> Erasmus was an equally firm believer in witchcraft. (<a class="popup-ref" href="../ref/stewart-dissertation.html#erasmus">Stewart's Dissertation, p. 57.</a>)
 
 [^63]: This coexistence has been noticed by many writers; and Naudé (<a class="popup-ref" href="../ref/naude-apologie.html#heresies">Apologie, pp. 110, 111</a>) observes, that nearly all the heresies previous to the Reformation had been also accompanied by an outburst of sorcery.
 
@@ -755,7 +755,7 @@ It is impossible to leave the history of witchcraft without reflecting how vast 
 
 [^164]: It is rather remarkable that Bodin had also formed his theology almost exclusively from the Old Testament, his reverence for which was so great that some (<a class="popup-ref" href="../ref/grotius-epistolae.html#bodin">Grotius</a> and <a class="popup-ref" href="../ref/hallam-literature-and-constitutional-history.html#bodin-old-testament">Hallam</a> among others) have questioned whether he believed the New.
 
-[^165]: The silent unreasoning character of the decline of Scotch witchcraft has been noticed by Dugald Stewart, Dissert, p. 508.
+[^165]: The silent unreasoning character of the decline of Scotch witchcraft has been noticed by <a class="popup-ref" href="../ref/stewart-dissertation.html#scotch-witchcraft">Dugald Stewart, Dissert, p. 508.</a>
 
 [^166]: <a class="popup-ref" href="../ref/burt-letters-north-of-scotland.html#dornoch">Burt's Letters from the North of Scotland, vol. i. pp. 227-234 and 271-277.</a> I suspect Burt has misdated the execution that took place in 1722, placing it in 1727.
 
