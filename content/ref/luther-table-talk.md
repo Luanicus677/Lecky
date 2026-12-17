@@ -8,7 +8,7 @@ back_link:
   text: Sources
 meta_rows:
   - ["Author", "Martin Luther; the <a href=\"https://en.wikipedia.org/wiki/Table_Talk_(Luther)\"><em>Table Talk</em></a>, sayings recorded by his guests. Lecky: “Colloquia Mensalia.” (<a href=\"../rationalism/vol1-ch1.html#fn62\">Chapter I, note 62</a>), no page; the note also cites Stewart’s <em>Dissertation</em> for Erasmus (not linked)."]
-  - ["Edition used", "<em>The Table Talk of Martin Luther</em>, translated and edited by William Hazlitt (London: H. G. Bohn, 1857), <a href=\"https://archive.org/details/tabletalkofmarti00luth\">tabletalkofmarti00luth</a>: no. DLXXXI, pp. 251–252 = <a href=\"https://archive.org/details/tabletalkofmarti00luth/page/n360/mode/2up\">n360</a>–<a href=\"https://archive.org/details/tabletalkofmarti00luth/page/n361/mode/2up\">n361</a>. Lecky’s title “Colloquia Mensalia” is that of the older English translation (1652), not seen; the saying is our identification."]
+  - ["Edition used", "<em>The Table Talk of Martin Luther</em>, translated and edited by William Hazlitt (London: H. G. Bohn, 1857), <a href=\"https://archive.org/details/tabletalkofmarti00luth\">tabletalkofmarti00luth</a>: no. DLXXXI, pp. 251–252 = <a href=\"https://archive.org/details/tabletalkofmarti00luth/page/n360/mode/2up\">n360</a>–<a href=\"https://archive.org/details/tabletalkofmarti00luth/page/n361/mode/2up\">n361</a>. Lecky uses the Latin title “Colloquia Mensalia” and gives no edition; the saying is our identification."]
   - ["Cited in", "<a href=\"../rationalism/vol1-ch1.html#fn62\">Rationalism, ch. I, note 62</a>."]
   - ["Status", "Read on the page images."]
 abstract: |
