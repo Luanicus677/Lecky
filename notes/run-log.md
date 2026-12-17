@@ -872,7 +872,7 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - Dead ends confirmed: Murphy's Life of Garrick 1801 (vols. 1–2: `lifedavidgarric00murpgoog`, `10063391bsb`) has no Burke
   tribute (vol2-ch6 n102); Neander vol. ii p. 370 (earlier); Charron "p. iii" not identifiable (1836 ed. `delasagessetrois00charuoft`
   has the chapters on obedience but no edition matches Lecky's page).
-- API spend: $0. Muse: $0.
+- API spend: $0. Muse: $0. build_hunts round 7: 0 jobs; nothing submitted.
 - Linkcheck: 0 broken links.
 - ALL: 760/850 linked; 25 unlinked notes cite a work
 - Queue: Counter({'done': 131, 'skip': 61, 'todo': 27, 'hunted': 3})
