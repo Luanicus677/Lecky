@@ -877,3 +877,16 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 760/850 linked; 25 unlinked notes cite a work
 - Queue: Counter({'done': 131, 'skip': 61, 'todo': 27, 'hunted': 3})
 - Questions for the owner: as last run (whether to reduce the schedule or give the runs another task).
+
+## 2026-12-18 02:44–02:55 UTC (scheduled run)
+- No batches; no owner uploads. No notes linked.
+- Retried: Raoul-Rochette, Discours sur les types de l'art chrétien (vol1-ch3 n19): not among his works on archive.org (searched
+  by author: Cours d'archéologie, Tableau des catacombes, Mémoires etc. only). Kellerus, Tyrannicidium (vol2-ch5 n69, n80): only the
+  German 1611 translation `10521040bsb`. Both stay on the owner list.
+- Checked: vol2-ch5 n69 text already reads "seu" (Lecky's page confirms); coverage.py shows "sen" from its own parse.
+- API spend: $0. Muse: $0. build_hunts round 7: 0 jobs; nothing submitted.
+- Linkcheck: 0 broken links.
+- ALL: 760/850 linked; 25 unlinked notes cite a work
+- Queue: Counter({'done': 131, 'skip': 61, 'todo': 27, 'hunted': 3})
+- Questions for the owner: the scheduled runs have nothing left to do without new scans (see last runs). Please decide whether to
+  pause or reduce them, add archive.org ids under "Owner uploads", or set the runs a different task.
