@@ -1057,3 +1057,8 @@ All seven chapters of Rationalism have it (Oct 2026). Specs used to insert it we
 - Dugald Stewart Collected Works vol. I (Dissertation), Edinburgh 1854 `collectedworks01stewuoft`: p. 57 = n72, p. 508 = n523
   (page + 15; json off by one). Lecky's pages match this edition (not the 1824 printing).
 - Murphy Life of Garrick 1801: vol. 1 `lifedavidgarric00murpgoog` / `lifedavidgarric01murpgoog`, vol. 2 `10063391bsb`; no Burke.
+
+### 18 Dec 2026 (scheduled run 14:43)
+- Sharon Turner, Hist. of England during the Middle Ages: 1830 3rd ed. vol. IV `historyenglandf08turngoog`; 1839 12-vol. set
+  (vol. VII = same) `historyengland01unkngoog` and siblings `historyenglandf0Nturngoog`/`historyengland1Nunkngoog`. No Roger Bacon
+  in vol. IV of either; Lecky's vol. iv pp. 39-40 unidentified.

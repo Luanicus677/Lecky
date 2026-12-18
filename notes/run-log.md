@@ -890,3 +890,16 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - Queue: Counter({'done': 131, 'skip': 61, 'todo': 27, 'hunted': 3})
 - Questions for the owner: the scheduled runs have nothing left to do without new scans (see last runs). Please decide whether to
   pause or reduce them, add archive.org ids under "Owner uploads", or set the runs a different task.
+
+## 2026-12-18 14:44–14:50 UTC (scheduled run)
+- No batches; no owner uploads. No notes linked.
+- Retried Sharon Turner (vol2-ch6 n99, Roger Bacon and Arabian learning, "vol. iv. pp. 39-40"): the 1830 3rd-ed. Middle Ages vol. IV
+  (`historyenglandf08turngoog`) and the 1839 twelve-volume set vol. VII (`historyengland01unkngoog`, same text) begin with
+  Richard III and contain no Roger Bacon; Lecky's volume must be another edition (the 1823 set has only vols. 1–3 online, BSB).
+  Still a dead end.
+- API spend: $0. Muse: $0. build_hunts not run (it has written 0 jobs on every run since 15 Dec; nothing new to hunt).
+- Linkcheck: not needed (no content changes).
+- ALL: 760/850 linked; 25 unlinked notes cite a work
+- Queue: Counter({'done': 131, 'skip': 61, 'todo': 27, 'hunted': 3})
+- Questions for the owner: as in the last four runs: the scheduled runs have nothing left to link without new scans. Please
+  pause or reduce them, add scans under "Owner uploads", or give the runs another task.
