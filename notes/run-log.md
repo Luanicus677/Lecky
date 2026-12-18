@@ -903,3 +903,9 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - Queue: Counter({'done': 131, 'skip': 61, 'todo': 27, 'hunted': 3})
 - Questions for the owner: as in the last four runs: the scheduled runs have nothing left to link without new scans. Please
   pause or reduce them, add scans under "Owner uploads", or give the runs another task.
+
+## 2026-12-18 (attended session: owner's decision)
+- The scheduled task is now "Lecky daily audit": once a day at 02:43 Europe/Dublin (was twice daily). Its prompt is the new
+  notes/worker-prompt.md: audit existing source pages, newest first, 8 per run, via the new `tools/audit_queue.py`
+  (queue in data/audit-queue.json, 348 pages). Footnote work resumes automatically for any book the owner adds under
+  "Owner uploads" in notes/owner-pdf-list.md. CLAUDE.md "Scheduled runs" updated.

@@ -113,9 +113,14 @@ read Gallica, HathiTrust or Google Books page images: books only there go on the
 - Commit to `main` and push (`git push -u origin main`, retry on network errors). Pages redeploys in about a minute.
 
 ## Scheduled runs
-A scheduled task ("Lecky footnote run", `trig_01DBy6yKKdPpcSc7xVc9DzwV`, created 28 Nov 2026) wakes the worker session
-"Lecky scheduled worker" (`session_018ENGuFD2ki7nJ1NMGhj7gy`) twice a day (02:43 and 14:43 Europe/Dublin). Each run follows its stored prompt (since 4 Dec 2026 the text of notes/worker-prompt.md):
-about 45 minutes, the next batch from `tools/coverage.py --todo`, verified source pages, commits to main, an entry in
-notes/run-log.md. Since 2 Dec 2026 runs collect API batches, write up notes from `link_queue.py next`, and submit the
-next hunt batch (at most $10 per run). Unattended runs must not create or change scheduled tasks, environments or network settings, must not
-spend more than ~$0.20 on Muse, and write anything needing a human decision under "Questions for the owner" in the run log.
+A scheduled task ("Lecky daily audit", `trig_01DBy6yKKdPpcSc7xVc9DzwV`, created 28 Nov 2026 as "Lecky footnote run") wakes the
+worker session "Lecky scheduled worker" (`session_018ENGuFD2ki7nJ1NMGhj7gy`) once a day at 02:43 Europe/Dublin. Its stored
+prompt is the text of notes/worker-prompt.md. Since 18 Dec 2026 (owner's decision) the runs AUDIT existing source pages instead of
+hunting footnotes, because the footnote hunt was exhausted (760/850 linked; the rest need books not online): about 45 minutes,
+the next 8 pages from `python3 tools/audit_queue.py next` (newest first; queue in data/audit-queue.json), checking scan links,
+unsupported facts, crops, transcriptions and claims about Lecky; fixes committed to main; an entry in notes/run-log.md.
+If the owner adds an archive.org address under "Owner uploads" in notes/owner-pdf-list.md, the next run does footnote work for that
+book instead. When the queue is empty the run log says so and the task should be paused. Unattended runs must not create or change
+scheduled tasks, environments or network settings, must not use Muse, spend at most ~$2 of API credits per run, and write anything
+needing a human decision under "Questions for the owner" in the run log. The old footnote-run prompt is in git history
+(notes/worker-prompt.md before 18 Dec 2026).
