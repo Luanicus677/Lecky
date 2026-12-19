@@ -909,3 +909,27 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
   notes/worker-prompt.md: audit existing source pages, newest first, 8 per run, via the new `tools/audit_queue.py`
   (queue in data/audit-queue.json, 348 pages). Footnote work resumes automatically for any book the owner adds under
   "Owner uploads" in notes/owner-pdf-list.md. CLAUDE.md "Scheduled runs" updated.
+
+## 2026-12-19 02:44–03:00 UTC (scheduled run: first daily audit)
+- No owner uploads. Audited 24 pages (three batches of 8, newest first): stewart-dissertation, luther-table-talk,
+  calvin-institutes-iii-23, spinoza-tractatus-theologico-politicus, mariana-historia-de-rebus-hispaniae, graevius-thesaurus-de-luxu-romanorum,
+  calmeil-de-la-folie, bayle-pensees-diverses-comete, bayle-nouvelles-lettres-critiques, avis-aux-refugiez, voltaire, romilly,
+  natalis-alexander, kant-religion-within-limits-of-reason, stael-de-lallemagne, herder-outlines-philosophy-history-man,
+  grattan-speeches, fitzpatrick-life-of-doyle, codex-justinianus-ix-18, cebes-tablet, bossuet-instruction-version-trevoux,
+  warden-consular-establishments, rohrbacher-histoire-eglise-catholique, monteil-histoire-des-francais.
+- Scan links: all correct (page headers checked on the images). Index passage counts and footnote anchors: all correct.
+- Crops redone: calvin (now shows all of § VII), mariana (bottom extended), avis-aux-refugiez Julian (re-cut at the column
+  gutter), natalis-alexander (widened); grattan and rohrbacher (half-cut last line trimmed).
+- Unsupported facts removed or labelled: luther ("sayings recorded by his guests" removed; Hazlitt labelled as from the
+  archive.org record), bayle-pensees ("which scandalised his age"), voltaire (life dates), romilly ("law reformer"),
+  bayle-nouvelles-lettres ("second series of letters"; letter XXI now described as the scan shows it), mariana (Torquemada
+  margin note labelled "read in the OCR").
+- Transcription / OCR: Lecky prints "Refugiez" without an accent (checked on his pages, notes 4, 32, 106): 8 occurrences
+  corrected in vol2-ch5.md and avis-aux-refugiez.md; vol1-ch1 n165 "Dissert," → "Dissert." (checked on his page).
+- Claims about Lecky: kant abstract softened (his "however natural" goes a little beyond Kant); Monteil "tenth century"
+  re-checked on Lecky's page (n352): as printed.
+- Link added: vol1-ch1 n86 (Stewart, Dissertation pp. 52–54), work-level.
+- API spend: $0. Muse: $0. Linkcheck: 0 broken links.
+- audit: 24 done, 324 to do, 348 pages
+- ALL: 760/850 linked; 25 unlinked notes cite a work
+- Questions for the owner: none.
