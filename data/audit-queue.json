@@ -2,30 +2,30 @@
  {
   "slug": "stewart-dissertation",
   "added": "2026-12-17",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-19",
+  "note": "fixed: linked ch. I n86 (pp. 52-54, work level); OCR fix n165 'Dissert,'→'Dissert.' (checked on Lecky)"
  },
  {
   "slug": "luther-table-talk",
   "added": "2026-12-17",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-19",
+  "note": "fixed: removed unverified 'recorded by his guests'; Hazlitt attribution labelled as archive record; stale 'not linked'"
  },
  {
   "slug": "calvin-institutes-iii-23",
   "added": "2026-12-17",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-19",
+  "note": "fixed: facsimile re-cropped to show whole § VII passage"
  },
  {
   "slug": "spinoza-tractatus-theologico-politicus",
   "added": "2026-12-16",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-19",
+  "note": "OK"
  },
  {
   "slug": "mariana-historia-de-rebus-hispaniae",
