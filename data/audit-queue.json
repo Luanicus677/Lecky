@@ -30,30 +30,30 @@
  {
   "slug": "mariana-historia-de-rebus-hispaniae",
   "added": "2026-12-16",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-19",
+  "note": "fixed: crop extended (last line cut); Torquemada margin note labelled OCR"
  },
  {
   "slug": "graevius-thesaurus-de-luxu-romanorum",
   "added": "2026-12-16",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-19",
+  "note": "OK"
  },
  {
   "slug": "calmeil-de-la-folie",
   "added": "2026-12-16",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-19",
+  "note": "OK"
  },
  {
   "slug": "bayle-pensees-diverses-comete",
   "added": "2026-12-16",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-19",
+  "note": "fixed: removed unverified 'which scandalised his age'"
  },
  {
   "slug": "bayle-nouvelles-lettres-critiques",
