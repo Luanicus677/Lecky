@@ -13,7 +13,7 @@ meta_rows:
   - ["Status", "P. 126 read on the page image; the opening words on p. 125 from the OCR. The passage is our identification. Translation: this edition’s draft."]
 abstract: |
   <p>Lecky sums up Kant’s doctrine of Scripture: church belief is only the “vehicle” of pure moral religion, so every passage should be read for its moral lesson, and “no interpretation, however natural”, should stand if it teaches nothing moral. The section heading of Kant’s § VI states the principle: church faith has pure religious faith as its highest interpreter. The sentence below is the core of it. Kant admits that the moral reading “may often seem forced, and often really be forced”, and still insists it must be preferred to a literal one that is morally empty or harmful.</p>
-  <p>Lecky’s paraphrase is fair. His “however natural” matches Kant’s concession that the literal sense may be the more natural one.</p>
+  <p>Lecky’s paraphrase is fair. His “however natural” goes a little beyond Kant, who concedes only that the moral reading may be forced.</p>
 ---
 <section id="auslegung" class="passage">
 <h2>Interpreting revelation by morality (Third Part, § VI)</h2>

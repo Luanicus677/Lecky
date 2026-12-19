@@ -7,7 +7,7 @@ back_link:
   url: index.html
   text: Sources
 meta_rows:
-  - ["Work", "<em>Avis important aux réfugiez sur leur prochain retour en France</em>, an anonymous pamphlet written as from a Catholic to the Huguenot refugees; it is printed among the works of <a href=\"https://en.wikipedia.org/wiki/Pierre_Bayle\">Pierre Bayle</a> (its authorship is not discussed here). Lecky cites it as “<em>Avis aux Réfugiez sur leur prochain Retour en France</em>, p. 43” (<a href=\"../rationalism/vol2-ch5.html#fn32\">vol. II, ch. V, note 32</a>), and elsewhere as “ed. 1692”."]
+  - ["Work", "<em>Avis important aux réfugiez sur leur prochain retour en France</em>, an anonymous pamphlet written as from a Catholic to the Huguenot refugees; it is printed among the works of <a href=\"https://en.wikipedia.org/wiki/Pierre_Bayle\">Pierre Bayle</a> (its authorship is not discussed here). Lecky cites it as “<em>Avis aux Refugiez sur leur prochain Retour en France</em>, p. 43” (<a href=\"../rationalism/vol2-ch5.html#fn32\">vol. II, ch. V, note 32</a>), and elsewhere as “ed. 1692”."]
   - ["Edition used", "<em>Œuvres diverses de M. Pierre Bayle</em>, tome II (1737, per the archive.org record), <a href=\"https://archive.org/details/BayleOeuvDiv1737t2\">BayleOeuvDiv1737t2</a>: “Avis au refugié”, p. 568, right-hand column = <a href=\"https://archive.org/details/BayleOeuvDiv1737t2/page/n595/mode/2up\">n595</a>. Not Lecky’s 1692 edition, so his p. 43 cannot be checked; the passage is our identification from his summary."]
   - ["Cited in", "<a href=\"../rationalism/vol2-ch5.html#fn32\">Rationalism, vol. II, ch. V, note 32</a>; <a href=\"../rationalism/vol2-ch5.html#fn4\">note 4</a> (<em>Mars Gallicus</em>) and <a href=\"../rationalism/vol2-ch5.html#fn106\">note 106</a> (the contract between kings and subjects), below."]
   - ["Status", "Read on the page image."]
@@ -35,7 +35,7 @@ abstract: |
 
 <section id="mars-gallicus" class="passage">
 <h2>The bishopric for <em>Mars Gallicus</em> (p. 571)</h2>
-<p class="passage-source">French: “Avis aux refugiez”, tome II, p. 571, left-hand column = <a href="https://archive.org/details/BayleOeuvDiv1737t2/page/n598/mode/2up">n598</a>. Lecky (vol. II, ch. V, note 4, “Avis aux Réfugiez, p. 56 (ed. 1692)”) says that <em>Mars Gallicus</em>, written by Jansenius against alliances with heretics, won him the bishopric of Ypres. Our identification. <span class="cited-passage">Highlighted</span>: what Lecky reports.</p>
+<p class="passage-source">French: “Avis aux refugiez”, tome II, p. 571, left-hand column = <a href="https://archive.org/details/BayleOeuvDiv1737t2/page/n598/mode/2up">n598</a>. Lecky (vol. II, ch. V, note 4, “Avis aux Refugiez, p. 56 (ed. 1692)”) says that <em>Mars Gallicus</em>, written by Jansenius against alliances with heretics, won him the bishopric of Ypres. Our identification. <span class="cited-passage">Highlighted</span>: what Lecky reports.</p>
 <figure class="facsimile">
 <img src="../assets/img/ref/avis-refugiez-mars-gallicus.jpg" alt="Page 571 of Bayle’s Œuvres diverses, tome II: Philip IV gave a good bishopric to the author of Mars Gallicus" loading="lazy">
 <figcaption><em>Œuvres diverses</em>, tome II (1737), p. 571. <span class="credit">Scan: Internet Archive · public domain</span></figcaption>
@@ -54,7 +54,7 @@ abstract: |
 
 <section id="contrat" class="passage">
 <h2>“Par voie de contract” (p. 572)</h2>
-<p class="passage-source">French: “Avis aux refugiez”, second point, “Ecrits séditieux”, tome II, p. 572, left-hand column = <a href="https://archive.org/details/BayleOeuvDiv1737t2/page/n599/mode/2up">n599</a>. Lecky (vol. II, ch. V, note 106, “Avis aux Réfugiez, pp. 64, 65 (ed. 1692)”) translates the italic sentence: the Protestant writings always tended to say that “kings and subjects were reciprocally bound by contract to the performance of certain things in such a manner that if the sovereign failed to perform his promise the subjects were freed from their oath of allegiance, and might engage themselves to new masters.” Our identification. <span class="cited-passage">Highlighted</span>: what Lecky translates.</p>
+<p class="passage-source">French: “Avis aux refugiez”, second point, “Ecrits séditieux”, tome II, p. 572, left-hand column = <a href="https://archive.org/details/BayleOeuvDiv1737t2/page/n599/mode/2up">n599</a>. Lecky (vol. II, ch. V, note 106, “Avis aux Refugiez, pp. 64, 65 (ed. 1692)”) translates the italic sentence: the Protestant writings always tended to say that “kings and subjects were reciprocally bound by contract to the performance of certain things in such a manner that if the sovereign failed to perform his promise the subjects were freed from their oath of allegiance, and might engage themselves to new masters.” Our identification. <span class="cited-passage">Highlighted</span>: what Lecky translates.</p>
 <figure class="facsimile">
 <img src="../assets/img/ref/avis-refugiez-contrat.jpg" alt="Page 572 of Bayle’s Œuvres diverses, tome II: the Avis aux réfugiés on the contract between sovereigns and subjects" loading="lazy">
 <figcaption><em>Œuvres diverses</em>, tome II (1737), p. 572. <span class="credit">Scan: Internet Archive · public domain</span></figcaption>

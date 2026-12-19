@@ -58,58 +58,58 @@
  {
   "slug": "bayle-nouvelles-lettres-critiques",
   "added": "2026-12-16",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-19",
+  "note": "fixed: 'Bayle argues' → passage set in inverted commas; 'second series' wording"
  },
  {
   "slug": "avis-aux-refugiez",
   "added": "2026-12-16",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-19",
+  "note": "fixed: crop re-cut at column gutter; 'Réfugiez'→'Refugiez' as Lecky prints (ch. V notes 4, 32, 106, checked)"
  },
  {
   "slug": "voltaire-dictionnaire-philosophique-superstition",
   "added": "2026-12-15",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-19",
+  "note": "fixed: removed unverified life dates"
  },
  {
   "slug": "stael-de-lallemagne",
   "added": "2026-12-15",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-19",
+  "note": "OK"
  },
  {
   "slug": "romilly-memoirs",
   "added": "2026-12-15",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-19",
+  "note": "fixed: removed unverified 'law reformer'"
  },
  {
   "slug": "natalis-alexander-historia-ecclesiastica",
   "added": "2026-12-15",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-19",
+  "note": "fixed: crop widened (line ends clipped)"
  },
  {
   "slug": "kant-religion-within-limits-of-reason",
   "added": "2026-12-15",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-19",
+  "note": "fixed: abstract overstated Kant's concession"
  },
  {
   "slug": "herder-outlines-philosophy-history-man",
   "added": "2026-12-15",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-19",
+  "note": "OK"
  },
  {
   "slug": "grattan-speeches",
