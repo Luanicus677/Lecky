@@ -933,3 +933,23 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - audit: 24 done, 324 to do, 348 pages
 - ALL: 760/850 linked; 25 unlinked notes cite a work
 - Questions for the owner: none.
+
+## 2026-12-20 02:43–02:50 UTC (scheduled run: daily audit)
+- No new owner uploads (Montfaucon was dealt with on 1 Dec). Audited 8 pages: malthus-essay-on-population,
+  chevalier-cours-economie-politique-monnaie, julian-edict-on-teachers, libanius-pro-templis,
+  gregory-nazianzen-invectives-against-julian, laing-tour-in-sweden, casaubon-of-credulity-and-incredulity, muller-manuel-darcheologie.
+- Scan links: all 17 correct (page numbers checked on the images). Footnote anchors: all correct.
+- Index count: julian-edict-on-teachers has 2 passages, index said 1: fixed.
+- Crops redone: libanius pp. 77–78 (first and last quoted lines were half cut; re-cut from n93/n94); half-cut stray lines
+  trimmed on julian p. 69 and p. 70 and gregory p. 30.
+- Unsupported or overstated facts: casaubon "son of Isaac Casaubon, as Lecky says" (Lecky says only "son of the great Greek
+  scholar"; Isaac now rests on Wikipedia, fetched today); libanius "the Greek-Latin edition of 1627" → Lecky's own words
+  "Libanii Opera (ed. 1627)".
+- Finding about Lecky: he calls Meric Casaubon "the learned Dean of Canterbury" (checked on his page, vol. I n158); Wikipedia
+  says Casaubon held a prebendal stall at Canterbury, not the deanery. Noted on the Casaubon page's Author row only.
+- Lecky's references re-checked: Müller "vol. i. pp. 251-2" and Chevalier "sec. v. c. 1" match the pages used.
+- API spend: $0. Muse: $0. Linkcheck: 0 broken links.
+- audit: 32 done, 316 to do, 348 pages
+- ALL: 760/850 linked; 25 unlinked notes cite a work
+- Questions for the owner: should "Dean of Canterbury" (Casaubon was a prebendary) also go on lecky-and-his-sources.md
+  under "Dates, figures and names"? It is a small slip, so it was left on the source page only.

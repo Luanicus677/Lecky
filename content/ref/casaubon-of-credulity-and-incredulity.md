@@ -7,7 +7,7 @@ back_link:
   url: index.html
   text: Sources
 meta_rows:
-  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Meric_Casaubon\">Meric Casaubon</a>, son of the scholar Isaac Casaubon, as Lecky says."]
+  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Meric_Casaubon\">Meric Casaubon</a>, son of the scholar Isaac Casaubon (Lecky: “son of the great Greek scholar”). Lecky calls him “the learned Dean of Canterbury” (so printed); according to Wikipedia he held a prebendal stall at Canterbury Cathedral (1628–1671), not the deanery."]
   - ["Edition used", "<em>Of Credulity and Incredulity, in Things Natural, Civil, and Divine</em>, London: printed for T. Garthwait, 1668 (title page, from the OCR). Internet Archive <a href=\"https://archive.org/details/ofcredulityincre00casa\">ofcredulityincre00casa</a> (Duke University Libraries): p. 29 = <a href=\"https://archive.org/details/ofcredulityincre00casa/page/n48/mode/2up\">n48</a>. Lecky names only the work."]
   - ["Cited in", "<a href=\"../rationalism/vol1-ch1.html#fn126\">Rationalism, ch. I, note 126</a> (“On Credulity and Incredulity. This Casaubon was son of the great Greek scholar”)."]
   - ["Status", "P. 29 read on the page image and transcribed. Lecky cites the work as a whole; this passage is our identification of a representative statement."]

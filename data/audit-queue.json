@@ -170,58 +170,58 @@
  {
   "slug": "malthus-essay-on-population",
   "added": "2026-12-12",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-20",
+  "note": "OK"
  },
  {
   "slug": "chevalier-cours-economie-politique-monnaie",
   "added": "2026-12-12",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-20",
+  "note": "OK"
  },
  {
   "slug": "julian-edict-on-teachers",
   "added": "2026-12-11",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-20",
+  "note": "fixed: index count 1->2 passages; crops p69/p70 trimmed"
  },
  {
   "slug": "libanius-pro-templis",
   "added": "2026-12-10",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-20",
+  "note": "fixed: crop pp77-78 redone (cut lines); '1627 Greek-Latin' -> Lecky's own words"
  },
  {
   "slug": "gregory-nazianzen-invectives-against-julian",
   "added": "2026-12-10",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-20",
+  "note": "fixed: crop p30 trimmed"
  },
  {
   "slug": "laing-tour-in-sweden",
   "added": "2026-12-09",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-20",
+  "note": "OK"
  },
  {
   "slug": "casaubon-of-credulity-and-incredulity",
   "added": "2026-12-07",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-20",
+  "note": "fixed: 'as Lecky says' overstated; Lecky's 'Dean of Canterbury' noted (prebendary per Wikipedia)"
  },
  {
   "slug": "muller-manuel-darcheologie",
   "added": "2026-12-06",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-20",
+  "note": "OK"
  },
  {
   "slug": "grote-history-of-greece",
