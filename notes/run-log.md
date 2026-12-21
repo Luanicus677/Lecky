@@ -953,3 +953,22 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 760/850 linked; 25 unlinked notes cite a work
 - Questions for the owner: should "Dean of Canterbury" (Casaubon was a prebendary) also go on lecky-and-his-sources.md
   under "Dates, figures and names"? It is a small slip, so it was left on the source page only.
+
+## 2026-12-21 02:44 UTC (scheduled run: daily audit)
+- No new owner uploads. Audited 8 pages: grote-history-of-greece, whately-bacons-essays-annotations,
+  webster-displaying-supposed-witchcraft, vitruvius-de-architectura, pitra-spicilegium-solesmense-melito-clavis, grotius-epistolae,
+  chartario-praxis-interrogandorum-reorum, carpenter-principles-of-human-physiology.
+- Scan links: all 11 correct (page numbers or headings checked on the images). Index counts and footnote anchors: all correct.
+- Facts: all supported. Whately "Archbishop of Dublin" (title page); Webster's dates, "cleric and physician" and the 1677 date
+  (Wikipedia, fetched today, and the archive.org record); Grotius's dates and the Grote first edition (archive.org records).
+- Crops: sliced fragments of neighbouring lines trimmed on grote p. 123, webster p. 127 and p. 171, chartario p. 201,
+  carpenter p. 808. Faint descenders remain at the top of webster p. 171 and carpenter p. 808 where the scanned lines are
+  skewed; cutting lower would clip quoted words.
+- Transcriptions: at least four lines of each page compared with the image; no errors found.
+- Finding re-checked on Lecky's page: "Praxis Interrogandarum Rerum (Romæ, 1618), p. 201" (vol. II, n298), as recorded on
+  as-printed.md.
+- API spend: $0. Muse: $0. Linkcheck: 0 broken links.
+- audit: 40 done, 308 to do, 348 pages
+- ALL: 760/850 linked; 25 unlinked notes cite a work
+- Questions for the owner: still open from 20 Dec: should Lecky's "Dean of Canterbury" (Casaubon was a prebendary) also go
+  on lecky-and-his-sources.md?
