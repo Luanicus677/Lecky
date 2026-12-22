@@ -972,3 +972,22 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 760/850 linked; 25 unlinked notes cite a work
 - Questions for the owner: still open from 20 Dec: should Lecky's "Dean of Canterbury" (Casaubon was a prebendary) also go
   on lecky-and-his-sources.md?
+
+## 2026-12-22 02:44 UTC (scheduled run: daily audit)
+- No new owner uploads. Audited 8 pages: schmidt-mysticisme-allemand, saintes-histoire-du-rationalisme,
+  malebranche-recherche-de-la-verite, lavigerie-ecole-chretienne-dedesse, ennemoser-history-of-magic, edwards-original-sin,
+  biographie-universelle, ammianus-marcellinus-roman-history.
+- Scan links: all 14 correct (page numbers or running heads checked on the images). Index counts and footnote anchors: correct.
+- Facts: these pages already label their imprints "per the archive.org record"; the records were re-fetched and agree
+  (Lavigerie 1850, Ennemoser/Howitt, Bohn 1854). Schmidt: "Paris" was not in the record; the OCR of the title page has it
+  ("Paris, Typographie de Firmin Didot frères", an extract from tome II of the Académie's Mémoires), so the row now cites that.
+- Crops: Biographie universelle Pomponace (a, b) and Glanvill showed cut-off words from the neighbouring column; cropped at the
+  column gutter. Thin slivers of adjacent lines at the top or bottom of several crops (Malebranche, Edwards, Ennemoser,
+  Biographie, Ammianus) were left: cosmetic, no transcribed words affected.
+- Transcriptions: compared on every page; no errors found.
+- Finding re-checked on Lecky's page: "David de Dianant" (vol. I, n404), as the Schmidt page says.
+- API spend: $0. Muse: $0. Linkcheck: 0 broken links.
+- audit: 48 done, 300 to do, 348 pages
+- ALL: 760/850 linked; 25 unlinked notes cite a work
+- Questions for the owner: still open from 20 Dec: should Lecky's "Dean of Canterbury" (Casaubon was a prebendary) also go
+  on lecky-and-his-sources.md?
