@@ -945,7 +945,7 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - Unsupported or overstated facts: casaubon "son of Isaac Casaubon, as Lecky says" (Lecky says only "son of the great Greek
   scholar"; Isaac now rests on Wikipedia, fetched today); libanius "the Greek-Latin edition of 1627" → Lecky's own words
   "Libanii Opera (ed. 1627)".
-- Finding about Lecky: he calls Meric Casaubon "the learned Dean of Canterbury" (checked on his page, vol. I n158); Wikipedia
+- Finding about Lecky: he calls Meric Casaubon "the learned Dean of Canterbury" (checked on his page, vol. I scan image n158); Wikipedia
   says Casaubon held a prebendal stall at Canterbury, not the deanery. Noted on the Casaubon page's Author row only.
 - Lecky's references re-checked: Müller "vol. i. pp. 251-2" and Chevalier "sec. v. c. 1" match the pages used.
 - API spend: $0. Muse: $0. Linkcheck: 0 broken links.
@@ -965,7 +965,7 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
   carpenter p. 808. Faint descenders remain at the top of webster p. 171 and carpenter p. 808 where the scanned lines are
   skewed; cutting lower would clip quoted words.
 - Transcriptions: at least four lines of each page compared with the image; no errors found.
-- Finding re-checked on Lecky's page: "Praxis Interrogandarum Rerum (Romæ, 1618), p. 201" (vol. II, n298), as recorded on
+- Finding re-checked on Lecky's page: "Praxis Interrogandarum Rerum (Romæ, 1618), p. 201" (vol. II, scan image n298), as recorded on
   as-printed.md.
 - API spend: $0. Muse: $0. Linkcheck: 0 broken links.
 - audit: 40 done, 308 to do, 348 pages
@@ -985,9 +985,36 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
   column gutter. Thin slivers of adjacent lines at the top or bottom of several crops (Malebranche, Edwards, Ennemoser,
   Biographie, Ammianus) were left: cosmetic, no transcribed words affected.
 - Transcriptions: compared on every page; no errors found.
-- Finding re-checked on Lecky's page: "David de Dianant" (vol. I, n404), as the Schmidt page says.
+- Finding re-checked on Lecky's page: "David de Dianant" (vol. I, scan image n404), as the Schmidt page says.
 - API spend: $0. Muse: $0. Linkcheck: 0 broken links.
 - audit: 48 done, 300 to do, 348 pages
 - ALL: 760/850 linked; 25 unlinked notes cite a work
 - Questions for the owner: still open from 20 Dec: should Lecky's "Dean of Canterbury" (Casaubon was a prebendary) also go
   on lecky-and-his-sources.md?
+
+## 2026-12-23 02:44–02:50 UTC (scheduled run: daily audit)
+- No new owner uploads. Audited 8 pages: whewell-history-of-scientific-ideas, warburton-divine-legation,
+  wade-middle-and-working-classes, stafford-compendious-examination, sale-koran-preliminary-discourse,
+  sabatier-legislation-femmes-publiques, renan-cantique-des-cantiques, perin-richesse-societes-chretiennes.
+- Method: this time each page was read whole and its claims compared with the OCR around the passage and with Lecky's full
+  note, not only the front matter and sample lines. That is what turned up the three text errors below.
+- Finding corrected: stafford gave the "general dearth" speech to the Capper and said the automatic hunt was wrong to name the
+  Merchant. The hunt was right: "Marchaunt. So be the most parte of all the townes …" opens the speech at the foot of p. 246
+  (image n251), and the p. 247 margin has "Complaynt of townes by marchauntmen". Corrected in the description, status and abstract;
+  no other page repeated it.
+- Claims about Lecky corrected: sabatier said Lecky gives no page; vol. II ch. VI note 67 gives pp. 103 and 105–106 (p. 103
+  re-read on his page), and they match this printing.
+- Translation corrected (sabatier): "la baillive" is the woman who ran the house ("l'abbesse ou baillive", art. III, p. 101, OCR),
+  not "the bailiff"; "reine galante" is not "gallant queen".
+- Abstract corrected (wade): the statute fixed wages at those of the 20th year of the reign, not "of five years before".
+- Transcription: stafford "knives" → "kniues".
+- Crops: warburton, wade (now runs further down the transcribed passage) and renan p. 146 re-cut from the page images; sliced lines
+  trimmed on stafford, sale, sabatier p. 18 and p. 106.
+- Scan links: all 15 correct. Index counts and footnote anchors: correct. Imprints agree with the archive.org records.
+- Log corrected: in the 20, 21 and 22 Dec entries three scan-image numbers could be read as footnote numbers; now labelled.
+- API spend: $0. Muse: $0. Linkcheck: 0 broken links.
+- audit: 56 done, 292 to do, 348 pages
+- ALL: 760/850 linked; 25 unlinked notes cite a work
+- Questions for the owner: (1) the 48 pages audited on 19–22 Dec had a lighter check (sample lines, front matter, links). Should
+  they go back to the end of the queue for a full read? (2) Still open from 20 Dec: should Lecky's "Dean of Canterbury"
+  (Casaubon was a prebendary) also go on lecky-and-his-sources.md?

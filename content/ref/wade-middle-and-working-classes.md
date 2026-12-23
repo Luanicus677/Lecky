@@ -12,7 +12,7 @@ meta_rows:
   - ["Cited in", "Rationalism, vol. II, ch. VI, <a href=\"../rationalism/vol2-ch6.html#fn87\">note 87</a>."]
   - ["Status", "Pp. 15–16 read on the page images and transcribed. Located by an automatic hunt (Claude API)."]
 abstract: |
-  <p>Lecky says that after the black death the wages of the working classes “rose to an unexampled height, which the legislators vainly tried to repress by fixing the maximum of wages by law”. Wade tells the story in a paragraph: the pestilence of 1349 “swept from its surface nearly one-half the inhabitants”; afterwards “labour became extremely dear, and labourers demanded unusual wages”; a proclamation to fix the price of labour was ignored, so the Statute of Labourers enforced it “by fines and corporal punishment”, ordering workers to take the wages of five years before.</p>
+  <p>Lecky says that after the black death the wages of the working classes “rose to an unexampled height, which the legislators vainly tried to repress by fixing the maximum of wages by law”. Wade tells the story in a paragraph: the pestilence of 1349 “swept from its surface nearly one-half the inhabitants”; afterwards “labour became extremely dear, and labourers demanded unusual wages”; a proclamation to fix the price of labour was ignored, so the Statute of Labourers enforced it “by fines and corporal punishment”, ordering workers to be content with the wages they had received in the 20th year of the king’s reign.</p>
   <p>The next page links the wage laws to Lecky’s real subject, sumptuary laws: the statute of 1363 regulated “the diet and apparel of labourers”, down to cloth costing no more than twelvepence a yard.</p>
 ---
 <section id="pestilence-1349" class="passage">
