@@ -1018,3 +1018,26 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - Questions for the owner: (1) the 48 pages audited on 19–22 Dec had a lighter check (sample lines, front matter, links). Should
   they go back to the end of the queue for a full read? (2) Still open from 20 Dec: should Lecky's "Dean of Canterbury"
   (Casaubon was a prebendary) also go on lecky-and-his-sources.md?
+
+## 2026-12-24 02:44–02:50 UTC (scheduled run: daily audit)
+- No new owner uploads. Audited 8 pages, each read whole against Lecky's text and the scan: parnell-penal-laws,
+  ouin-lacroix-corporations-rouen, milton-comus, leroy-etudes-sur-les-mysteres, jerome-vita-hilarionis,
+  janet-materialisme-contemporain, jacob-recueil-de-farces, glanvill-vanity-of-dogmatizing. Milton and Janet needed nothing.
+- Claims about Lecky corrected:
+  - jerome: said Lecky took the miracle "from Beugnot" (he cites Jerome's Life and only adds that Beugnot relates it) and that
+    Jerome has "every element" of his version. In Lecky the horses are sprinkled as the signal is given; in Jerome, before it.
+  - ouin-lacroix: said Lecky's text gives all the page's dates; he does not use chocolate 1650 or coffee 1655.
+  - leroy: quoted Lecky as "having assumed the dress …"; he wrote "assumed the dress …" (re-read on his page, vol. II image n349).
+- Wrong page number: jacob, the preface begins on p. 213 (unnumbered; the next page is 214), not p. 211. The link was right.
+- Edition detail: parnell, the scan is the second part of the Pamphleteer reprint ("Continued from No. XXXIX"), not "paginated 434 ff.".
+- Transcription: glanvill p. 99 "Realities" → "Realties" (as printed). jerome: the sentence broken off at the end of col. 37 is
+  completed from the first lines of col. 38 (same image), which hold the call for the magician's punishment and the conversions.
+- Crops: leroy p. 5 and glanvill p. 99 re-cut to show all the transcribed lines; edges trimmed on leroy p. 6, ouin-lacroix, jerome.
+- Scan links: all 13 correct. Index counts and footnote anchors: correct.
+- New tool: `python3 tools/audit_quotes.py SLUG...` lists quotations in a page's front matter found neither in Lecky, nor in the
+  page's transcription, nor in the OCR (translations are false alarms). It caught the Leroy misquotation. Use it in step 3b/3e.
+- API spend: $0. Muse: $0. Linkcheck: 0 broken links.
+- audit: 64 done, 284 to do, 348 pages
+- ALL: 760/850 linked; 25 unlinked notes cite a work
+- Questions for the owner (both still open): (1) put the 48 pages audited lightly on 19–22 Dec back in the queue for a full read?
+  (2) should Lecky's "Dean of Canterbury" (Casaubon was a prebendary) also go on lecky-and-his-sources.md?

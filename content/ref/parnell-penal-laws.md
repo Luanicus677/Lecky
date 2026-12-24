@@ -8,7 +8,7 @@ back_link:
   text: Sources
 meta_rows:
   - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Henry_Parnell,_1st_Baron_Congleton\">Sir Henry Parnell</a>."]
-  - ["Edition used", "<em>A History of the Penal Laws against the Irish Catholics, from the Treaty of Limerick to the Union</em> (London, 1822, per the archive.org record; the scan is a reprint paginated 434 ff., with the pamphlet’s own pages in brackets): Internet Archive <a href=\"https://archive.org/details/historyofpenalla00parnuoft\">historyofpenalla00parnuoft</a>; p. 450 [46] = <a href=\"https://archive.org/details/historyofpenalla00parnuoft/page/n23/mode/2up\">n23</a>. Lecky cites the book generally (“For their details see Parnell, <em>Penal Laws</em>”)."]
+  - ["Edition used", "<em>A History of the Penal Laws against the Irish Catholics, from the Treaty of Limerick to the Union</em> (London, 1822, per the archive.org record; the scan is the second part of a reprint made for <em>The Pamphleteer</em>, “Continued from No. XXXIX”, title page read in the OCR, with the pamphlet’s own pages in brackets): Internet Archive <a href=\"https://archive.org/details/historyofpenalla00parnuoft\">historyofpenalla00parnuoft</a>; p. 450 [46] = <a href=\"https://archive.org/details/historyofpenalla00parnuoft/page/n23/mode/2up\">n23</a>. Lecky cites the book generally (“For their details see Parnell, <em>Penal Laws</em>”)."]
   - ["Cited in", "Rationalism, vol. II, ch. IV, <a href=\"../rationalism/vol2-ch4.html#fn2\">note 2</a>."]
   - ["Status", "P. 450 read on the page image and transcribed; p. 434 also read. The passage is our choice of a summary, not a page Lecky names. Located by an automatic hunt (Claude API)."]
 abstract: |

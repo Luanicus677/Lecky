@@ -12,7 +12,7 @@ meta_rows:
   - ["Cited in", "Rationalism, vol. II, ch. VI, <a href=\"../rationalism/vol2-ch6.html#fn165\">note 165</a>."]
   - ["Status", "Read on the page image and transcribed. The automatic hunt’s guess that the author was Paul Lacroix, and its page “70”, were OCR misreadings: the page head is 76, and this is a Rouen book."]
 abstract: |
-  <p>Lecky’s “Pierre Lacroix, <em>Histoire des Anciennes Corporations</em>, p. 76” is this history of the guilds of Rouen, by Charles Ouin-Lacroix. The page, in the chapter on vinegar-makers, distillers and café-keepers, gives in three sentences what Lecky’s text says: tea reached France in 1636, chocolate in 1650, coffee in 1655; “the first coffee-room was opened in 1664, at Marseilles”; and Soliman Aga, the Turkish ambassador, “is said to have brought the fashion for coffee to Paris”.</p>
+  <p>Lecky’s “Pierre Lacroix, <em>Histoire des Anciennes Corporations</em>, p. 76” is this history of the guilds of Rouen, by Charles Ouin-Lacroix. The page, in the chapter on vinegar-makers, distillers and café-keepers, has three of the facts in Lecky’s text: tea in France in 1636; “the first coffee-room was opened in 1664, at Marseilles”; and Soliman Aga, the Turkish ambassador, who “is said to have brought the fashion for coffee to Paris”. It also dates chocolate in France to 1650 and coffee to 1655; Lecky does not use those two dates.</p>
   <p>Lecky’s date for the first coffee-house at Marseilles (1664) comes from here, not from Legrand d’Aussy, whom he says he “followed closely”: d’Aussy says only that some Marseilles merchants brought the custom home in 1644 (<a href="legrand-daussy-vie-privee-des-francois.html#liqueurs-chaudes">source page</a>).</p>
 ---
 <section id="cafe-76" class="passage">

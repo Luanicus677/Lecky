@@ -12,7 +12,7 @@ meta_rows:
   - ["Cited in", "Rationalism, vol. II, ch. VI, <a href=\"../rationalism/vol2-ch6.html#fn116\">note 116</a> (Villemain and Martonne, cited in the same note, not covered)."]
   - ["Status", "Pp. 5–6 read on the page images and transcribed; p. 4 from the OCR. Located by an automatic hunt (Claude API)."]
 abstract: |
-  <p>Lecky tells the plot of one of Hroswitha’s dramas: a hermit’s ward flees “to a house of ill fame”, and the hermit, “having assumed the dress and the manners of a soldier”, finds her there and reclaims her. Leroy retells the same play (the girl is Marie, the hermit her uncle Abraham), and calls it the “innocent boldness” of the nun’s drama: “never was a more scabrous subject more innocently put on the stage.” The hermit is brought in by the host as a man in “a military dress, his eyes covered by a large hat”; when he uncovers, Marie recognises “her virtuous guide, her uncle Abraham”, who consoles her “and finally brings her back to the fold”.</p>
+  <p>Lecky tells the plot of one of Hroswitha’s dramas: a hermit’s ward flees “to a house of ill fame”, and the hermit, who “assumed the dress and the manners of a soldier”, finds her there and reclaims her. Leroy retells the same play (the girl is Marie, the hermit her uncle Abraham), and calls it the “innocent boldness” of the nun’s drama: “never was a more scabrous subject more innocently put on the stage.” The hermit is brought in by the host as a man in “a military dress, his eyes covered by a large hat”; when he uncovers, Marie recognises “her virtuous guide, her uncle Abraham”, who consoles her “and finally brings her back to the fold”.</p>
 ---
 <section id="hroswitha" class="passage">
 <h2>Abraham and Marie (pp. 5–6)</h2>
