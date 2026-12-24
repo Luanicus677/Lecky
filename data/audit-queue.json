@@ -2,336 +2,336 @@
  {
   "slug": "stewart-dissertation",
   "added": "2026-12-17",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "fixed: linked ch. I n86 (pp. 52-54, work level); OCR fix n165 'Dissert,'→'Dissert.' (checked on Lecky)"
  },
  {
   "slug": "luther-table-talk",
   "added": "2026-12-17",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "fixed: removed unverified 'recorded by his guests'; Hazlitt attribution labelled as archive record; stale 'not linked'"
  },
  {
   "slug": "calvin-institutes-iii-23",
   "added": "2026-12-17",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "fixed: facsimile re-cropped to show whole § VII passage"
  },
  {
   "slug": "spinoza-tractatus-theologico-politicus",
   "added": "2026-12-16",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "OK"
  },
  {
   "slug": "mariana-historia-de-rebus-hispaniae",
   "added": "2026-12-16",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "fixed: crop extended (last line cut); Torquemada margin note labelled OCR"
  },
  {
   "slug": "graevius-thesaurus-de-luxu-romanorum",
   "added": "2026-12-16",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "OK"
  },
  {
   "slug": "calmeil-de-la-folie",
   "added": "2026-12-16",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "OK"
  },
  {
   "slug": "bayle-pensees-diverses-comete",
   "added": "2026-12-16",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "fixed: removed unverified 'which scandalised his age'"
  },
  {
   "slug": "bayle-nouvelles-lettres-critiques",
   "added": "2026-12-16",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "fixed: 'Bayle argues' → passage set in inverted commas; 'second series' wording"
  },
  {
   "slug": "avis-aux-refugiez",
   "added": "2026-12-16",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "fixed: crop re-cut at column gutter; 'Réfugiez'→'Refugiez' as Lecky prints (ch. V notes 4, 32, 106, checked)"
  },
  {
   "slug": "voltaire-dictionnaire-philosophique-superstition",
   "added": "2026-12-15",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "fixed: removed unverified life dates"
  },
  {
   "slug": "stael-de-lallemagne",
   "added": "2026-12-15",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "OK"
  },
  {
   "slug": "romilly-memoirs",
   "added": "2026-12-15",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "fixed: removed unverified 'law reformer'"
  },
  {
   "slug": "natalis-alexander-historia-ecclesiastica",
   "added": "2026-12-15",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "fixed: crop widened (line ends clipped)"
  },
  {
   "slug": "kant-religion-within-limits-of-reason",
   "added": "2026-12-15",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "fixed: abstract overstated Kant's concession"
  },
  {
   "slug": "herder-outlines-philosophy-history-man",
   "added": "2026-12-15",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "OK"
  },
  {
   "slug": "grattan-speeches",
   "added": "2026-12-15",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "fixed: crop trimmed (half-cut last line)"
  },
  {
   "slug": "fitzpatrick-life-of-doyle",
   "added": "2026-12-15",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "OK"
  },
  {
   "slug": "codex-justinianus-ix-18",
   "added": "2026-12-15",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "OK"
  },
  {
   "slug": "cebes-tablet",
   "added": "2026-12-15",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "OK"
  },
  {
   "slug": "bossuet-instruction-version-trevoux",
   "added": "2026-12-15",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "OK"
  },
  {
   "slug": "warden-consular-establishments",
   "added": "2026-12-14",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "OK"
  },
  {
   "slug": "rohrbacher-histoire-eglise-catholique",
   "added": "2026-12-14",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "fixed: crop trimmed (half-cut last line)"
  },
  {
   "slug": "monteil-histoire-des-francais",
   "added": "2026-12-13",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-19",
   "note": "OK (Lecky's 'tenth century' re-checked on his page)"
  },
  {
   "slug": "malthus-essay-on-population",
   "added": "2026-12-12",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-20",
   "note": "OK"
  },
  {
   "slug": "chevalier-cours-economie-politique-monnaie",
   "added": "2026-12-12",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-20",
   "note": "OK"
  },
  {
   "slug": "julian-edict-on-teachers",
   "added": "2026-12-11",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-20",
   "note": "fixed: index count 1->2 passages; crops p69/p70 trimmed"
  },
  {
   "slug": "libanius-pro-templis",
   "added": "2026-12-10",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-20",
   "note": "fixed: crop pp77-78 redone (cut lines); '1627 Greek-Latin' -> Lecky's own words"
  },
  {
   "slug": "gregory-nazianzen-invectives-against-julian",
   "added": "2026-12-10",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-20",
   "note": "fixed: crop p30 trimmed"
  },
  {
   "slug": "laing-tour-in-sweden",
   "added": "2026-12-09",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-20",
   "note": "OK"
  },
  {
   "slug": "casaubon-of-credulity-and-incredulity",
   "added": "2026-12-07",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-20",
   "note": "fixed: 'as Lecky says' overstated; Lecky's 'Dean of Canterbury' noted (prebendary per Wikipedia)"
  },
  {
   "slug": "muller-manuel-darcheologie",
   "added": "2026-12-06",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-20",
   "note": "OK"
  },
  {
   "slug": "grote-history-of-greece",
   "added": "2026-12-06",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-21",
   "note": "fixed: crop trimmed (cut line)"
  },
  {
   "slug": "whately-bacons-essays-annotations",
   "added": "2026-12-05",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-21",
   "note": "OK"
  },
  {
   "slug": "webster-displaying-supposed-witchcraft",
   "added": "2026-12-05",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-21",
   "note": "fixed: crops p127/p171 trimmed"
  },
  {
   "slug": "vitruvius-de-architectura",
   "added": "2026-12-05",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-21",
   "note": "OK"
  },
  {
   "slug": "pitra-spicilegium-solesmense-melito-clavis",
   "added": "2026-12-05",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-21",
   "note": "OK"
  },
  {
   "slug": "grotius-epistolae",
   "added": "2026-12-05",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-21",
   "note": "OK"
  },
  {
   "slug": "chartario-praxis-interrogandorum-reorum",
   "added": "2026-12-05",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-21",
   "note": "fixed: crop trimmed; 'Rerum' re-checked on Lecky's page"
  },
  {
   "slug": "carpenter-principles-of-human-physiology",
   "added": "2026-12-05",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-21",
   "note": "fixed: crop trimmed"
  },
  {
   "slug": "schmidt-mysticisme-allemand",
   "added": "2026-12-04",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-22",
   "note": "fixed: Paris/printer now sourced to title-page OCR; 'Dianant' re-checked"
  },
  {
   "slug": "saintes-histoire-du-rationalisme",
   "added": "2026-12-04",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-22",
   "note": "OK"
  },
  {
   "slug": "malebranche-recherche-de-la-verite",
   "added": "2026-12-04",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-22",
   "note": "OK"
  },
  {
   "slug": "lavigerie-ecole-chretienne-dedesse",
   "added": "2026-12-04",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-22",
   "note": "OK"
  },
  {
   "slug": "ennemoser-history-of-magic",
   "added": "2026-12-04",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-22",
   "note": "OK"
  },
  {
   "slug": "edwards-original-sin",
   "added": "2026-12-04",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-22",
   "note": "OK"
  },
  {
   "slug": "biographie-universelle",
   "added": "2026-12-04",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-22",
   "note": "fixed: neighbour-column fragments cropped off Pomponace a/b and Glanvill"
  },
  {
   "slug": "ammianus-marcellinus-roman-history",
   "added": "2026-12-04",
-  "status": "done",
+  "status": "recheck",
   "date": "2026-12-22",
   "note": "OK"
  },

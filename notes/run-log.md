@@ -1041,3 +1041,7 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 760/850 linked; 25 unlinked notes cite a work
 - Questions for the owner (both still open): (1) put the 48 pages audited lightly on 19–22 Dec back in the queue for a full read?
   (2) should Lecky's "Dean of Canterbury" (Casaubon was a prebendary) also go on lecky-and-his-sources.md?
+
+## 2026-12-24 (attended: owner's decision)
+- The 48 pages audited lightly on 19–22 Dec are back in the queue as "recheck": `audit_queue.py next` lists them after all "todo"
+  pages. CLAUDE.md now tells the runs to read each page whole. Question (1) of 24 Dec is closed; the "Dean of Canterbury" one is open.

@@ -7,7 +7,8 @@ Usage:
   python3 tools/audit_queue.py done SLUG "note"  # mark a page audited, with a one-line result
   python3 tools/audit_queue.py summary           # counts and the last few results
 
-Each entry: {"slug", "added" (date of the git commit that created the page), "status": "todo"|"done", "date", "note"}.
+Each entry: {"slug", "added" (date of the git commit that created the page), "status": "todo"|"done"|"recheck", "date", "note"}.
+"recheck" = audited lightly before, wants a full read; `next` lists these only after every "todo" page.
 New pages created after init are added to the front of the queue on the next `init` or `next`.
 """
 import json, os, subprocess, sys, datetime
@@ -54,8 +55,9 @@ def main():
         save(q)
     if cmd == 'next':
         n = int(sys.argv[2]) if len(sys.argv) > 2 else 8
-        for e in [e for e in q if e['status'] == 'todo'][:n]:
-            print('%s\t(added %s)\tcontent/ref/%s.md' % (e['slug'], e['added'], e['slug']))
+        for e in [e for s in ('todo', 'recheck') for e in q if e['status'] == s][:n]:
+            print('%s\t(added %s)\tcontent/ref/%s.md%s' % (e['slug'], e['added'], e['slug'],
+                                                           '\t(full re-read)' if e['status'] == 'recheck' else ''))
     elif cmd == 'done':
         slug, note = sys.argv[2], (sys.argv[3] if len(sys.argv) > 3 else '')
         for e in q:
@@ -67,7 +69,8 @@ def main():
         save(q)
     elif cmd in ('summary', 'init'):
         done = [e for e in q if e['status'] == 'done']
-        print('audit: %d done, %d to do, %d pages' % (len(done), len(q) - len(done), len(q)))
+        again = sum(e['status'] == 'recheck' for e in q)
+        print('audit: %d done, %d to do, %d to re-read, %d pages' % (len(done), len(q) - len(done) - again, again, len(q)))
         for e in sorted(done, key=lambda e: e['date'])[-5:]:
             print('  %s %s: %s' % (e['date'], e['slug'], e['note']))
     else:
