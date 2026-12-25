@@ -1045,3 +1045,25 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 ## 2026-12-24 (attended: owner's decision)
 - The 48 pages audited lightly on 19–22 Dec are back in the queue as "recheck": `audit_queue.py next` lists them after all "todo"
   pages. CLAUDE.md now tells the runs to read each page whole. Question (1) of 24 Dec is closed; the "Dean of Canterbury" one is open.
+
+## 2026-12-25 02:44–02:50 UTC (scheduled run: daily audit)
+- No new owner uploads. Audited 8 pages, each read whole: domat-loix-civiles, de-maistre-du-pape, cosmas-topographia-christiana,
+  colomb-de-batines-bibliografia-rappresentazioni, chevalier-probable-fall-in-the-value-of-gold, bouterwek-spanish-literature,
+  baxter-certainty-world-of-spirits, anderson-origin-of-commerce.
+- Text errors:
+  - anderson: the abstract quoted "The Brotherhood of St. Thomas Becket" from p. 117; p. 117 has "stiled, of St. Thomas Becket"
+    (the longer name is elsewhere in the volume). The usury remark on p. 304 stands under A.D. 1488, not 1487. The page still said
+    vol. I ch. III note 81 "is not yet linked", though it is linked and has its own section.
+  - colomb-de-batines: p. 79 now read on the image ("dell' Uomo", "dacchè"); the French "débat" of wine and water is given under the
+    entry after no. VIII, a different piece on the same subject, which the transcription had run together with no. VIII.
+  - vol1-ch3 note 98, our bracketed translation of Cosmas: "is joined to the earth" is not in the Latin; now as on the source page.
+- Index counts: colomb-de-batines 1 → 2 passages, anderson 4 → 5.
+- Crops: colomb p. 78 (its quoted line was missing), cosmas preface p. v (ended before the quoted text did) and p. 129 re-cut;
+  edges trimmed on cosmas p. 126 and domat.
+- Scan links: all 22 correct. Lecky re-read on his pages: "id nos quod fatemur gnari, scilicet … credendum" (Cosmas collation) and
+  "600 ladies more queenly than herself" (Anderson collation): both as our tables say.
+- API spend: $0. Muse: $0. Linkcheck: 0 broken links.
+- audit: 24 done, 276 to do, 48 to re-read, 348 pages
+- ALL: 760/850 linked; 25 unlinked notes cite a work
+- Questions for the owner: still open: should Lecky's "Dean of Canterbury" (Casaubon was a prebendary) also go on
+  lecky-and-his-sources.md?

@@ -450,58 +450,58 @@
  {
   "slug": "domat-loix-civiles",
   "added": "2026-12-03",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-25",
+  "note": "OK (crop edges trimmed)"
  },
  {
   "slug": "de-maistre-du-pape",
   "added": "2026-12-03",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-25",
+  "note": "OK"
  },
  {
   "slug": "cosmas-topographia-christiana",
   "added": "2026-12-03",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-25",
+  "note": "fixed: crops pp. v, 126, 129 redone"
  },
  {
   "slug": "colomb-de-batines-bibliografia-rappresentazioni",
   "added": "2026-12-03",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-25",
+  "note": "fixed: index count; p. 79 read on image; merged entries separated; crop p. 78"
  },
  {
   "slug": "chevalier-probable-fall-in-the-value-of-gold",
   "added": "2026-12-03",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-25",
+  "note": "OK"
  },
  {
   "slug": "bouterwek-spanish-literature",
   "added": "2026-12-03",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-25",
+  "note": "OK"
  },
  {
   "slug": "baxter-certainty-world-of-spirits",
   "added": "2026-12-03",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-25",
+  "note": "OK"
  },
  {
   "slug": "anderson-origin-of-commerce",
   "added": "2026-12-03",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-25",
+  "note": "fixed: quotation not on p. 117; 1488 not 1487; stale note 81; index count"
  },
  {
   "slug": "wood-athenae-oxonienses",
