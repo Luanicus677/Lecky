@@ -1067,3 +1067,23 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 760/850 linked; 25 unlinked notes cite a work
 - Questions for the owner: still open: should Lecky's "Dean of Canterbury" (Casaubon was a prebendary) also go on
   lecky-and-his-sources.md?
+
+## 2026-12-26 02:44–02:48 UTC (scheduled run: daily audit)
+- No new owner uploads. Audited 8 pages, each read whole: wood-athenae-oxonienses, wesley-journal, toland-life-of-harrington,
+  thierry-histoire-du-tiers-etat, tertullian-de-corona, smollett-humphry-clinker, sewell-christian-politics, selden-table-talk.
+- Text errors:
+  - tertullian: the archive.org date "1800" cannot be right (the introduction, OCR, cites Oehler's edition of 1853 as recent); the
+    page now says so and names the editor, G. Currey (title page, OCR). Translation: the soldiers "were being paid off" (sounds
+    like discharge) → "were being paid their largess" (Currey's note on expungere). One quotation in the abstract now matches the text.
+  - wesley: Lecky's quotation begins at "It is true likewise", a sentence earlier than the page showed; "seperate" as printed.
+  - toland: the Wikipedia link for James Harrington went to a disambiguation page; now to the author's article.
+  - sewell: "the quotation is exact" qualified (exact words; Lecky joins two sentences and drops the italics).
+- Crops: toland (first line was cut; Cromwell's reply now included) and smollett p. 34 (first quoted words were cut) re-cut from the
+  page images; edges trimmed on wood vol. IV, thierry, selden (Church of Rome) and wesley.
+- Scan links: all 15 correct. Index counts and footnote anchors: correct. Transcriptions compared on the images.
+- Lecky re-read on his page: "spread through the land" (vol. I, scan image n163), as the Wesley collation says.
+- API spend: $0. Muse: $0. Linkcheck: 0 broken links.
+- audit: 32 done, 268 to do, 48 to re-read, 348 pages
+- ALL: 760/850 linked; 25 unlinked notes cite a work
+- Questions for the owner: still open: should Lecky's "Dean of Canterbury" (Casaubon was a prebendary) also go on
+  lecky-and-his-sources.md?
