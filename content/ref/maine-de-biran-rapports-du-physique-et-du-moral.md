@@ -13,7 +13,7 @@ meta_rows:
   - ["Status", "Read on the page images and transcribed. The passage is our identification. Located by an automatic hunt (Claude API)."]
 abstract: |
   <p>Lecky says Stahl, by holding that the soul includes the vital principle, “founded the psychology of animals, and in a great measure fused psychology and medicine”, and points to “a clear statement on this point in Maine de Biran”. Biran’s statement is about physiology, not psychology: by recognising the activity of the soul, Stahl “was led to draw sharply the line of demarcation that separates the physiological laws of living bodies from the mechanical laws of brute matter. Stahl was thus the creator of the true animal physiology, as Descartes had been the father of the true metaphysics of the soul.” The fusion is there too, in a quotation from Roussel: Stahl “overthrew the barrier which separated medicine from philosophy.”</p>
-  <p>Biran is less admiring than Lecky. Stahl, he says, “went too far in the absolute sense of Descartes”, assigning to the thinking soul everything that could not belong to the body, and Roussel’s remark “cannot be taken as praise of Stahlianism”.</p>
+  <p>Biran is less admiring than Lecky. Stahl, he says, “went too far in Descartes’s absolute sense”, assigning to the thinking soul everything that could not belong to the body, and Roussel’s remark “cannot be taken as praise of Stahlianism”.</p>
 ---
 <section id="stahl" class="passage">
 <h2>“De la doctrine de Stalh et de son influence” (pp. 44–45)</h2>

@@ -1087,3 +1087,21 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 760/850 linked; 25 unlinked notes cite a work
 - Questions for the owner: still open: should Lecky's "Dean of Canterbury" (Casaubon was a prebendary) also go on
   lecky-and-his-sources.md?
+
+## 2026-12-27 02:44–02:49 UTC (scheduled run: daily audit)
+- No new owner uploads. Audited 8 pages, each read whole: scaligerana, michelet-origines-du-droit-francais,
+  maine-de-biran-rapports-du-physique-et-du-moral, maimbourg-histoire-des-iconoclastes, littre-auguste-comte, jewel-sermons,
+  hitchcock-religion-of-geology, des-mousseaux-moeurs-et-pratiques-des-demons.
+- No wrong fact and no wrong finding about Lecky this time. Small text fixes:
+  - quotations in the abstracts that did not match this edition's own translation further down: michelet, maine-de-biran, littre (two).
+  - maimbourg: Lecky spells "Hinckmar" in the sentence quoted (re-read on his page, vol. I scan image n269).
+  - scaligerana: the heading is printed "Herætici", not "Heretici".
+  - jewel: collation table lacked Lecky's changed opening ("May it please your grace" for "it may please your grace").
+- Crops: half-cut lines trimmed on scaligerana (both), jewel, hitchcock.
+- Scan links: all 12 correct. Index counts and footnote anchors: correct. Wikipedia fetched for Hitchcock, Gougenot des Mousseaux
+  and Maimbourg: the descriptions on the pages are supported.
+- API spend: $0. Muse: $0. Linkcheck: 0 broken links.
+- audit: 40 done, 260 to do, 48 to re-read, 348 pages
+- ALL: 760/850 linked; 25 unlinked notes cite a work
+- Questions for the owner: still open: should Lecky's "Dean of Canterbury" (Casaubon was a prebendary) also go on
+  lecky-and-his-sources.md?
