@@ -1105,3 +1105,24 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 760/850 linked; 25 unlinked notes cite a work
 - Questions for the owner: still open: should Lecky's "Dean of Canterbury" (Casaubon was a prebendary) also go on
   lecky-and-his-sources.md?
+
+## 2026-12-28 02:44–02:47 UTC (scheduled run: daily audit)
+- No new owner uploads. Audited 8 pages, each read whole: collection-rare-curious-tracts-witchcraft,
+  chalmers-discourses-modern-astronomy, bacon-advancement-of-learning, augsburg-confession, platina-lives-of-the-popes,
+  locke-considerations-lowering-of-interest, gataker-nature-and-use-of-lots, brady-historical-treatise-of-cities.
+- Text errors:
+  - platina: the abstract applied "hopeful … for wit and learning" to the whole Academy; Platina says it of one man, Augustinus
+    Campanus. "Some dying under it" understated him: "a great part died of their pains" (p. 288, OCR). Editor (W. Benham) and full
+    imprint now given from the title page (OCR).
+  - bacon: "Bacon's footnote" is a footnote of the 1861 edition.
+  - gataker: the transcription said "spelling as printed" but had silently modernised most u/v and i/j; now said, and consistent.
+  - chalmers: "travailed" → "travailled" (as printed). locke: "eat up" → "Eat up".
+- Gaps closed: augsburg-confession, the translator Richard Taverner read on the title page (OCR); brady, Lecky's quotation
+  compared with the source ("bondsman" for "Bond-Man", "a year and a day" for "a Year and Day"; first read on his page).
+- Crops: locke re-cut (its last word was cut); half-cut lines trimmed on bacon, curious tracts and gataker.
+- Scan links: all 13 correct. Index counts and footnote anchors: correct.
+- API spend: $0. Muse: $0. Linkcheck: 0 broken links.
+- audit: 48 done, 252 to do, 48 to re-read, 348 pages
+- ALL: 760/850 linked; 25 unlinked notes cite a work
+- Questions for the owner: still open: should Lecky's "Dean of Canterbury" (Casaubon was a prebendary) also go on
+  lecky-and-his-sources.md?

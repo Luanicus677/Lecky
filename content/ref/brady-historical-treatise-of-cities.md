@@ -10,7 +10,7 @@ meta_rows:
   - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Robert_Brady_(writer)\">Robert Brady</a>, English academic and historical writer (MD)."]
   - ["Edition used", "<em>An Historical Treatise of Cities, and Burghs or Boroughs</em> (1690, per the archive.org record; title page not read): Internet Archive <a href=\"https://archive.org/details/bim_early-english-books-1641-1700_an-historical-treatise-o_brady-robert_1690\">bim_…_brady-robert_1690</a> (a microfilm scan); p. 18 = <a href=\"https://archive.org/details/bim_early-english-books-1641-1700_an-historical-treatise-o_brady-robert_1690/page/n29/mode/2up\">n29</a>. The year and page match Lecky’s “(1690), p. 18”."]
   - ["Cited in", "Rationalism, vol. II, ch. VI, <a href=\"../rationalism/vol2-ch6.html#fn21\">note 21</a>."]
-  - ["Status", "Read on the page image and transcribed. Lecky’s quotation was not collated word by word with his own page."]
+  - ["Status", "Read on the page image and transcribed. Lecky’s quotation follows it closely: he modernises the spelling, and has “bondsman” (checked on his page) for Brady’s “Bond-Man” and “a year and a day” for the first “a Year and Day”."]
 abstract: |
   <p>Lecky quotes Brady to show how the towns helped free the serfs, and the page bears him out. Brady guesses (“it wants not probability, though it manifestly appears not”) that the three Norman kings with doubtful titles, William Rufus, Henry I and Stephen, “being all usurpers, granted large immunities to burghs, to secure them to their party”. By Glanvil’s day, under Henry II, a bondman or servant who lived in a burgh as a burgess for “a year and day” was made free by that residence alone, and Scottish burgh law said the same, as Brady shows by quoting it in Latin.</p>
 ---

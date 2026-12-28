@@ -13,7 +13,7 @@ meta_rows:
   - ["Status", "Read on the page images and transcribed. The passage is our identification; Lecky summarises the whole tract."]
 abstract: |
   <p>Lecky’s summary is fair. Locke “perceived that interest depended upon supply and demand, and that all attempts to reduce it below the natural level were pernicious or abortive”: here, after arguing that “Interest cannot be regulated by Law”, Locke grants that there should still be a legal rate, for two reasons. Courts need a rule for debts where no contract fixed the rate; and, because London money had fallen into a few hands, “young Men, and those in want” would otherwise be exposed “to Extortion and Oppression” by “the dextrous and combining Money Jobbers”. If money could be hired like land, the market would give “the true Rate”.</p>
-  <p>The page does not by itself say the legal maximum should sit above the natural rate, which is Lecky’s last point; at the foot of p. 102 Locke says only that it should be “within such Bounds as should not on the one side quite eat up” the merchant’s and tradesman’s profit, “nor on the other hand so low, as should hinder Men” (p. 103, OCR) from lending.</p>
+  <p>The page does not by itself say the legal maximum should sit above the natural rate, which is Lecky’s last point; at the foot of p. 102 Locke says only that it should be “within such Bounds as should not on the one side quite Eat up” the merchant’s and tradesman’s profit, “nor on the other hand so low, as should hinder Men” (p. 103, OCR) from lending.</p>
 ---
 <section id="stated-rate" class="passage">
 <h2>“What then should there be no Law at all to regulate Interest?” (pp. 101–102)</h2>
