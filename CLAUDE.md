@@ -119,7 +119,8 @@ prompt is the text of notes/worker-prompt.md. Since 18 Dec 2026 (owner's decisio
 hunting footnotes, because the footnote hunt was exhausted (760/850 linked; the rest need books not online): about 45 minutes,
 the next 8 pages from `python3 tools/audit_queue.py next` (newest first; queue in data/audit-queue.json), checking scan links,
 unsupported facts, crops, transcriptions and claims about Lecky. Read each page WHOLE against Lecky's text and note and the
-scan's text around the passage (sampling lines misses real errors), and run `python3 tools/audit_quotes.py SLUG...`. The 48 pages
+scan's text around the passage (sampling lines misses real errors), and run `python3 tools/audit_quotes.py SLUG...`. `tools/audit_kit.py` (check/images/sheets/find; `recut`, `trim`)
+fetches the scans, makes contact sheets and re-cuts crops: always look at a re-cut crop. The 48 pages
 audited lightly on 19-22 Dec 2026 are marked "recheck" and come up again after the rest (owner, 24 Dec 2026); fixes committed to main; an entry in notes/run-log.md.
 If the owner adds an archive.org address under "Owner uploads" in notes/owner-pdf-list.md, the next run does footnote work for that
 book instead. When the queue is empty the run log says so and the task should be paused. Unattended runs must not create or change

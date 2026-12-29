@@ -1,6 +1,6 @@
 ---
 title: Raxo, De cometis et prodigiosis eorum portentis
-description: "Francisco Fernández Raxo, De cometis, et prodigiosis eorum portentis, libri quatuor (1578): book III opens by recalling that comets ‘always signify something portentous, horrible and mournful’, proved ‘by reasons, illustrious examples and authorities’; book IV, ch. XVII, reads the comet of his own day by the astrological houses: quarrels, war, theft, the deaths of old men, schism and heresy. Cited by Lecky in vol. I, Chapter III, note 114."
+description: "Francisco Fernández Raxo, De cometis, et prodigiosis eorum portentis, libri quatuor (1578): book III opens by recalling that comets ‘always signify something portentous, horrible and mournful’, proved ‘by reasons, by illustrious examples, and by authorities’; book IV, ch. XVII, reads the comet of his own day by the astrological houses: quarrels, war, theft, the deaths of old men, schism and heresy. Cited by Lecky in vol. I, Chapter III, note 114."
 heading: Raxo, <em>De cometis</em>
 subtitle: "A Spanish physician on what comets foretell"
 back_link:
@@ -12,8 +12,8 @@ meta_rows:
   - ["Cited in", "Rationalism, vol. I, ch. III, <a href=\"../rationalism/vol1-ch3.html#fn114\">note 114</a>."]
   - ["Status", "Both passages read on the page images and transcribed. They are our identification: Lecky cites the whole book. The book’s index (OCR) also lists the comets seen when Xerxes invaded Greece and before the Peloponnesian war, two of Lecky’s examples; those entries were not read on the images."]
 abstract: |
-  <p>Lecky calls Raxo’s book “the fullest statement of the evidence of the prophetic character of comets” he had met, and says its author was a Spanish physician. Both claims hold. Book III opens with a summary of the first two: “that comets always signify something portentous, horrible and mournful has been described above with a rapid pen, and demonstrated by reasons, illustrious examples and authorities”; and the same heading names the author “Francisco Fernandez Raxo, Aragonese physician”.</p>
-  <p>The method is astrology. In book IV Raxo reads the comet of his own day house by house: because it appeared in the seventh house, which “of its own nature signifies contentions, enmities, war and discord”, there will be discord in every province, city and household, bands of thieves, and servants running off with what they can carry; because the ninth house, that of faith and religion, was “infected”, he prays that God will punish us in some other way than by schism and heresy among Catholics.</p>
+  <p>Lecky calls Raxo’s book “the fullest statement of the evidence of the prophetic character of comets” he had met, and says its author was a Spanish physician. Both claims hold. Book III opens with a summary of the first two: “that comets always signify something portentous, horrible and mournful has been described above with a rapid pen, and demonstrated by reasons, by illustrious examples, and by authorities”; and the same heading names the author “Francisco Fernandez Raxo, Aragonese physician”.</p>
+  <p>The method is astrology. In book IV Raxo reads the comet of his own day house by house: because it appeared in the seventh house, which “of its own nature signifies contentions, oppositions, enmities, war and discords”, there will be discord in every province, city and household, bands of thieves, and servants running off with what they can carry; because the ninth house, that of faith and religion, was “infected”, he prays that God will punish us in some other way than by schism and heresy among Catholics.</p>
 ---
 <section id="liber-iii" class="passage">
 <h2>“Something portentous, horrible and mournful” (opening of book III)</h2>

@@ -7,12 +7,12 @@ back_link:
   url: index.html
   text: Sources
 meta_rows:
-  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Joseph_Strutt\">Joseph Strutt</a>, English engraver and antiquary. This edition was revised by William Hone."]
+  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Joseph_Strutt_(engraver_and_antiquary)\">Joseph Strutt</a>, English engraver and antiquary. This edition was revised by William Hone."]
   - ["Edition used", "<em>The Sports and Pastimes of the People of England</em>, “a new edition, with a copious index, by William Hone” (London: Thomas Tegg, 1845): Internet Archive <a href=\"https://archive.org/details/sportspastimesof00stru\">sportspastimesof00stru</a>; book III, ch. VII, p. 283 = <a href=\"https://archive.org/details/sportspastimesof00stru/page/n350/mode/2up\">n350</a>. Lecky cites the book only."]
   - ["Cited in", "Rationalism, vol. I, ch. III, <a href=\"../rationalism/vol1-ch3.html#fn131\">note 131</a>."]
   - ["Status", "Read on the page image and transcribed. The section is our identification: it is where Strutt mentions More’s “cok-stele”. Lecky’s remarks on Canning and Windham are not from Strutt and are not checked."]
 abstract: |
-  <p>Lecky sends the reader to Strutt “for a full view” of the cruel sports of old England, and adds that “Sir Thomas More was accustomed to boast of his skill in throwing the ‘cock stele’”. Strutt’s section on <a href="https://en.wikipedia.org/wiki/Cock_throwing">throwing at cocks</a> says something narrower: More, “describing the state of childhood, speaks of his skill in casting a cok-stele, that is, a stick or cudgel to throw at a cock.” The skill belongs to the child in More’s description of childhood, not, on Strutt’s showing, to More himself; “accustomed to boast” is Lecky’s.</p>
+  <p>Lecky sends the reader to Strutt “for a full view” of the cruel sports of old England, and adds that “Sir Thomas More was accustomed to boast of his skill in throwing the ‘cock stele’”. Strutt’s section on <a href="https://en.wikipedia.org/wiki/Cock_throwing">throwing at cocks</a> says something narrower: More, “describing the state of childhood, speaks of his skill in casting a cok-stele, that is, a stick or cudgel to throw at a cock.” Strutt’s “his” can be read as More’s own skill or as the child’s, since More is describing childhood; “accustomed to boast” is Lecky’s.</p>
   <p>The rest of the section is worse than Lecky’s summary: the game was “universally practised upon Shrove-Tuesday”, and if a bird’s legs were broken its owners “were wont to support it with sticks, in order to prolong the pleasure received from the reiteration of its torment.” By Strutt’s time the magistrates had nearly stopped it.</p>
 ---
 <section id="throwing-at-cocks" class="passage">

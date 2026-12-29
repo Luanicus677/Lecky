@@ -1126,3 +1126,24 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 760/850 linked; 25 unlinked notes cite a work
 - Questions for the owner: still open: should Lecky's "Dean of Canterbury" (Casaubon was a prebendary) also go on
   lecky-and-his-sources.md?
+
+## 2026-12-29 02:44–02:50 UTC (scheduled run: daily audit)
+- No new owner uploads. Audited 8 pages, each read whole: bodin-six-livres-de-la-republique, bertrand-magnetisme-animal-en-france,
+  taylor-ductor-dubitantium, strutt-sports-and-pastimes, raxo-de-cometis, mone-lateinische-hymnen, marangoni-sancta-sanctorum,
+  laplace-theorie-analytique-des-probabilites.
+- Errors of ours:
+  - strutt: the page and lecky-and-his-sources.md said the cock-stele skill was the child's, not More's. Strutt's "his" can be read
+    either way; both now say so. "Accustomed to boast" is still Lecky's own (re-read on his page, vol. I, scan image n361).
+  - marangoni: "canon of Rome" was unsupported; Wikipedia has a canon of Anagni and apostolic protonotary (the 1747 title page, OCR,
+    has "già Canonico"). Also corrected on marangoni-cose-gentilesche.
+  - Wikipedia link for Joseph Strutt went to a disambiguation page: corrected here and on strutt-manners-and-customs.
+- Wording: bodin and raxo, abstract quotations made to match the pages' own translations. mone: heading of no. 460 is printed "Maria".
+- Crops: bodin, taylor, mone 465 and marangoni p. 153–154 re-cut (transcribed words were cut off); mone 460, raxo and marangoni
+  p. 235 trimmed.
+- Scan links: all 21 correct (marangoni p. 154 added to the edition row). Index counts and footnote anchors: correct.
+- New tool: tools/audit_kit.py (scans, contact sheets, crops), replacing helper scripts lost when the container was replaced.
+- API spend: $0. Muse: $0. Linkcheck: 0 broken links.
+- audit: 56 done, 244 to do, 48 to re-read, 348 pages
+- ALL: 760/850 linked; 25 unlinked notes cite a work
+- Questions for the owner: still open: should Lecky's "Dean of Canterbury" (Casaubon was a prebendary) also go on
+  lecky-and-his-sources.md?
