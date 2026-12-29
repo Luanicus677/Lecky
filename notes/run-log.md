@@ -1147,3 +1147,7 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - ALL: 760/850 linked; 25 unlinked notes cite a work
 - Questions for the owner: still open: should Lecky's "Dean of Canterbury" (Casaubon was a prebendary) also go on
   lecky-and-his-sources.md?
+
+## 2026-12-29 (owner's reply)
+- "Add it": Lecky's "Dean of Canterbury" (vol. I, scan image n158, read) added to lecky-and-his-sources.md, "Dates, figures and names".
+  That question is closed; no questions are open.
