@@ -954,7 +954,7 @@ abstract: <p>The books, pamphlets, and documents Lecky cites, each on its own pa
 </li>
 <li>
 <div class="work-title"><a class="popup-ref" href="tertullian-ad-nationes.html">Tertullian, <em>Ad nationes</em></a><span class="work-status">1 passage</span></div>
-<div class="work-desc">In the arena the condemned play the gods: “we have often seen Attis castrated, and a man burnt alive who had been dressed as Hercules” (I.10, Migne PL 1). Cited in vol. II, ch. VI, note 105.</div>
+<div class="work-desc">In the arena the condemned play the gods: “We have often seen Attis … castrated, and a man who was being burnt alive had been dressed as Hercules” (I.10, Migne PL 1). Cited in vol. II, ch. VI, note 105.</div>
 </li>
 <li>
 <div class="work-title"><a class="popup-ref" href="smith-wealth-of-nations.html">Adam Smith, <em>The Wealth of Nations</em></a><span class="work-status">1 passage</span></div>

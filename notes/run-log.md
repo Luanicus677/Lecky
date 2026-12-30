@@ -1151,3 +1151,23 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 ## 2026-12-29 (owner's reply)
 - "Add it": Lecky's "Dean of Canterbury" (vol. I, scan image n158, read) added to lecky-and-his-sources.md, "Dates, figures and names".
   That question is closed; no questions are open.
+
+## 2026-12-30 02:44–02:49 UTC (scheduled run: daily audit)
+- No new owner uploads. Audited 8 pages, each read whole: king-psalter-of-the-blessed-virgin, fromondus-ant-aristarchus,
+  craig-theologiae-christianae-principia, collin-de-plancy-dictionnaire-infernal, tertullian-ad-nationes, taillandier-scot-erigene,
+  smith-wealth-of-nations, say-traite-deconomie-politique.
+- Finding corrected: tertullian. We faulted Lecky's "occasionally" because Tertullian says "often" (saepe). Saepe stands with Attis,
+  not clearly with the Hercules burning, and the parallel in the Apologeticum (same volume, OCR) has aliquando. Removed from the source
+  page and from lecky-and-his-sources.md; the other point (arena, no tragedy in the passage) stands.
+- Unsupported facts removed: king, "Protestant clergyman of Dublin" (title page, OCR: "A.B., S.T.C.D."); taillandier, "doctoral"
+  (the book calls itself a thesis, OCR). collin-de-plancy: the 1844 text is nearly, not exactly, the same.
+- Transcription: fromondus "Carmelitani" (we had Carmelitano, also in the collation table); taillandier ἅδης (we had ᾅδης);
+  say "là ou" as printed (we had silently corrected it to où).
+- Quotations in abstracts made to match the pages' own translations: tertullian (also description and index), taillandier.
+- Crops: half-cut lines trimmed on king, collin-de-plancy, tertullian, taillandier, smith, say (2).
+- Scan links: all 12 correct. Index counts and footnote anchors: correct. Lecky's page re-read for "censuit dictos hic Copernicum"
+  (vol. I, scan image n329) and "some early theologians" (n407): both as we print them.
+- API spend: $0. Muse: $0. Linkcheck: 0 broken links.
+- audit: 64 done, 236 to do, 48 to re-read, 348 pages
+- ALL: 760/850 linked; 25 unlinked notes cite a work
+- Questions for the owner: none.

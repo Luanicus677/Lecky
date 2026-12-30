@@ -730,58 +730,58 @@
  {
   "slug": "king-psalter-of-the-blessed-virgin",
   "added": "2026-11-30",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-30",
+  "note": "fixed: 'clergyman' unsupported, removed; crop trimmed"
  },
  {
   "slug": "fromondus-ant-aristarchus",
   "added": "2026-11-30",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-30",
+  "note": "fixed: Carmelitani (as printed)"
  },
  {
   "slug": "craig-theologiae-christianae-principia",
   "added": "2026-11-30",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-30",
+  "note": "OK"
  },
  {
   "slug": "collin-de-plancy-dictionnaire-infernal",
   "added": "2026-11-30",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-30",
+  "note": "fixed: 1844 text nearly, not exactly, the same; crop trimmed"
  },
  {
   "slug": "tertullian-ad-nationes",
   "added": "2026-11-29",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-30",
+  "note": "fixed: 'often' does not contradict Lecky's 'occasionally'; crop trimmed"
  },
  {
   "slug": "taillandier-scot-erigene",
   "added": "2026-11-29",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-30",
+  "note": "fixed: 'doctoral' unsupported, removed; Greek word; crop"
  },
  {
   "slug": "smith-wealth-of-nations",
   "added": "2026-11-29",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-30",
+  "note": "fixed: crop trimmed"
  },
  {
   "slug": "say-traite-deconomie-politique",
   "added": "2026-11-29",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2026-12-30",
+  "note": "fixed: 'ou' as printed; crops trimmed"
  },
  {
   "slug": "montalembert-moines-doccident",

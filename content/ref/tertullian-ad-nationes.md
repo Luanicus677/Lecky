@@ -1,6 +1,6 @@
 ---
 title: Tertullian, Ad nationes
-description: "Tertullian, Ad nationes I.10, in Migne PL 1: the pagans are most religious in the gladiators’ arena, where their gods dance over human blood and the condemned play gods: ‘we have often seen Attis castrated, and a man burnt alive who had been dressed as Hercules’. Cited by Lecky in vol. II, Chapter VI, note 105."
+description: "Tertullian, Ad nationes I.10, in Migne PL 1: the pagans are most religious in the gladiators’ arena, where their gods dance over human blood and the condemned play gods: ‘We have often seen Attis … castrated, and a man who was being burnt alive had been dressed as Hercules’. Cited by Lecky in vol. II, Chapter VI, note 105."
 heading: Tertullian, <em>Ad nationes</em>
 subtitle: "A criminal burnt alive in the costume of Hercules"
 back_link:
@@ -12,8 +12,8 @@ meta_rows:
   - ["Cited in", "Rationalism, vol. II, ch. VI, <a href=\"../rationalism/vol2-ch6.html#fn105\">note 105</a>."]
   - ["Status", "Read on the page image and transcribed."]
 abstract: |
-  <p>Lecky writes that “occasionally an attempt was made to amalgamate theatrical amusements with those bloody spectacles … and the tragedy was closed by the burning of a criminal, who was compelled to personate Hercules.” Tertullian’s sentence is shorter and set somewhere else. He is mocking the pagans for being “more religious in the gladiators’ arena”, where their gods “dance over human blood” and condemned men play the parts of gods: “We have often seen Attis, the god from Pessinus, castrated, and a man burnt alive who had been dressed as Hercules.”</p>
-  <p>So the burning happened in the arena, not at the end of a tragedy, and Tertullian says it was seen “often” (<i>saepe</i>), not “occasionally”.</p>
+  <p>Lecky writes that “occasionally an attempt was made to amalgamate theatrical amusements with those bloody spectacles … and the tragedy was closed by the burning of a criminal, who was compelled to personate Hercules.” Tertullian’s sentence is shorter and set somewhere else. He is mocking the pagans for being “more religious in the gladiators’ arena”, where their gods “dance over human blood” and condemned men play the parts of gods: “We have often seen Attis, the god from Pessinus, castrated, and a man who was being burnt alive had been dressed as Hercules.”</p>
+  <p>So in this passage the burning happens in the arena, not at the end of a tragedy. How common it was he leaves unclear: “often” (<i>saepe</i>) stands with Attis, and where he tells the same story in the <em>Apologeticum</em> (same volume, OCR) the word is <i>aliquando</i>, “sometimes” or “once”.</p>
 ---
 <section id="i-10" class="passage">
 <h2>Gods played by the condemned (I.10)</h2>
@@ -28,5 +28,5 @@ abstract: |
 <p class="editorial-note">Translation: this edition’s draft.</p>
 </div>
 </div>
-<p>The sentence that follows (read in the OCR only) describes the “midday show” in which Dis Pater, Jupiter’s brother, leads away the funeral train of the gladiators with a mallet, and Mercury appears with wings on his bald head and a fiery caduceus.</p>
+<p>The sentence that follows (same page, read on the image) describes the “midday show” in which Dis Pater, Jupiter’s brother, leads away the funeral train of the gladiators with a mallet, and Mercury appears with wings on his bald head and a fiery caduceus.</p>
 </section>

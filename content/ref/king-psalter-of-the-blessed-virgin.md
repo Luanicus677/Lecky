@@ -7,7 +7,7 @@ back_link:
   url: index.html
   text: Sources
 meta_rows:
-  - ["Author", "Ascribed to <a href=\"https://en.wikipedia.org/wiki/Bonaventure\">St Bonaventure</a> (13th century); the ascription was disputed. This edition is by Robert King, a Protestant clergyman of Dublin, who prints the first fifty psalms and selections from the rest, with an English translation, to show the work to controversialists."]
+  - ["Author", "Ascribed to <a href=\"https://en.wikipedia.org/wiki/Bonaventure\">St Bonaventure</a> (13th century); the ascription was disputed. This edition is by Robert King (“A.B., S.T.C.D.” on the title page, OCR), who prints the first fifty psalms and selections from the rest, with an English translation, for readers interested in the controversy “between the Reformed and Roman Churches” (preface, OCR)."]
   - ["Edition used", "<em>The Psalter of the Blessed Virgin Mary Illustrated: or a critical disquisition and enquiry concerning the genuineness of the parody on the Psalms of David, commonly ascribed to St. Bonaventure</em>, by Robert King (Dublin: Grant and Bolton, 1840): Internet Archive <a href=\"https://archive.org/details/ThePsalterOfTheBVM\">ThePsalterOfTheBVM</a>; p. 10 = <a href=\"https://archive.org/details/ThePsalterOfTheBVM/page/n16/mode/2up\">n16</a>, p. 38 = <a href=\"https://archive.org/details/ThePsalterOfTheBVM/page/n44/mode/2up\">n44</a>. Lecky names no edition."]
   - ["Cited in", "Rationalism, vol. I, ch. III, <a href=\"../rationalism/vol1-ch3.html#fn33\">note 33</a>."]
   - ["Status", "Read on the page images and transcribed. The verses are our choice of examples of the substitution Lecky describes. His statement that the book was still “a popular book of devotion at Rome” has not been checked."]
