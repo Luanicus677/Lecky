@@ -1,6 +1,6 @@
 ---
 title: Lemoine, Le vitalisme et l’animisme de Stahl
-description: "Albert Lemoine, Le vitalisme et l’animisme de Stahl (Paris, 1864), p. 6: Harvey’s discovery of the circulation had the effect every new invention has, and physicians found the cause of every disease in a fault of the circulation, making the human body ‘a hydraulic machine’. Cited by Lecky in vol. I, Chapter III, note 121."
+description: "Albert Lemoine, Le vitalisme et l’animisme de Stahl (Paris, 1864), p. 6: Harvey’s discovery of the circulation had the effect every new invention has, and the learned found the cause of every disease in a fault of the circulation, making the human body ‘a hydraulic machine’. Cited by Lecky in vol. I, Chapter III, note 121."
 heading: Lemoine, <em>Le vitalisme et l’animisme de Stahl</em>
 subtitle: "After Harvey, the body as a hydraulic machine"
 back_link:
@@ -12,7 +12,7 @@ meta_rows:
   - ["Cited in", "Rationalism, vol. I, ch. III, <a href=\"../rationalism/vol1-ch3.html#fn121\">note 121</a>."]
   - ["Status", "Read on the page image and transcribed."]
 abstract: |
-  <p>Lecky illustrates how a great discovery is first over-applied: “It is said that when … the reality of the great discovery of Harvey dawned upon the medical world, the first result was a school of medicine which regarded man simply as an hydraulic machine, and found the principle of every malady in imperfections of circulation.” That is Lemoine’s sentence almost word for word. Lemoine puts it down to the effect “that every new invention infallibly produces on the human mind”, and sets it among the Cartesian “iatromechanists”. The “long years of obstinate disbelief” that come before it in Lecky’s sentence are Lecky’s own; Lemoine says nothing of the resistance to Harvey here.</p>
+  <p>Lecky illustrates how a great discovery is first over-applied: “It is said that when … the reality of the great discovery of Harvey dawned upon the medical world, the first result was a school of medicine which regarded man simply as an hydraulic machine, and found the principle of every malady in imperfections of circulation.” That follows Lemoine’s sentence closely. Lemoine puts it down to the effect “that every new invention infallibly has on the human mind”, and sets it among the Cartesian “iatromechanists”. The “long years of obstinate disbelief” that come before it in Lecky’s sentence are Lecky’s own; Lemoine says nothing of the resistance to Harvey here.</p>
 ---
 <section id="harvey-p6" class="passage">
 <h2>“Une machine hydraulique” (p. 6)</h2>

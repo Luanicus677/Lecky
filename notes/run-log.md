@@ -1171,3 +1171,23 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - audit: 64 done, 236 to do, 48 to re-read, 348 pages
 - ALL: 760/850 linked; 25 unlinked notes cite a work
 - Questions for the owner: none.
+
+## 2026-12-31 02:44–02:49 UTC (scheduled run: daily audit)
+- No new owner uploads. Audited 8 pages, each read whole: montalembert-moines-doccident, matthew-of-westminster-flores-historiarum,
+  magnin-origines-du-theatre, loiseleur-crimes-et-peines, lemoine-vitalisme-de-stahl, legrand-daussy-vie-privee-des-francois,
+  demosthenes-olynthiacs, bentham-defence-of-usury.
+- Wording of ours corrected: lemoine, the French has "savants" (the learned), we said physicians (page and index), and Lecky does not
+  follow it "almost word for word", only closely. demosthenes, the abstract joined two phrases into a quotation not in the text; the
+  paraphrase in brackets is now the translator's own words (p. 54, OCR).
+- Sources of facts: loiseleur, the scan's own record has no dates for him; the record of another of his books has (now linked).
+  His p. 337 footnote and p. 92 paragraph, marked OCR, now read on the images.
+- Transcription (spelling as printed): legrand-daussy "Négociants", "Evreux", "Ecole"; loiseleur "poëte".
+- Index: legrand-daussy has 2 passages, not 1; note 165 added.
+- Crops: re-cut demosthenes, bentham and legrand-daussy III p. 127 (lines were cut); half-lines trimmed on matthew (2), loiseleur (3),
+  lemoine, legrand-daussy I p. 62.
+- Scan links: 20 images fetched, all correct (matthew p. 497 = n510 has no link and was seen only in the crop). Footnote anchors: correct.
+- Lecky's pages re-read: "184 monasteries" and "two millions of florins" (vol. II, scan image n412), "stolen a quail" (n270): as we say.
+- API spend: $0. Muse: $0. Linkcheck: 0 broken links.
+- audit: 72 done, 228 to do, 48 to re-read, 348 pages
+- ALL: 760/850 linked; 25 unlinked notes cite a work
+- Questions for the owner: none.
