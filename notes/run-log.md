@@ -1191,3 +1191,21 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - audit: 72 done, 228 to do, 48 to re-read, 348 pages
 - ALL: 760/850 linked; 25 unlinked notes cite a work
 - Questions for the owner: none.
+
+## 2027-01-01 02:44–02:48 UTC (scheduled run: daily audit)
+- No new owner uploads. Audited 8 pages, each read whole: babbage-economy-of-machinery, seneca-epistle-31, plato-phaedo, more-utopia,
+  lessing-laokoon, justin-martyr-first-apology, heyne-opuscula-academica, denis-idees-morales.
+- Claims of ours corrected: plato, "Ghosts in Plato do not scare anyone" was too sweeping (the editor's note on the page we cite points
+  to Laws 865d, where a slain man's spirit terrifies his killer); now limited to this passage. babbage, the subtitle said two figures were
+  transposed: one is (123 for 132), the other is simply different (51 for 52). justin, "Lecky's irony" was a guess: removed.
+- Misquotations: heyne, title of the essay (read on p. 338); more, "leaue nothing stondynge" (p. 52, read on the image).
+- Facts: babbage, the scan has the preface to the third edition (OCR); denis, "classical scholar" replaced by what his title page says.
+- Quotations in abstracts made to match the pages' own translations: seneca (also curiosities.md), plato, lessing, heyne.
+- Crops: re-cut babbage, heyne, denis p. 18, more (2) (transcribed lines were cut); trimmed seneca, plato, denis p. 105.
+- Scan links: all 13 correct. Index counts and footnote anchors: correct.
+- Lecky's pages re-read: "fifty-one" and "123 per cent." (vol. II, scan image n397); "Deus nudus est" (vol. I, n280), Heyne "p. 339 …
+  very doubtful" (n283), "eyes and nose" (n238): as we say.
+- API spend: $0. Muse: $0. Linkcheck: 0 broken links.
+- audit: 80 done, 220 to do, 48 to re-read, 348 pages
+- ALL: 760/850 linked; 25 unlinked notes cite a work
+- Questions for the owner: none.

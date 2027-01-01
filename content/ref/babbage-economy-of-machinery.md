@@ -2,13 +2,13 @@
 title: Babbage, On the Economy of Machinery and Manufactures
 description: "Charles Babbage, On the Economy of Machinery and Manufactures, ch. I, pp. 5–6: non-agriculturists for every hundred agriculturists (Bengal 25, Italy 31, France 50, England 200), and the growth of the manufacturing towns 1801–1831, which rose by 132 per cent while the population of Great Britain rose by about 52. Cited by Lecky in vol. II, Chapter VI, note 176, who gives 51 and 123."
 heading: Babbage, <em>On the Economy of Machinery and Manufactures</em>
-subtitle: "Towns versus country in figures, and two of them transposed"
+subtitle: "Towns versus country in figures, and two of them changed"
 back_link:
   url: index.html
   text: Sources
 meta_rows:
   - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Charles_Babbage\">Charles Babbage</a> (1791–1871), mathematician and inventor of calculating engines. The book was first published in 1832."]
-  - ["Edition used", "<em>On the Economy of Machinery and Manufactures</em> (dated 1835 in the archive.org record; it carries the preface to the second edition): Internet Archive <a href=\"https://archive.org/details/oneconomymachin00babbgoog\">oneconomymachin00babbgoog</a>; ch. I, p. 5 = <a href=\"https://archive.org/details/oneconomymachin00babbgoog/page/n41/mode/2up\">n41</a>, p. 6 = <a href=\"https://archive.org/details/oneconomymachin00babbgoog/page/n42/mode/2up\">n42</a>. Lecky cites the chapter only."]
+  - ["Edition used", "<em>On the Economy of Machinery and Manufactures</em> (dated 1835 in the archive.org record; it carries the preface to the third edition, OCR): Internet Archive <a href=\"https://archive.org/details/oneconomymachin00babbgoog\">oneconomymachin00babbgoog</a>; ch. I, p. 5 = <a href=\"https://archive.org/details/oneconomymachin00babbgoog/page/n41/mode/2up\">n41</a>, p. 6 = <a href=\"https://archive.org/details/oneconomymachin00babbgoog/page/n42/mode/2up\">n42</a>. Lecky cites the chapter only."]
   - ["Cited in", "Rationalism, vol. II, ch. VI, <a href=\"../rationalism/vol2-ch6.html#fn176\">note 176</a>."]
   - ["Status", "Read on the page images; Lecky’s figures checked on his own page (vol. II, p. 382 as numbered by the scan offset, image n397)."]
 abstract: |

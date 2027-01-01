@@ -49,5 +49,5 @@ abstract: |
 <p class="editorial-note">Translation of the Latin: this edition’s draft.</p>
 </div>
 </div>
-<p>Hythloday goes on, over the next pages (read in the OCR only, except the line quoted here), to describe noblemen and abbots enclosing all into pasture, “leauyng nothing stondynge but only the churche, to make of it a shepehowse”, and the evicted tenants driven to beg or steal, and then hanged.</p>
+<p>Hythloday goes on, over the next pages (read in the OCR only, except the line quoted here), to describe noblemen and abbots enclosing all into pasture, who “leaue nothing stondynge but only the churche, to make of it a shepehowse” (p. 52), and the evicted tenants driven to beg or steal, and then hanged.</p>
 </section>

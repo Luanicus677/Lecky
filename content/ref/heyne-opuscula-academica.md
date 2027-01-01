@@ -1,19 +1,19 @@
 ---
 title: Heyne, Opuscula academica
-description: "Christian Gottlob Heyne, Opuscula academica vol. V, p. 339, from the essay on the periods of Greek art: the works of Daedalus were by constant tradition of wood; Pausanias, who believed a Daedalean work survived in white stone, was ‘no doubt deceived by popular report’. Cited by Lecky in vol. I, Chapter III, note 61."
+description: "Christian Gottlob Heyne, Opuscula academica vol. V, p. 339, from the essay on the periods of Greek art: the works of Daedalus were by constant report of wood; Pausanias, who believed a Daedalean work survived in white stone, ‘no doubt … let himself be imposed on by popular report’. Cited by Lecky in vol. I, Chapter III, note 61."
 heading: Heyne, <em>Opuscula academica</em>
 subtitle: "Were the statues of Daedalus wooden? Heyne had already answered Lecky’s objection"
 back_link:
   url: index.html
   text: Sources
 meta_rows:
-  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Christian_Gottlob_Heyne\">Christian Gottlob Heyne</a> (1729–1812), classical scholar at Göttingen. The <em>Opuscula academica</em> collect his university programmes and essays; this one is headed “Artium inter Graecos historia per tempora sua probabiliter revocata” (the history of the arts among the Greeks, referred with probability to its periods)."]
+  - ["Author", "<a href=\"https://en.wikipedia.org/wiki/Christian_Gottlob_Heyne\">Christian Gottlob Heyne</a> (1729–1812), classical scholar at Göttingen. The <em>Opuscula academica</em> collect his university programmes and essays; this one is headed “Antiquior artium inter Graecos historia ad tempora sua probabiliter revocata” (the earlier history of the arts among the Greeks, referred with probability to its periods), p. 338."]
   - ["Edition used", "<em>Opuscula academica collecta et animadversionibus locupletata</em>, vol. V (Göttingen: Dieterich): Internet Archive <a href=\"https://archive.org/details/opusculaacademic05heyn\">opusculaacademic05heyn</a>; p. 339 = <a href=\"https://archive.org/details/opusculaacademic05heyn/page/n354/mode/2up\">n354</a> (image = page + 15 here). Lecky’s volume and page match."]
   - ["Cited in", "Rationalism, vol. I, ch. III, <a href=\"../rationalism/vol1-ch3.html#fn61\">note 61</a>."]
   - ["Status", "The sentences on Daedalus read on the page image and transcribed."]
 abstract: |
   <p>Lecky reports that Heyne “thinks the statues of Dædalus were in wood”, and objects: “this appears very doubtful. Pausanias says he saw a statue ascribed to Dædalus which was of stone.” Lecky’s page is right: on p. 339 Heyne says that the works of Daedalus “are handed down by constant report as made of wood”.</p>
-  <p>But Lecky’s objection is already answered in the next sentence. Heyne cites the same passage of Pausanias (book IX, ch. 40), where Pausanias had persuaded himself that a work of Daedalean art survived in his own day “wrought in white stone”, and adds that Pausanias had “no doubt allowed himself to be imposed on by popular report”. Lecky gives Heyne’s conclusion and then repeats, as a refutation, the evidence Heyne had weighed and set aside.</p>
+  <p>But Lecky’s objection is already answered in the next sentence. Heyne cites the same passage of Pausanias (book IX, ch. 40), where Pausanias had persuaded himself that a work of Daedalean art survived in his own day “wrought in white stone”, and adds: “no doubt he let himself be imposed on by popular report”. Lecky gives Heyne’s conclusion and then repeats, as a refutation, the evidence Heyne had weighed and set aside.</p>
 ---
 <section id="daedalus-339" class="passage">
 <h2>The works of Daedalus “e ligno” (p. 339)</h2>

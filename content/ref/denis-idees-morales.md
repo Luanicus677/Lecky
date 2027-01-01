@@ -7,7 +7,7 @@ back_link:
   url: index.html
   text: Sources
 meta_rows:
-  - ["Author", "Jacques-François Denis (1821–1897), French classical scholar; the dates are from the archive.org catalogue record. Lecky shortens the title to <em>Histoire des idées morales dans l’antiquité</em>."]
+  - ["Author", "Jacques-François Denis (1821–1897), a former pupil of the École normale, as his title page says (OCR); the dates are from the archive.org catalogue record. Lecky shortens the title to <em>Histoire des idées morales dans l’antiquité</em>."]
   - ["Edition used", "<em>Histoire des théories et des idées morales dans l’antiquité</em>, tome I (Paris, 1856): Internet Archive <a href=\"https://archive.org/details/histoiredestho01deniuoft\">histoiredestho01deniuoft</a>; p. 18 = <a href=\"https://archive.org/details/histoiredestho01deniuoft/page/n29/mode/2up\">n29</a>, p. 105 = <a href=\"https://archive.org/details/histoiredestho01deniuoft/page/n116/mode/2up\">n116</a>, p. 106 = <a href=\"https://archive.org/details/histoiredestho01deniuoft/page/n117/mode/2up\">n117</a>. Lecky’s pages fit this edition."]
   - ["Cited in", "Rationalism, vol. I, ch. III, <a href=\"../rationalism/vol1-ch3.html#fn124\">note 124</a> (no page), <a href=\"../rationalism/vol1-ch3.html#fn141\">note 141</a>, <a href=\"../rationalism/vol1-ch3.html#fn142\">note 142</a>."]
   - ["Status", "The passages below read on the page images and transcribed. Note 124 cites the book without a page and is linked to the work as a whole."]
@@ -28,7 +28,7 @@ abstract: |
 <p class="editorial-note">Translation: this edition’s draft.</p>
 </div>
 </div>
-<p>“This last doctrine” is, in the sentences just before (read in the OCR), the form of transmigration in which souls are rewarded or punished in another world for a fixed time before returning to new bodies, as in the myth of Er and the sixth book of the <em>Aeneid</em>. The paragraph continues on p. 19.</p>
+<p>“This last doctrine” is, in the sentences just before (read on the image), the form of transmigration in which souls are rewarded or punished in another world for a fixed time before returning to new bodies, as in the myth of Er and the sixth book of the <em>Aeneid</em>. The paragraph continues on p. 19.</p>
 </section>
 
 <section id="expiation-105" class="passage">

@@ -842,58 +842,58 @@
  {
   "slug": "babbage-economy-of-machinery",
   "added": "2026-11-29",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2027-01-01",
+  "note": "fixed: subtitle (one figure transposed, not two); third-edition preface; crop re-cut"
  },
  {
   "slug": "seneca-epistle-31",
   "added": "2026-11-28",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2027-01-01",
+  "note": "fixed: quotations aligned; crop trimmed"
  },
  {
   "slug": "plato-phaedo",
   "added": "2026-11-28",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2027-01-01",
+  "note": "fixed: 'ghosts in Plato do not scare' was too sweeping (Laws 865d); quotations; crop"
  },
  {
   "slug": "more-utopia",
   "added": "2026-11-28",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2027-01-01",
+  "note": "fixed: misquoted 'leaue nothing'; crops re-cut"
  },
  {
   "slug": "lessing-laokoon",
   "added": "2026-11-28",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2027-01-01",
+  "note": "fixed: one quotation aligned"
  },
  {
   "slug": "justin-martyr-first-apology",
   "added": "2026-11-28",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2027-01-01",
+  "note": "fixed: 'irony' was our guess, removed"
  },
  {
   "slug": "heyne-opuscula-academica",
   "added": "2026-11-28",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2027-01-01",
+  "note": "fixed: title of the essay; quotations; crop re-cut"
  },
  {
   "slug": "denis-idees-morales",
   "added": "2026-11-28",
-  "status": "todo",
-  "date": "",
-  "note": ""
+  "status": "done",
+  "date": "2027-01-01",
+  "note": "fixed: who he was, from the title page; crops"
  },
  {
   "slug": "augustine-de-genesi-contra-manichaeos",

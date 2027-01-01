@@ -12,7 +12,7 @@ meta_rows:
   - ["Cited in", "Rationalism, vol. I, ch. III, <a href=\"../rationalism/vol1-ch3.html#fn55\">note 55</a>."]
   - ["Status", "Read on the page images and transcribed; the long s is printed as s. The chapter is our identification: it is the place where Lessing discusses Timanthes."]
 abstract: |
-  <p>Lecky writes that Greek art idealised suffering, never letting anguish “so to contort the features as to disturb the prevailing beauty of the whole”, and that “it is to this that Lessing ascribes the famous device of Timanthes”, who veiled Agamemnon’s face in his painting of the sacrifice of Iphigenia. That is exactly Lessing’s argument: the veil “is a sacrifice that the artist made to beauty”. A father’s extreme grief can only be shown by distortions “that are always ugly”, so the painter let the viewer guess what he might not paint.</p>
+  <p>Lecky writes that Greek art idealised suffering, never letting anguish “so to contort the features as to disturb the prevailing beauty of the whole”, and that “it is to this that Lessing ascribes the famous device of Timanthes”, who veiled Agamemnon’s face in his painting of the sacrifice of Iphigenia. That is exactly Lessing’s argument: the veil “is a sacrifice that the artist made to beauty”. A father’s extreme grief can only be shown by distortions “which are always ugly”, so the painter let the viewer guess what he might not paint.</p>
   <p>Lecky adds that Pliny explains the veil “so poetically”. Lessing quotes Pliny’s explanation (the painter had used up every image of sorrow on the bystanders and could not worthily show the father) and rejects it: “I for my part see here neither the incapacity of the artist nor the incapacity of art.”</p>
 ---
 <section id="timanthes" class="passage">
