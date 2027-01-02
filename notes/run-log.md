@@ -1209,3 +1209,23 @@ The owner lifted the $8/day cap (budget: the $100 of credits, spent efficiently)
 - audit: 80 done, 220 to do, 48 to re-read, 348 pages
 - ALL: 760/850 linked; 25 unlinked notes cite a work
 - Questions for the owner: none.
+
+## 2027-01-02 02:44–02:47 UTC (scheduled run: daily audit)
+- No new owner uploads. Audited 8 pages, each read whole: augustine-de-genesi-contra-manichaeos, zosimus-new-history,
+  wright-narratives-of-sorcery-and-magic, wier-de-praestigiis-daemonum, wall-history-of-infant-baptism,
+  voltaire-lettres-philosophiques-xiv, voltaire-dictionnaire-philosophique-patrie, vives-de-anima.
+- Finding corrected: augustine. We said the "bone of his bone" gloss in II.13 was "not for Christ and the Church". II.13 § 19 itself
+  goes on to Christ and the Church (Ephesians 5) and to chastity, and II.24 is headed "Adam Christus, Eva Ecclesia" (both read on the
+  images). Lecky's fault is the chapter number only. Corrected on the page and on lecky-and-his-sources.md.
+- Wrong fact: vives, the 1555 printing is Lyon (title page read: "Lugduni, apud Ioannem Frellonium"), not Basel; also in the index.
+- Unsupported or wrong statements: augustine "first commentary"; wier "the most important sixteenth-century attack"; zosimus "usually
+  read as a pun" (now our reading) and the link to a disambiguation page; wall born 1647 (Wikipedia), Oxford title page now used.
+- Page numbers read: zosimus p. 110, voltaire-lettres p. 4. Transcription: wall "Rhemes", and an omission now marked.
+- Index: wier has 2 passages, not 1.
+- Crops: re-cut vives; half-lines trimmed on augustine (4), zosimus (2), wier.
+- Scan links: all 24 correct. Footnote anchors: correct. Patrie compared again with French Wikisource: text and order as we say.
+- Lecky's pages re-read: "Bone of his bone" (vol. I, scan image n320), "ad ludum et perniciem simpli-" (n110): as we say.
+- API spend: $0. Muse: $0. Linkcheck: 0 broken links.
+- audit: 88 done, 212 to do, 48 to re-read, 348 pages
+- ALL: 760/850 linked; 25 unlinked notes cite a work
+- Questions for the owner: none.

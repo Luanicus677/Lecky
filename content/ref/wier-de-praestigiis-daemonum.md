@@ -13,7 +13,7 @@ meta_rows:
   - ["Status", "Read on the page images: the dedication and p. 578; the Pseudomonarchia (1583, cols. 913 and 931). Translations are this edition’s drafts."]
 abstract: |
   <p>Lecky quotes, from Wier, an old council that anathematised in one breath magicians, fortune-tellers and “those who lead about bears or similar beasts for the sport and ruin of simple folk”, because “what fellowship can there be between Christ and <a href="https://en.wikipedia.org/wiki/Belial">Belial</a>?”, that is, the Devil. The council is the <a href="https://en.wikipedia.org/wiki/Quinisext_Council">Council in Trullo</a> (692), canon 61, which Wier copies into his chapter on the penalties for “infamous magicians”.</p>
-  <p>Wier, physician to Duke William of Cleves, dedicated the book to him; it was the most important sixteenth-century attack on the witch trials, which is why Bodin answered it with such fury.</p>
+  <p>Wier, physician to Duke William of Cleves, dedicated the book to him; Lecky calls it “the first attack of any importance on the received opinions”, and Bodin wrote a book in reply.</p>
 ---
 <section id="bears-canon" class="passage">
 <h2>The canon against bear-leaders and fortune-tellers (Basel 1568, p. 578)</h2>
